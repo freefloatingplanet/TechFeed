@@ -7,54 +7,70 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 14:25:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 14:18:51 +0000</lastBuildDate>
     <item>
-      <title>日本のレシートを自宅PCでOCRする：15構成を実レシート11枚で比べた</title>
-      <link>https://zenn.dev/chaki/articles/4545be3475fdb4</link>
-      <description>自宅のPCで日本のレシートを読むなら、今回いちばん良かったのは YomiToku でした。軽量モデルで全体を読み、自信のない行だけ高精度モデルで読み直す「2段読み」で、商品名の完全一致93%、金額100%、1枚約1.8秒。ただし YomiToku は非商用ライセンスです。商用なら NDLOCR-Lite や PP-OCRv6 が現実的な候補になります。話題の画像対応AI（VLM）は、長いレシートで同じ文字を延々と繰り返す失敗が目立ちました。ただし手書きの領収書では順位がほぼ逆転し、VLM が上位を占めました。
+      <title>QA生産性を爆上げさせるためのQA AIプラットフォーム構築</title>
+      <link>https://zenn.dev/gatechnologies/articles/8bdea59269eb10</link>
+      <description>akkiです。2026年7月からGA technologiesに出戻り入社してQAエンジニアをしています。
+元々は2021年〜2024年6月まで在籍していました。
+以前はインプロセスQAとして活動していましたが、現在はプロダクトのQAからは離れ、QAプロセス全体の改善や、インプロセスQAを行っているメンバーの支援をしています。
+今回は出戻り入社してから現在まで私が取り組んできた、QA AIプラットフォーム「GAQ」を構築し、チーム内に定着させて生産性を向上させてきた話をします。
 
- きっかけと前提
-自作の経費管理アプリで、レシートの写真から店名・日付・品目... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/chaki/articles/4545be3475fdb4</guid>
-      <pubDate>Fri, 20 Nov 2026 04:33:15 +0000</pubDate>
+ この記事でわかること
+
+QAチームをAIでどう変えようとしているか
+QA工程を12個のSkillにし、チー... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/gatechnologies/articles/8bdea59269eb10</guid>
+      <pubDate>Mon, 16 Nov 2026 09:12:44 +0000</pubDate>
     </item>
     <item>
-      <title>初心者がAIとMAXのAPKを解析してみた【後編】</title>
-      <link>https://zenn.dev/aki0804/articles/ac6690df48a1ae</link>
+      <title>Orca Botsが良さそう、何ができるのか</title>
+      <link>https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</link>
       <description>はじめに
-前編では、MAXのAPKから本文の送信処理、VPNに関係する返信制御、診断機能DPSなどを調べました。コード上の条件は確認できましたが、Android上で実際にどの処理が動くかは未確認でした。
-その後、AndroidエミュレーターをADBとFridaで操作できる環境が整ったため、アプリを起動して調査を進めました。今回は、登録画面で発生する通信、端末内の識別子、診断機能の設定値、別アプリから操作できる箇所を記録しています。
-今回はアプリの利用登録を完了できず、正規ログイン後のチャットや通話を検証できませんでした。登録に使う電話番号や接続環境の確保が障壁になった経緯を、第7節で... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/aki0804/articles/ac6690df48a1ae</guid>
-      <pubDate>Sat, 21 Nov 2026 08:44:02 +0000</pubDate>
+こんにちは！KGモーターズの中村です！
+KGモーターズは、1人乗り小型 EV mibot を開発しているスタートアップです。
+
+今回は、最近リリースされた Orca Bots についてのお話です。
+普段からAI Agentを使って開発しているのですが、Orca Botsはなかなか面白かったので、実際に触ってみた内容を簡単にまとめようと思います。
+
+ Orcaとは
+まず最初にOrcaについて。
+https://orca.dev/
+Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのIDEです。
+最近はAIを前提にしたソフトウェア開発が必須... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</guid>
+      <pubDate>Sat, 21 Nov 2026 15:14:13 +0000</pubDate>
     </item>
     <item>
-      <title>DOTweenを使わずにイージングを自作する！Robert Pennerのイージング関数をC#で実装して検証してみた</title>
-      <link>https://zenn.dev/sorane/articles/e1ed930dea9b1d</link>
-      <description>はじめに
-こんにちは、空音です！
-普段はUnityやUnreal Engineを使ってゲーム開発をしている学生です。
-現在、個人開発しているゲームで、ガレージやショップなどのメニュー画面を作っています。
-画面のフェードやUIの動きをプログラムで制御する場面が増えてきたのですが、そこで欲しくなったのがイージングです。
-DOTweenを使えばEase.OutCubicのように指定するだけで済みますが、今回のプロジェクトではDOTweenを使っていません。
-かといって、AnimationCurveのカーブをインスペクターで毎回調整するのは手間がかかります。
-そこで、DOTweenなどでおな... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/sorane/articles/e1ed930dea9b1d</guid>
-      <pubDate>Fri, 20 Nov 2026 16:03:46 +0000</pubDate>
+      <title>Googleからの検索流入が1年で40%減——メディアが「AIボットに課金する」時代に備えるAWSの設計とは</title>
+      <link>https://techfeed.io/entries/6b02208649a7d098b46dcc06?from=rss</link>
+      <description>11月21日、AWSが「How publishers can prepare their content for AI monetization on AWS」と題した記事を公開した。この記事では、AIがパブリッシャーのコンテンツを大規模に消費する一方で従来の検索トラフィックが激減している現状を踏まえ、AWSを使ってコンテンツをAI向けに直接収益化するための設計と実装方法について詳しく紹介されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b02208649a7d098b46dcc06?from=rss</guid>
+      <pubDate>Sat, 21 Nov 2026 22:51:50 +0000</pubDate>
     </item>
     <item>
-      <title>ChatGPTやClaudeからGeminiへ履歴ごと乗り換えられる — Googleが公式で「競合からの移行フロー」を整備</title>
-      <link>https://techfeed.io/entries/6b00d1e249a7d098b46d6f92?from=rss</link>
-      <description>11月20日、Googleが「ICYMI: Transfer your history from other AI apps into Gemini.」と題した記事を公開した。ChatGPTやClaudeといった競合AIアシスタントから、チャット履歴や個人の好みの設定ごとGeminiへ移行できる公式フローを整備したという内容だ。競合サービスを名指しに近い形で乗り換え手順を公式ブログで解説するのは、AIアシスタント市場において異例の動きといえる。なお、タイトルにある「ICYMI」とは「In Case You Missed It（見逃していた方へ）」の略で、英語圏のテック系メディアやニュースレターでよく使われる表現だ。すでに公開済みの情報をあらためて紹介する際に付けられることが多い。「乗り換えコスト」という壁をGoogleが正面から崩しにきたAIアシスタントの競争が激化するなか、ユーザーがサービスを切り替えにくい大きな理由の一つが「データのポータビリティ」の問題だ。日々積み上げてきた会話履歴、自分の文体・好み・文脈——こうした資産を失う恐れが、乗り換えの心理的コストを高めてきた。EUのデジ (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b00d1e249a7d098b46d6f92?from=rss</guid>
-      <pubDate>Fri, 20 Nov 2026 23:04:02 +0000</pubDate>
+      <title>自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス</title>
+      <link>https://zenn.dev/nttdata_tech/articles/9562962cc181a1</link>
+      <description>自分の仕事を、コーディングAgentに自律的に進めてほしい。
+一度伝えたことは覚えていて、それを踏まえて、仕事の種類を問わず「私の代わりに」動いてほしい。
+これが一番の動機で、2026年7月に、自律作業のための個人のハーネスを作り始めました。
+ほかにも困っていたことがあります。今でこそOrcaのように、いろいろなコーディングAgentを複数のターミナルで同じように扱える開発環境（ADE: Agentic Development Environment）がありますが、当時は過去の作業を追えない、同じ指示を何度もしている、Claude CodeとCodexで設定が分かれていく、という状態でし... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/9562962cc181a1</guid>
+      <pubDate>Thu, 19 Nov 2026 07:28:27 +0000</pubDate>
     </item>
     <item>
-      <title>AWSの新文書AI「Amazon Textract Insights」、抽出値にページ番号と座標を紐づけ — 3,000ページの混在PDFを1リクエストで処理可能に</title>
-      <link>https://techfeed.io/entries/6b00d30c49a7d098b46d6fb5?from=rss</link>
-      <description>11月21日、AWSが「Announcing Amazon Textract Insights: Verifiable generative AI for documents」と題した記事を公開した。自然言語でフィールドを定義して複合文書から構造化データを抽出できる新機能「Amazon Textract Insights」の一般提供開始を発表するもので、既存のAmazon Textractが持つOCR・フォーム解析能力に生成AIを組み合わせ、抽出根拠をページ単位で追跡できる点が大きな特徴だ。Amazon Textractとの関係、そして競合との違いAmazon Textractは2019年にGAとなったAWSのOCR・文書解析サービスで、DetectDocumentTextやAnalyzeDocumentといったAPIを通じてテキスト・表・フォームフィールドを抽出する機能を提供してきた。今回発表されたAmazon Textract Insightsは、この既存エンジンの上位レイヤーに位置づけられる新機能であり、自然言語によるフィールド定義と生成AIによる推論を組み合わせることで、事前の (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b00d30c49a7d098b46d6fb5?from=rss</guid>
-      <pubDate>Fri, 20 Nov 2026 23:09:00 +0000</pubDate>
+      <title>正しいUIデザインと、意図のあるUIデザイン</title>
+      <link>https://zenn.dev/praha/articles/08568310684aa3</link>
+      <description>個人開発のアプリではUIデザインを自分で決めることになります。HIGのようなガイドラインに従ったり、AIエージェントのデザインスキルを活用したりすることで、使う人を困らせない、正しいデザインに近づけることができます。
+しかし、ガイドライン同士はぶつかることがあります。たとえば、次の2つはどちらも正しいガイドラインです。
+
+ユーザーの手間を減らす
+正確な値を記録する
+
+値を推定して自動で埋めれば手間は減りますが、正確さは落ちます。どちらを取るべきかは、誰のためのアプリかによって変わります。
+この記事では、ガイドラインに順位を付けて、アプリの意図を表す手法を紹介します。順位を付けると、ガイド... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/praha/articles/08568310684aa3</guid>
+      <pubDate>Wed, 18 Nov 2026 05:55:40 +0000</pubDate>
     </item>
     <item>
       <title>最近、コードを真面目に読まなくなった</title>
@@ -86,6 +102,13 @@ AIに実装を任せて、出てきた差分を最初から最後まで丁寧に
       <pubDate>Fri, 20 Nov 2026 15:50:41 +0000</pubDate>
     </item>
     <item>
+      <title>Google CloudがAIエージェントでAirflowの障害診断〜バージョン移行を自動化 — 「何が壊れたか探す時間」をなくす新アプローチ</title>
+      <link>https://techfeed.io/entries/6b02206d49a7d098b46dcbdf?from=rss</link>
+      <description>11月21日、Google Cloudが「Scaling Airflow pipelines with AI agents on Managed Airflow」と題した記事を公開した。この記事では、AIエージェントを活用してAirflowパイプラインの障害診断・環境最適化・バージョン移行を自動化し、Black Fridayの大規模トラフィックに対応した実装事例について詳しく紹介されている。問題の本質：「何が壊れたか」を探す時間こそがコストAirflowのパイプラインが本番で落ちたとき、難しいのは修正ではなく「何を修正すべきか」の特定だ。タスクがスタックトレースもなく死ぬ。コードか、データか、環境か。手がかりはタスクログ・スケジューラーログ・ワーカーメトリクスにバラバラに散らばっている。Google CloudのManaged Service for Apache Airflow（旧Cloud Composer）は、このトラブルシューティングの「調査フェーズ」をAIエージェントで自動化する機能を提供している。記事はフィクションのECサイト「Cymbal Shops」のデータエンジニア、 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b02206d49a7d098b46dcbdf?from=rss</guid>
+      <pubDate>Sat, 21 Nov 2026 22:51:25 +0000</pubDate>
+    </item>
+    <item>
       <title>AIが爆速で開発する時代の、自動テストとの向き合い方</title>
       <link>https://zenn.dev/daiaoki/articles/webterm-ai-era-testing</link>
       <description>WebTerm Learnという、プロのエンジニアを目指す人のためのオンライン学習サービスを個人で開発しています。
@@ -100,15 +123,6 @@ AIに実装を任せて、出てきた差分を最初から最後まで丁寧に
 授業で使われるサービスでは、この一言で授業が止まります。「また別の日にやりまし... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/daiaoki/articles/webterm-ai-era-testing</guid>
       <pubDate>Thu, 19 Nov 2026 07:11:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>JVM がコードを実行する仕組みを理解したい</title>
-      <link>https://zenn.dev/rea9r/articles/jvm-code-execution</link>
-      <description>はじめに
-障害の調査や振り返りで、JVM が書いたコードをどう実行しているか、特に JIT がいつ何をコンパイルし、そのコードがどこに保存されるのかを、前提として知っておく必要がありました。この記事は、そのときに調べたことを、実行時間とコンパイルのログ、jcmd の出力を照合して確かめながら整理したものです。
-JIT や code cache の仕組みは、JVM の実装やバージョンによって変わります。たとえば HotSpot では、使われなくなったコードを code cache から回収する処理が、JDK 20 で専用の sweeper から GC に移りました。JDK のバージョン... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/rea9r/articles/jvm-code-execution</guid>
-      <pubDate>Sat, 21 Nov 2026 08:06:49 +0000</pubDate>
     </item>
     <item>
       <title>pstack 完全ガイド ─AIエージェントに雑なコード     を書かせない技術─</title>
