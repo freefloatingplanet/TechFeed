@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 22 Nov 2026 14:18:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 17:42:15 +0000</lastBuildDate>
     <item>
-      <title>AWSがエージェントのみで構築された無料のローカルAWSエミュレーターをリリース</title>
-      <link>https://www.infoq.com/news/2026/11/aws-emulator-local-testing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>AWSは、200以上のサービスをCC0ライセンスで無償提供するローカル環境の代替ツール「AWS Emulator」をリリースしました。これは、公開APIモデルから生成され、コーディングエージェントのテストループを目的としています。AWSによると、エージェントがすべてのコードを記述・保守し、リリースごとに忠実度スコアを公開するとのことです。ドキュメントにはIAMの評価は含まれていないと記載されており、レビューされていないエミュレーターを信頼するかどうかについては、実務者の間で意見が分かれています。執筆：Steef-Jan Wiggers (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/aws-emulator-local-testing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Fri, 20 Nov 2026 06:53:00 +0000</pubDate>
+      <title>AD FS SAML SSO の設定方法: 証明書利用者信頼、クレームルール、メタデータ</title>
+      <link>https://workos.com/blog/adfs-saml-sso-setup</link>
+      <description>SAML SSO接続の背後にあるAD FSコンソールの動作を段階的に解説し、後々サインイン失敗の原因となるクレームとメタデータの詳細についても説明します。 (source: WorkOS Blog)</description>
+      <guid isPermaLink="true">https://workos.com/blog/adfs-saml-sso-setup</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

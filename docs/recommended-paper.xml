@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 22 Nov 2026 14:18:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 17:42:13 +0000</lastBuildDate>
     <item>
-      <title>JWSTによる47 Tucanaeの観測：I. 水素燃焼限界までの低質量主系列</title>
-      <link>https://arxiv.org/abs/2610.18995v1</link>
-      <description>本稿では、NIRCamを用いて取得した球状星団47 Tucanae（47 Tuc、またはNGC 104）のJWST観測に基づく一連の研究の最初の結果を発表する。新しいデータと以前のJWST観測を組み合わせることにより、複数年にわたるベースライン（約3年）で高精度の固有運動（PM）を導出し、主系列（MS）に沿って非常に暗い等級（F444W～24.25等級、約0.077太陽質量に相当、47 Tucの推定水素燃焼限界（約0.074太陽質量）をわずかに上回る）まで広がる星団メンバーのクリーンなサンプルを構築する。我々は、新しいF090WおよびF444W測光を用いて、47 Tucで以前に特定された低質量MSキンクの存在を調査した。これらのフィルターを使用しても、この特徴の有意な兆候は見つからず、これは、非常に低質量の星における炭素化学がメタン優勢平衡へと移行した結果であるという、提案された物理的解釈と一致しています。理論的な等時曲線との比較から、MSの底付近の恒星集団は酸素欠乏星が優勢である可能性が高く、これは以前の発見と一致しています。人工星テストを使用して、サンプルの完全性を定量化し、PMベ (source: arXiv Query: search_query=all:observation AND (all:star OR all:stellar) AND (all:formation OR all:forming OR all:star-forming) AND (all:region OR all:regions OR all:cluster) AND ( (all:planetary AND all:mass) OR (all:brown AND all:dwarf) OR (all:free AND all:floating) )&amp;id_list=&amp;start=0&amp;max_results=20)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2610.18995v1</guid>
-      <pubDate>Tue, 13 Oct 2026 18:01:13 +0000</pubDate>
+      <title>$\varepsilon$-SegFormer: 電子顕微鏡における疎な教師ありセグメンテーションのためのマルチ解像度ビジョントランスフォーマー</title>
+      <link>https://arxiv.org/abs/2611.27796v1</link>
+      <description>電子顕微鏡 (EM) ボリューム内の細胞小器官のセグメンテーションには、専門家が作成するのに数か月かかる高密度の注釈が必要であり、画像解像度の向上は、このコストをさらに増加させます。疎に教師あり学習法では、このコストをラベル付きピクセルのごく一部にまで削減できますが、その上に構築される畳み込みネットワークは、各ピクセルの周囲の限られた領域しか認識せず、細胞小器官の識別は、そのはるか遠くのコンテキストに依存することがよくあります。私たちは、疎に教師あり学習による意味的セグメンテーションのためのマルチ解像度 Vision Transformer である $\varepsilon$-SegFormer を紹介します。これは、MuViT のアーキテクチャに基づいて構築され、$\varepsilon$-Seg のトレーニング方法を拡張したものです。ラベル付きピクセルごとに、$\varepsilon$-SegFormer は、そのピクセルを中心とした 3 つの物理的解像度でビューをサンプリングし、それらのパッチを単一のトークン シーケンスに埋め込み、各トークンの位置を画像座標にエンコードして、すべ (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27796v1</guid>
+      <pubDate>Fri, 20 Nov 2026 16:28:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

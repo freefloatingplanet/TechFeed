@@ -7,21 +7,57 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 14:18:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 17:42:07 +0000</lastBuildDate>
     <item>
-      <title>QA生産性を爆上げさせるためのQA AIプラットフォーム構築</title>
-      <link>https://zenn.dev/gatechnologies/articles/8bdea59269eb10</link>
-      <description>akkiです。2026年7月からGA technologiesに出戻り入社してQAエンジニアをしています。
-元々は2021年〜2024年6月まで在籍していました。
-以前はインプロセスQAとして活動していましたが、現在はプロダクトのQAからは離れ、QAプロセス全体の改善や、インプロセスQAを行っているメンバーの支援をしています。
-今回は出戻り入社してから現在まで私が取り組んできた、QA AIプラットフォーム「GAQ」を構築し、チーム内に定着させて生産性を向上させてきた話をします。
+      <title>Playground GlobalのGelsinger「AIには1万倍の効率向上が必要だ — 段階的なチップ改善では追いつかない」Moore's Law終焉論に真っ向反論</title>
+      <link>https://techfeed.io/entries/6b036f2049a7d098b46e1d4c?from=rss</link>
+      <description>11月21日、Omar Sohailが「Former Intel CEO Pat Gelsinger Says Incremental Chip Gains Won't Cut It As AI Demands A "10,000x Leap In Efficiency," Rejecting The End Of Moore's Law」と題した記事を公開した。この記事では、現在Playground GlobalのゼネラルパートナーとしてAI関連スタートアップへの投資を行うPat GelsingerがAI時代には段階的なチップ改善では不十分であり、1万倍の効率向上という抜本的なブレークスルーが必要だと主張したことを詳しく紹介している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b036f2049a7d098b46e1d4c?from=rss</guid>
+      <pubDate>Sun, 22 Nov 2026 22:39:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>32GB MacBookで動く26Bパラメータのローカルコーディングエージェント「Inkling 2 Mini」 — ループドTransformerで「小さいのに深く考える」設計</title>
+      <link>https://techfeed.io/entries/6b036dc549a7d098b46e1c85?from=rss</link>
+      <description>11月22日、Sebastian Castellanosが「Thinking Machines Unveils Inkling 2 Mini, A Powerful 26B Parameter AI Model That Runs Locally On MacBooks With Just 32GB RAM」と題した記事を公開した。注目すべきは、26Bパラメータという小型モデルでありながら、中間レイヤーを繰り返し通過させる「ループドTransformer」によって推論深度を高め、クラウドなしでコーディングエージェントとして実用的に動作するという組み合わせだ。32GB搭載のMacBookで動き、フライト中の機内モードでフライトシミュレータを数分で生成するデモも披露されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b036dc549a7d098b46e1c85?from=rss</guid>
+      <pubDate>Sun, 22 Nov 2026 22:33:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Desktop 開発のすゝめ</title>
+      <link>https://zenn.dev/peoplex_blog/articles/vscode-to-claude-desktop</link>
+      <description>はじめに
+PeopleX でプロダクト開発をしている Aki です。もともとフロントエンドのエンジニアで、最近はバックエンドの実装にも挑戦しています。
+私のメインのエディタは、ここ数年 VS Code でした。使い始めたのは前の職場にいた2018年ごろだったと思います（その前は Atom を使っていました）。ちょうど Subversion から GitHub に本格的に移り、JavaScript から TypeScript に書き換えていった時期です。
+いまは Claude Desktop の Code タブで開発のほとんどを済ませていて、VS Code は 2026年7月27日を最... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/peoplex_blog/articles/vscode-to-claude-desktop</guid>
+      <pubDate>Tue, 17 Nov 2026 03:41:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>プログラミングのド素人がAIを利用して快活CLUBの空き状況確認アプリを作った日記 - ネットに影響される人の日記</title>
+      <link>https://htnmiki.hatenablog.com/entry/2026/11/23/133843</link>
+      <description>みなさん快活CLUBを利用していますか？ 私はかなり利用しています。ひとり旅をするときの宿泊はだいたい快活CLUBです。そう、金が無いので。宿泊施設にあれこれ望まないタイプでとりあえず寝られればいい。そこに数万円とかもったいないなーという貧乏性なので。そんな貧乏自己紹介はさておき最近の快活CLUBは個室の予約... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
+      <guid isPermaLink="true">https://htnmiki.hatenablog.com/entry/2026/11/23/133843</guid>
+      <pubDate>Mon, 23 Nov 2026 04:40:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>【TLA+】AIにテストケースを書かせるな。ルールを書け</title>
+      <link>https://zenn.dev/karamage/articles/73027ee36796dc</link>
+      <description>「はて、このテストケース、誰が考えたんだっけ？ ほんとにだいじょぶ？」
+AIに頼めば、実装もテストも数秒で出て、CIが全部グリーンになって
+Approveボタンを押そうとしたとき、ふと背筋がゾッとして手が止まりました。
+なんか嫌な予感。。。
+実装を書いたのはAI
+レビューしたのもAI
+テストを書いたのも同じAI
+ま、だいじょぶでしょ！(大丈夫じゃない)
+えぇい、ままよ！ マージしちゃえ！
 
- この記事でわかること
+問い: AIがコードもテストも書く時代に、テストはどう変わるのか？
+結論: 人間は「テストケース」を書くのをやめて、「守るべきルール」を書く
 
-QAチームをAIでどう変えようとしているか
-QA工程を12個のSkillにし、チー... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/gatechnologies/articles/8bdea59269eb10</guid>
-      <pubDate>Mon, 16 Nov 2026 09:12:44 +0000</pubDate>
+理由: テストケースを考えるのは機械のほうが得意で、ル... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/karamage/articles/73027ee36796dc</guid>
+      <pubDate>Sat, 21 Nov 2026 02:12:39 +0000</pubDate>
     </item>
     <item>
       <title>Orca Botsが良さそう、何ができるのか</title>
@@ -40,13 +76,6 @@ Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのI
 最近はAIを前提にしたソフトウェア開発が必須... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</guid>
       <pubDate>Sat, 21 Nov 2026 15:14:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Googleからの検索流入が1年で40%減——メディアが「AIボットに課金する」時代に備えるAWSの設計とは</title>
-      <link>https://techfeed.io/entries/6b02208649a7d098b46dcc06?from=rss</link>
-      <description>11月21日、AWSが「How publishers can prepare their content for AI monetization on AWS」と題した記事を公開した。この記事では、AIがパブリッシャーのコンテンツを大規模に消費する一方で従来の検索トラフィックが激減している現状を踏まえ、AWSを使ってコンテンツをAI向けに直接収益化するための設計と実装方法について詳しく紹介されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b02208649a7d098b46dcc06?from=rss</guid>
-      <pubDate>Sat, 21 Nov 2026 22:51:50 +0000</pubDate>
     </item>
     <item>
       <title>自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス</title>
@@ -73,21 +102,6 @@ Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのI
       <pubDate>Wed, 18 Nov 2026 05:55:40 +0000</pubDate>
     </item>
     <item>
-      <title>最近、コードを真面目に読まなくなった</title>
-      <link>https://zenn.dev/hiromoo/articles/reading-less-preparing-more</link>
-      <description>最近、コードを真面目に読むことが減りました。
-AIに実装を任せて、出てきた差分を最初から最後まで丁寧に追う。以前ほど、そういう時間を取らなくなっています。
-決して、不真面目になったつもりはありません。
-私の開発では、前提をきちんと整えておけば、AIが出すコードは大体正しいと感じることが増えたからです。
-大体正しいものを、毎回同じ熱量で読み込む。その時間に、以前と同じだけの意味があるのか。
-それよりも、AIが正しく仕事をできる前提を整える方に、自分の時間を使う価値があるのではないかと思っています。
-
- 大体正しいコードを、毎回精読する価値
-コードを読めば、何かしら気になるところは見つかりま... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/hiromoo/articles/reading-less-preparing-more</guid>
-      <pubDate>Mon, 16 Nov 2026 15:24:23 +0000</pubDate>
-    </item>
-    <item>
       <title>作れるエンジニアから、価値を届けるエンジニアへ</title>
       <link>https://zenn.dev/kubell/articles/3c3490a3592bb1</link>
       <description>AIプロダクトグループの中山 龍 (@ryu_develop)です。
@@ -100,29 +114,6 @@ AIに実装を任せて、出てきた差分を最初から最後まで丁寧に
  はじめに... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/kubell/articles/3c3490a3592bb1</guid>
       <pubDate>Fri, 20 Nov 2026 15:50:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google CloudがAIエージェントでAirflowの障害診断〜バージョン移行を自動化 — 「何が壊れたか探す時間」をなくす新アプローチ</title>
-      <link>https://techfeed.io/entries/6b02206d49a7d098b46dcbdf?from=rss</link>
-      <description>11月21日、Google Cloudが「Scaling Airflow pipelines with AI agents on Managed Airflow」と題した記事を公開した。この記事では、AIエージェントを活用してAirflowパイプラインの障害診断・環境最適化・バージョン移行を自動化し、Black Fridayの大規模トラフィックに対応した実装事例について詳しく紹介されている。問題の本質：「何が壊れたか」を探す時間こそがコストAirflowのパイプラインが本番で落ちたとき、難しいのは修正ではなく「何を修正すべきか」の特定だ。タスクがスタックトレースもなく死ぬ。コードか、データか、環境か。手がかりはタスクログ・スケジューラーログ・ワーカーメトリクスにバラバラに散らばっている。Google CloudのManaged Service for Apache Airflow（旧Cloud Composer）は、このトラブルシューティングの「調査フェーズ」をAIエージェントで自動化する機能を提供している。記事はフィクションのECサイト「Cymbal Shops」のデータエンジニア、 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b02206d49a7d098b46dcbdf?from=rss</guid>
-      <pubDate>Sat, 21 Nov 2026 22:51:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIが爆速で開発する時代の、自動テストとの向き合い方</title>
-      <link>https://zenn.dev/daiaoki/articles/webterm-ai-era-testing</link>
-      <description>WebTerm Learnという、プロのエンジニアを目指す人のためのオンライン学習サービスを個人で開発しています。
-
-スライドで仕組みを学び、そのままブラウザの中のターミナルでコマンドを打って練習する、という形で学べます。
-
-ありがたいことに、いまは1日1校のペースで教育機関に導入していただいています！その一方で、バグを出してはいけないというプレッシャーも日に日に大きくなっています。
-
-生徒「あれ、正しいコマンドを打ってるはずなのに次に進まない…？」
-先生「おかしいな、確認したときは問題なかったんだけど…」
-
-授業で使われるサービスでは、この一言で授業が止まります。「また別の日にやりまし... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/daiaoki/articles/webterm-ai-era-testing</guid>
-      <pubDate>Thu, 19 Nov 2026 07:11:24 +0000</pubDate>
     </item>
     <item>
       <title>pstack 完全ガイド ─AIエージェントに雑なコード     を書かせない技術─</title>
