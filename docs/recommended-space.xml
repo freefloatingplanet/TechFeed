@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 17:42:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 17:13:51 +0000</lastBuildDate>
+    <item>
+      <title>「宇宙の応援団を増やしたい」漫画『宇宙兄弟』の監修者に聞く、宇宙兄弟を監修したきっかけとその思い</title>
+      <link>https://sorabatake.jp/47435/</link>
+      <description>2026年7月22日に最終巻となる第46巻が発売され、堂々の完結を迎えた漫画『宇宙兄弟』。その監修者である山方健士さんに、監修に至るまでの思いやその結果得られたものを教えていただきました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47435/</guid>
+      <pubDate>Thu, 19 Nov 2026 23:00:29 +0000</pubDate>
+    </item>
     <item>
       <title>巨星に飲み込まれた伴星の行方は？　アンドロメダ銀河の増光現象を分析した研究成果</title>
       <link>https://sorae.info/astronomy/20261120-at-2025abao.html</link>
@@ -28,13 +35,6 @@
       <description>1977年9月にNASA（アメリカ航空宇宙局）が打ち上げた惑星探査機「ボイジャー1号（Voyager 1）」は、日本時間2026年11月18日19時16分に、人工物として初めて地球から1光日（約259億km）の距離に到達… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/space/20261119-voyager-hubble.html</guid>
       <pubDate>Thu, 19 Nov 2026 12:33:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>JAXAが小惑星探査機「はやぶさ2」拡張ミッションの目的地を変更　イオンエンジン不調で</title>
-      <link>https://sorae.info/astronomy/20261118-hayabusa2.html</link>
-      <description>JAXA（宇宙航空研究開発機構）は2026年11月17日、小惑星探査機「はやぶさ2」の拡張ミッションに関する記者説明会を開催し、イオンエンジンの不調を受けた探査計画の変更について説明しました。最終目的地としていた小惑星「… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261118-hayabusa2.html</guid>
-      <pubDate>Wed, 18 Nov 2026 02:04:25 +0000</pubDate>
     </item>
     <item>
       <title>独Isar Aerospace、衛星打ち上げに初成功。7号機まで製造中【宇宙ビジネスニュース】</title>
@@ -65,18 +65,18 @@
       <pubDate>Thu, 19 Nov 2026 23:01:33 +0000</pubDate>
     </item>
     <item>
-      <title>米Umbraの新型SAR衛星が最短4日で初画像　急拡大する小型SAR市場、日本勢との違いは？</title>
-      <link>https://sorae.info/biz/20261118-umbra-13-14.html</link>
-      <description>アメリカ企業のUmbra（アンブラ）は2026年11月16日（現地時間）、同社の新型SAR（合成開口レーダー）衛星「Umbra-13」「Umbra-14」が初画像を取得したと発表しました。あわせて、今後の7機の打ち上げ枠… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/biz/20261118-umbra-13-14.html</guid>
-      <pubDate>Wed, 18 Nov 2026 07:09:31 +0000</pubDate>
-    </item>
-    <item>
       <title>史上初の緑色を含む、「白色矮星」の多様な色が判明　ただし97%は白色</title>
       <link>https://sorae.info/astronomy/20261121-color-of-white-dwarf.html</link>
       <description>天体はどのような色をして見えるのでしょうか。簡単な質問に見えますが、実際には検討しなければならない点がたくさんあります。特に一部の天体のカテゴリーでは、あまり色の研究がされていないようなものもあります。 ウォーリック大学… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261121-color-of-white-dwarf.html</guid>
       <pubDate>Sat, 21 Nov 2026 12:47:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>土星の衛星エンケラドゥスから噴き出した氷の粒子はなぜ粒ごとに異なる塩類を含むのか</title>
+      <link>https://sorae.info/astronomy/20261124-enceladus.html</link>
+      <description>ベルリン自由大学のFrank Postberg氏を筆頭とする研究チームは、土星の衛星エンケラドゥス（Enceladus）から噴き出した氷の粒子について、含まれている塩類（えんるい）が粒子ごとに異なっている理由を調べた研究… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261124-enceladus.html</guid>
+      <pubDate>Tue, 24 Nov 2026 11:16:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
