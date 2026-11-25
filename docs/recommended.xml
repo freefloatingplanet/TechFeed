@@ -7,23 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 17:13:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 16:57:54 +0000</lastBuildDate>
     <item>
-      <title>Microsoft Foundry で AI エージェントを設計するときに決める5つのこと</title>
-      <link>https://zenn.dev/microsoft/articles/daedf42c8463b8</link>
-      <description>この記事の目的
-Microsoft Foundry で AI エージェントを作るときは、データの保存先やエージェントの作成方式、接続するツールを選び、利用に必要な権限やネットワークも設計します。
-本記事では、それぞれの選択がどう関わり合うのかを理解し、エージェント設計の全体像をつかめるように、図中の 1 〜 5 に沿って整理していきます。
-
-!
-本記事は2026年11月23日時点の公式ドキュメントに基づきます。
-
-
- 1. 会話履歴やファイルをどこに保存するのか
-
-Microsoft Foundry では、Foundry リソースの下にプロジェクトを作り、その中にエージェントを作成し... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/microsoft/articles/daedf42c8463b8</guid>
-      <pubDate>Tue, 24 Nov 2026 02:59:05 +0000</pubDate>
+      <title>Claude Code のセキュリティ、2026年11月時点のベストプラクティス（サンドボックス・権限・MCP）</title>
+      <link>https://zenn.dev/happy_elements/articles/27e14ff6754044</link>
+      <description>Claude に実行を任せた Bash コマンドは、Claude Code を起動したマシンの上で、自分のユーザー権限で動きます。Mac のターミナルで起動したなら、その Mac です。サンドボックスをオンにしても動く場所は同じで、変わるのは、実行中のコマンドがアクセスできるファイルと通信先の制限です。
+2026 年 11 月時点の公式ドキュメントと changelog をもとに、Claude Code CLI の権限ルール、Bash サンドボックス、MCP の設定をサンプルとチェックリストにまとめました。認証情報を使わずに、ダミーファイルで読み取り制限を確認する手順も載せています。
+実... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/happy_elements/articles/27e14ff6754044</guid>
+      <pubDate>Wed, 25 Nov 2026 03:53:12 +0000</pubDate>
     </item>
     <item>
       <title>Orca Botsが良さそう、何ができるのか</title>
@@ -57,51 +49,74 @@ Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのI
       <pubDate>Mon, 23 Nov 2026 17:37:18 +0000</pubDate>
     </item>
     <item>
-      <title>自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス</title>
-      <link>https://zenn.dev/nttdata_tech/articles/9562962cc181a1</link>
-      <description>自分の仕事を、コーディングAgentに自律的に進めてほしい。
-一度伝えたことは覚えていて、それを踏まえて、仕事の種類を問わず「私の代わりに」動いてほしい。
-これが一番の動機で、2026年7月に、自律作業のための個人のハーネスを作り始めました。
-ほかにも困っていたことがあります。今でこそOrcaのように、いろいろなコーディングAgentを複数のターミナルで同じように扱える開発環境（ADE: Agentic Development Environment）がありますが、当時は過去の作業を追えない、同じ指示を何度もしている、Claude CodeとCodexで設定が分かれていく、という状態でし... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/9562962cc181a1</guid>
-      <pubDate>Thu, 19 Nov 2026 07:28:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>「松屋」の一人負けなのか？「吉野家」「すき家」と明暗を分けた既存店売上、その差はどこにあるのか #エキスパートトピ（三輪大輔） - エキスパート - Yahoo!ニュース</title>
-      <link>https://news.yahoo.co.jp/expert/articles/c6b02eabde817393055dacbd810b748a6637ae39</link>
-      <description>既存店売上の伸び悩みが課題となっている「松屋」。10月には牛めしを値上げし、収益性の改善を図っている（筆者撮影） 最初に断っておきたい。牛丼チェーンのなかで、私が最もよく利用するのは「松屋」である。その松屋の業績が気になっている。 松屋フーズホールディングスが11月13日に発表した中間決算は、売上高が前... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/expert/articles/c6b02eabde817393055dacbd810b748a6637ae39</guid>
-      <pubDate>Tue, 24 Nov 2026 03:38:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>「コードを書く」から「迷わず判断する」へ——AIエージェント時代の開発ワークフローを自作ツールで再設計した話</title>
-      <link>https://zenn.dev/syarihu/articles/ba25f243ca79ed</link>
-      <description>今北産業
+      <title>アウトプットの「質」ってじゃあなんなんだよ</title>
+      <link>https://zenn.dev/watany/articles/1efe3adea67dd5</link>
+      <description>はじめに
+登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。
 
-AIエージェントに並行して作業を任せるためのツールを、使いながら2か月作り直し続け、iTerm2のタブからボード（いまはMacアプリにもなった）とtmuxで回す形になった
-実装やリファクタはほぼAIに任せ、11月中旬までにおよそ440本のPRをマージした一方、UI/UXは任せきれず、画面の骨格を1か月で5回作り直した
-いちばんストレスが減ったのは、確認待ちの画面を「依頼 → 調べたこと → 計画 → 質問」の順にして、上から読めば答えられるようにしたこと
+ チェックリスト
+他にもあるかもしれませんが、1番近いなと思うものを選んでください
 
+ 実験系(やってみた)
 
- はじめに
-こんにちは。Androidエンジニアの@syarihuです。
-2026年9月に「常駐ハブと作業ワーカー... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/syarihu/articles/ba25f243ca79ed</guid>
-      <pubDate>Mon, 23 Nov 2026 23:00:05 +0000</pubDate>
+公式ドキュメントからの逸脱はあるか？
+　　- 差分や制約があると面白い
+　　- ドキュメント外のナレッジは知りたい
+公式ドキュメントの逸脱を見つけられたか？
+　　- できると書いてあるのに実はできないところはみんな... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/watany/articles/1efe3adea67dd5</guid>
+      <pubDate>Wed, 25 Nov 2026 11:31:18 +0000</pubDate>
     </item>
     <item>
-      <title>AWSのAIエージェントフレームワーク「Strands」が大型アップデート — ラベリングコスト98%削減の判断特化モデルと、「YOLOモード」の暴走を封じるサンドボックスを同時投入</title>
-      <link>https://techfeed.io/entries/6b04c50349a7d098b46e8331?from=rss</link>
-      <description>11月24日、SiliconAngleが「AWS is making AI agents more decisive and secure with its latest Strands updates」と題した記事を公開した。AWSがオープンソースのエージェント開発フレームワーク「Strands Agents」を大幅アップデートし、判断精度の向上とセキュリティ強化という2つの課題に同時に対処した内容が詳しく紹介されている。ラベリングコストを98%削減——Strands Decider v2の実力今回のアップデートの目玉は、Strands Decider v2という新しいファミリーの「決定モデル（decision model）」だ。決定モデルとは、通常のLLMとは異なり、あらかじめ定められた選択肢に対して確率スコアを割り当てることに特化したモデルを指す。テキスト生成ではなく「どれを選ぶか」の判断に集中させることで、エージェントのワークフロー効率を高める設計だ。AWSは2026年10月に初代Strands Deciderを公開しており、今回はその第2世代となる。v2ではGoogleのGe (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b04c50349a7d098b46e8331?from=rss</guid>
-      <pubDate>Mon, 23 Nov 2026 22:58:11 +0000</pubDate>
+      <title>車のタッチスクリーンをGeminiの音声操作で代替できる車種が登場 — Android AutoのGeminiとは別物、エアコンやシートヒーターまで制御可能</title>
+      <link>https://techfeed.io/entries/6b0617fb49a7d098b46f42e7?from=rss</link>
+      <description>11月23日、MakeUseOfが「Gemini can replace the touchscreen menus in your car, and you may already own one」と題した記事を公開した。この記事では、GeminiをAndroid Auto/CarPlayより深く車両に統合した「Google built-in」が、タッチスクリーン操作を音声で代替できる仕組みと対応車種について詳しく紹介されている。エアコンの風量調整からシートヒーターのオン／オフまで、声ひとつで車両機能を直接操作できるという点が従来の車載アシスタントとの大きな違いであり、すでにこの機能を搭載した車を所有しているケースもある。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b0617fb49a7d098b46f42e7?from=rss</guid>
+      <pubDate>Tue, 24 Nov 2026 23:04:27 +0000</pubDate>
     </item>
     <item>
-      <title>既存製品にAIを組み込む際、専門チームを分離すると何が起きるか — ノルウェー金融機関のケーススタディが示す組織設計の落とし穴</title>
-      <link>https://techfeed.io/entries/6b04c4f249a7d098b46e8311?from=rss</link>
-      <description>2026年11月23日、Viktoria StrayらがarXiv上で「Adopting Embedded AI Through an Innovation Team」と題した論文プレプリントを公開した。※なお、論文URLに含まれるarXiv ID「2611」は通常の年月表記（YYMM形式）として存在しえない値であり、実際のIDに誤りがある可能性がある。読者は元URLを直接確認のうえ参照されたい。この論文では、ソフトウェア組織が既存製品にAIを組み込む（Embedded AI）際、一時的なイノベーションチームをどう編成・運営すべきかについて詳しく論じられている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b04c4f249a7d098b46e8311?from=rss</guid>
-      <pubDate>Mon, 23 Nov 2026 22:57:54 +0000</pubDate>
+      <title>結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜</title>
+      <link>https://zenn.dev/algomatic/articles/ece749a7e3cb24</link>
+      <description>こんにちは。11月より、Algomaticでエンジニアをしているひさふるです。
+最近、AIに関連するワードで"オントロジー"という用語をよく耳にします。
+「オントロジーを使えば企業のデータを文脈としてAIに理解させられる」のように説明されることも多く、AI時代の企業のデータの持ち方として今非常に注目されています。AIの会社を名乗る我々Algomaticでも、オントロジーの活用は避けては通れず、今様々な領域でオントロジー活用にチャレンジしています。
+しかしこの"オントロジー"、概念自体が非常に複雑であり、また人によって"オントロジー&amp;qu... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/algomatic/articles/ece749a7e3cb24</guid>
+      <pubDate>Wed, 25 Nov 2026 09:23:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>MetaのAIエージェント「Muse」は広告なしでInstagramの広告収益を押し上げている — エージェントECシェア51%という数字が示す新しいマネタイズ設計</title>
+      <link>https://techfeed.io/entries/6b0617d849a7d098b46f42dd?from=rss</link>
+      <description>11月24日、CNBCが「How Meta is using Instagram to get an ad boost from its Muse personal AI agent」と題した記事を公開した。MetaのAIエージェント「Muse」が広告を持たない設計でありながら、エージェントによる注文全体の51%を占めるという市場シェアを背景に、Instagramの広告ビジネスを間接的に押し上げているメカニズムについて、複数の関係者への取材をもとに詳しく報じている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b0617d849a7d098b46f42dd?from=rss</guid>
+      <pubDate>Tue, 24 Nov 2026 23:03:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Corpus2Skillに近づけた「階層ナビゲーション型RAG」と、ベクトルDB版RAGを「どの段階で失敗したか」まで比べてみた</title>
+      <link>https://zenn.dev/aiforall/articles/133752ce2d97ad</link>
+      <description>はじめに
+前回の記事では、ベクトルDBを使わずにLLMが目次を辿って文書を探す「階層ナビゲーション型RAG」を、Corpus2Skillを参考に自作し、ベクトルDB版RAGと比べました。28文書・20問の比較で、正答数は同等という結果でした。
+
+この記事を公開したあと、次のコメントをいただきました。
+
+正解文書への到達と、回答に必要な箇所を渡せたかを分けた分析が参考になりました。次に比較するなら、各問の必須根拠を短いスパンで付与し、8,000文字への切り詰め後に残った根拠の割合も見ると、ナビゲーションと証拠選択の失敗をさらに切り分けられそうです。
+
+前回の実装は、Corpus2Ski... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/aiforall/articles/133752ce2d97ad</guid>
+      <pubDate>Wed, 25 Nov 2026 02:35:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方</title>
+      <link>https://zenn.dev/mediaforce/articles/27df1f22a00546</link>
+      <description>はじめに
+株式会社メディアフォースでエンジニアをしている池田です。自社プロダクトの開発を担当しています。
+弊社の開発チームは、設計や実装にClaude Codeを利用しています。
+周りのエンジニアに勧められたことをきっかけに、最近はMatt PocockのSkillsを利用しています。
+このSkillsは2026年春頃から話題になっていたgrill-me（grilling）[1]を含んだスキル集です。
+仕様の曖昧さを排除しながら設計できる便利さを感じつつも、質問の多さに疲れたり、途中で仕事の進め方を見失ったりと、時折使いこなせていないと感じることも出てきました。
+そこで、公式ドキュメ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mediaforce/articles/27df1f22a00546</guid>
+      <pubDate>Tue, 24 Nov 2026 22:30:05 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った</title>
@@ -118,21 +133,6 @@ Markdown が見やすく、コードも Git の変更差分もその場で見ら
 Slack を... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/nexta_/articles/a3ff76a9f98f1c</guid>
       <pubDate>Tue, 24 Nov 2026 02:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>コードを全部は読まずにClaude Codeで本番リリースするためにしたこと</title>
-      <link>https://zenn.dev/teradox_blog/articles/8ec76cc0d9e2bb</link>
-      <description>はじめに
-2026年10月30日、ゴルフスクール検索・予約ポータル「ゴルフスクールナビ」のリニューアル版をリリースしました。開発は6月10日に始めました。
-普段は Laravel が中心で、今回は特に、要件に合わせた少し複雑な認可まわりに苦戦しました。
-先に書いておくと、リリースしたコードのすべてを私が読み、理解したわけではありません。実装の多くは AI（Claude Code）に任せていました。
-この記事では、それでも本番にリリースするためにしたことを書きます。主に次の3つです。
-
-規約で AI の判断を減らした
-設計と実装を分け、並列で進められるようにした
-人が見る場所を絞り、残... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/teradox_blog/articles/8ec76cc0d9e2bb</guid>
-      <pubDate>Mon, 23 Nov 2026 21:20:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
