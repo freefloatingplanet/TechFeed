@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 25 Nov 2026 16:57:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 16:37:04 +0000</lastBuildDate>
     <item>
-      <title>記事：非決定性を考慮したエンジニアリング：AIが作成した疑わしいレポートの評価、検証、およびリリースゲート</title>
-      <link>https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>GenAIをハイリスクな本番環境に移行させるには、非決定性をエンジニアリング上の問題として扱う必要があります。このアーキテクチャ設計図は、エンジニアリングリーダーとアーキテクトに対し、知識グラフ、二層評価ジャッジ、CI/CDリリースゲート、ゴールデンデータセットに対する回帰テストを使用して、ゼロ幻覚コンプライアンスを維持しながらドラフト作成を自動化する、信頼性の高いエージェントワークフローを構築する方法を示します。Ritesh Modi、Sasidhar Gudala著 (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Tue, 24 Nov 2026 09:30:00 +0000</pubDate>
+      <title>AWS Lambda、8年間15分だったタイムアウトを30分に倍増</title>
+      <link>https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>AWSは、オンデマンドLambdaイベント関数の最大タイムアウトを、すべての商用リージョンで15分から30分に引き上げました。オプトインや料金改定は不要です。この制限は2018年から維持されていました。AWSの投稿では、コストとして、同じリクエストレートでの同時実行数の2倍、SQSの可視性タイムアウトが3時間、Kafkaマッピングの再作成が必要になることなどが挙げられています。実務担当者はこの変更を歓迎する一方で、他の場所で処理すべきものは何かと疑問を呈しています。執筆：Steef-Jan Wiggers (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Wed, 25 Nov 2026 07:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

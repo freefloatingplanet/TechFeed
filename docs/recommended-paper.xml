@@ -7,13 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 25 Nov 2026 16:57:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 16:37:03 +0000</lastBuildDate>
     <item>
-      <title>凸凹型強化学習</title>
-      <link>https://arxiv.org/abs/2610.09108v2</link>
-      <description>方策学習は、今日、強化学習の最も重要で多額の投資が行われている多くの応用を支えています。しかし、その基盤となる最適化問題（期待収益の最大化）は、直接的な方策パラメータ化の下でも非凸であることが知られており、この分野では、信頼領域制約の下で収益の凸代理近似を最適化することで、この問題を回避するという対応が主流でした（NPG、TRPO、PPO、AWR）。本稿では、この一見構造化されていない問題が、実際には構造化されていないわけではないことを示します。対数密度比座標 $y := \log[π/π_n]$ では、決定ごとの重要度サンプリング（PDIS）によって計算可能な、反復ごとの正確な目的関数は、凸の差制約付き凸の差（DC制約付きDC）プログラムです。この構造により、代理近似を超えることができます。解釈可能な軸に沿って、CPI、NPG、TRPO、およびAWRを特殊なケースとして復元し、連続する決定を結合するマルチステップ軸kを開きます。反復ごとのプログラムを、凸差分問題の標準ソルバーである逐次凸計画法（SCP）で解き、条件付き外ループ性能境界とともに、理論的アルゴリズムの内ループ降下と極限点 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2610.09108v2</guid>
-      <pubDate>Tue, 06 Oct 2026 20:59:21 +0000</pubDate>
+      <title>潜在空間表現を用いた海洋領域認識の向上</title>
+      <link>https://arxiv.org/abs/2611.34899v1</link>
+      <description>本研究では、地理空間基盤モデルTerraMindの観点から、海洋領域認識（MDA）のための地球観測（EO）埋め込みの斬新な応用例を提示する。このアプローチは、元のSentinel-1画像ではなく、圧縮された潜在空間表現を直接操作することで、運用EO処理をますます制約するデータ重力ボトルネックに直接対処し、Embed2Scaleプロジェクトの目標に合致する。具体的には、合成開口レーダー（SAR）画像の潜在空間表現である圧縮埋め込みの線形および非線形プロービングを用いて、Sentinel-1 GRD画像から船舶を検出、位置特定、および特徴付けを行う。船舶検出ではROC-AUCが0.95を達成し、船舶位置特定では全長100mを超える船舶で中央値誤差が約300m、船舶AISタイプコード分類では大部分のクラスで62%の精度を達成した。ただし、後者は船舶の長さと高い相関関係にある。これらの結果は、現実世界のシナリオにおける詳細なMDA理解に地理空間基盤モデル（GeoFM）を適用した場合の、その潜在能力と現状の限界の両方を明らかにしています。
+
+さらに、約2,000枚のSentinel-1画像と、商 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.34899v1</guid>
+      <pubDate>Wed, 25 Nov 2026 18:51:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

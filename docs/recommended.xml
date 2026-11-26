@@ -7,132 +7,76 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 16:57:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 16:36:56 +0000</lastBuildDate>
     <item>
-      <title>Claude Code のセキュリティ、2026年11月時点のベストプラクティス（サンドボックス・権限・MCP）</title>
-      <link>https://zenn.dev/happy_elements/articles/27e14ff6754044</link>
-      <description>Claude に実行を任せた Bash コマンドは、Claude Code を起動したマシンの上で、自分のユーザー権限で動きます。Mac のターミナルで起動したなら、その Mac です。サンドボックスをオンにしても動く場所は同じで、変わるのは、実行中のコマンドがアクセスできるファイルと通信先の制限です。
-2026 年 11 月時点の公式ドキュメントと changelog をもとに、Claude Code CLI の権限ルール、Bash サンドボックス、MCP の設定をサンプルとチェックリストにまとめました。認証情報を使わずに、ダミーファイルで読み取り制限を確認する手順も載せています。
-実... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/happy_elements/articles/27e14ff6754044</guid>
-      <pubDate>Wed, 25 Nov 2026 03:53:12 +0000</pubDate>
+      <title>MetaのAIエージェント「Muse」による買い物をAmazonがブロックしている件について「解除」する方向での提携について協議中との報道</title>
+      <link>https://gigazine.net/news/20261126-muse-amazon-discuss/</link>
+      <description>AIエージェントを使いやすいアプリに落とし込んだMetaの「Muse」は、40日間で1000万ダウンロードされるなど高い人気を集めました。このMuseをAmazonがブロックしている件で、AmazonとMetaがブロックを解除する方針で協議していると報じられました。 Exclusive: Meta and Amazon discuss ending Muse blockade; ads, sear... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
+      <guid isPermaLink="true">https://gigazine.net/news/20261126-muse-amazon-discuss/</guid>
+      <pubDate>Thu, 26 Nov 2026 10:04:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Personal Agent Protocol (Poppy) が解く問題と仕組み</title>
+      <link>https://zenn.dev/sierra_japan/articles/0b9ba590232345</link>
+      <description>こんにちは、Sierra で Agent Engineer をしている konippi です。 この度、Sierra Japan の有志で Engineering Blog を始めました 🎉🎉🎉 記念すべき最初の記事では、パーソナル AI エージェントと企業をつなぐオープンなプロトコル、Personal Agent Protocol を取り上げます。 Meta の Muse のように、ユーザーの代わりに予約や買い物、問い合わせをこなすパーソナル AI エージェントが増えています。一方で、企業側にはエージェントを受け入れる仕組みがありません。アクセスしてきたのが本人なのか、本人に頼まれたエ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/sierra_japan/articles/0b9ba590232345</guid>
+      <pubDate>Tue, 24 Nov 2026 23:30:05 +0000</pubDate>
     </item>
     <item>
       <title>Orca Botsが良さそう、何ができるのか</title>
       <link>https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</link>
-      <description>はじめに
-こんにちは！KGモーターズの中村です！
-KGモーターズは、1人乗り小型 EV mibot を開発しているスタートアップです。
-
-今回は、最近リリースされた Orca Bots についてのお話です。
-普段からAI Agentを使って開発しているのですが、Orca Botsはなかなか面白かったので、実際に触ってみた内容を簡単にまとめようと思います。
-
- Orcaとは
-まず最初にOrcaについて。
-https://orca.dev/
-Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのIDEです。
-最近はAIを前提にしたソフトウェア開発が必須... (source: Zennのトレンド)</description>
+      <description>こんにちは！KGモーターズの中村です！ KGモーターズは、1人乗り小型 EV mibot を開発しているスタートアップです。 今回は、最近リリースされた Orca Bots についてのお話です。 普段からAI Agentを使って開発しているのですが、Orca Botsはなかなか面白かったので、実際に触ってみた内容を簡単にまとめようと思います。 まず最初にOrcaについて。 Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのIDEです。 最近はAIを前提にしたソフトウェア開発が必須ですが、そんなAI Agent時代だと今までコーディングを前提としてい... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</guid>
       <pubDate>Sat, 21 Nov 2026 15:14:13 +0000</pubDate>
     </item>
     <item>
-      <title>コーディングエージェントが変えたOSS開発のプロセスと喜び</title>
-      <link>https://zenn.dev/cybergarage/articles/5ee7ac6b3b0565</link>
-      <description>この記事は、2026年11月11日に公開した英語記事 Coding Agents Are Changing How I Build Open Source and Why I Do It の翻訳記事です。
-
- この記事の要点
-
-停滞していたOSSの開発や保守が再び動き出し、ユーザーからの不具合報告やセキュリティ課題にも手をつけられるようになった。
-並行して進められる仕事は増えたが、次々と判断を迫られる疲れがあり、自分の手でコードを書いていた頃とは楽しさの質が変わった。
-自分で代わりを作りやすくなると、既存のOSSを使う理由や貢献する意味も変わってくる。それでも、知見を持ち寄り一緒に保守... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/cybergarage/articles/5ee7ac6b3b0565</guid>
-      <pubDate>Mon, 23 Nov 2026 17:37:18 +0000</pubDate>
+      <title>MetaのAIエージェント「Muse」が英国で正式展開——仮想カード決済で本物のカード情報に触れずに買い物・予約・払い戻し交渉まで代行</title>
+      <link>https://techfeed.io/entries/6b076a1049a7d098b46ffdce?from=rss</link>
+      <description>11月24日、Metaが「Introducing Muse in the UK: A Personal AI Agent You Control」と題した記事を公開した。AIエージェントが「実際に購買や予約を代行する」段階に各社が踏み込み始める中、Metaは英国でパーソナルAIエージェント「Muse」の正式提供を開始した。注目点は機能の広さだけでなく、ユーザーの実際のカード情報にエージェントが触れることなく決済を完結させる仕組みにある。クリスマスショッピングのリスト作成から格安エネルギープランの探索、Instagramの動画から旅行の行程表生成、そして払い戻し交渉まで、Museが代行するタスクの幅は従来のAIアシスタントとは一線を画す。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b076a1049a7d098b46ffdce?from=rss</guid>
+      <pubDate>Wed, 25 Nov 2026 23:06:56 +0000</pubDate>
     </item>
     <item>
-      <title>アウトプットの「質」ってじゃあなんなんだよ</title>
-      <link>https://zenn.dev/watany/articles/1efe3adea67dd5</link>
-      <description>はじめに
-登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。
-
- チェックリスト
-他にもあるかもしれませんが、1番近いなと思うものを選んでください
-
- 実験系(やってみた)
-
-公式ドキュメントからの逸脱はあるか？
-　　- 差分や制約があると面白い
-　　- ドキュメント外のナレッジは知りたい
-公式ドキュメントの逸脱を見つけられたか？
-　　- できると書いてあるのに実はできないところはみんな... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/watany/articles/1efe3adea67dd5</guid>
-      <pubDate>Wed, 25 Nov 2026 11:31:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>車のタッチスクリーンをGeminiの音声操作で代替できる車種が登場 — Android AutoのGeminiとは別物、エアコンやシートヒーターまで制御可能</title>
-      <link>https://techfeed.io/entries/6b0617fb49a7d098b46f42e7?from=rss</link>
-      <description>11月23日、MakeUseOfが「Gemini can replace the touchscreen menus in your car, and you may already own one」と題した記事を公開した。この記事では、GeminiをAndroid Auto/CarPlayより深く車両に統合した「Google built-in」が、タッチスクリーン操作を音声で代替できる仕組みと対応車種について詳しく紹介されている。エアコンの風量調整からシートヒーターのオン／オフまで、声ひとつで車両機能を直接操作できるという点が従来の車載アシスタントとの大きな違いであり、すでにこの機能を搭載した車を所有しているケースもある。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0617fb49a7d098b46f42e7?from=rss</guid>
-      <pubDate>Tue, 24 Nov 2026 23:04:27 +0000</pubDate>
+      <title>TenkaCloudSimulator 開発日記：ChatGPTのDotで開発が自律的に続く仕組みをつくる</title>
+      <link>https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126</link>
+      <description>この記事は2026年11月時点の開発記録です。TenkaCloudSimulatorの実装を、ChatGPTのDotとサブエージェントで進めています。今回は、Issueを渡してから実装、レビュー、マージまで回すために、実際に入れた設定と、途中でやめた設定を紹介します。 AWSのAPIを使うアプリが手元で動くかを確認するだけなら、対応済みの機能はAWS公式エミュレーターをそのまま使えば十分です。公式は追加料金なしで使えます。一方、実クラウドでチームごとに環境を用意すれば利用料がかかり、商用エミュレーターにも有料プランがあります。費用を抑えつつ、参加者がAWS・Azure・Google Cl... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126</guid>
+      <pubDate>Thu, 26 Nov 2026 03:59:02 +0000</pubDate>
     </item>
     <item>
       <title>結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜</title>
       <link>https://zenn.dev/algomatic/articles/ece749a7e3cb24</link>
-      <description>こんにちは。11月より、Algomaticでエンジニアをしているひさふるです。
-最近、AIに関連するワードで"オントロジー"という用語をよく耳にします。
-「オントロジーを使えば企業のデータを文脈としてAIに理解させられる」のように説明されることも多く、AI時代の企業のデータの持ち方として今非常に注目されています。AIの会社を名乗る我々Algomaticでも、オントロジーの活用は避けては通れず、今様々な領域でオントロジー活用にチャレンジしています。
-しかしこの"オントロジー"、概念自体が非常に複雑であり、また人によって"オントロジー&amp;qu... (source: Zennのトレンド)</description>
+      <description>こんにちは。11月より、Algomaticでエンジニアをしているひさふるです。 最近、AIに関連するワードで"オントロジー"という用語をよく耳にします。 「オントロジーを使えば企業のデータを文脈としてAIに理解させられる」のように説明されることも多く、AI時代の企業のデータの持ち方として今非常に注目されています。AIの会社を名乗る我々Algomaticでも、オントロジーの活用は避けては通れず、今様々な領域でオントロジー活用にチャレンジしています。 しかしこの"オントロジー"、概念自体が非常に複雑であり、また人によって"オントロジー"が指す範囲が異なることもあるため解説記事を見てもその本質... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/algomatic/articles/ece749a7e3cb24</guid>
       <pubDate>Wed, 25 Nov 2026 09:23:05 +0000</pubDate>
     </item>
     <item>
-      <title>MetaのAIエージェント「Muse」は広告なしでInstagramの広告収益を押し上げている — エージェントECシェア51%という数字が示す新しいマネタイズ設計</title>
-      <link>https://techfeed.io/entries/6b0617d849a7d098b46f42dd?from=rss</link>
-      <description>11月24日、CNBCが「How Meta is using Instagram to get an ad boost from its Muse personal AI agent」と題した記事を公開した。MetaのAIエージェント「Muse」が広告を持たない設計でありながら、エージェントによる注文全体の51%を占めるという市場シェアを背景に、Instagramの広告ビジネスを間接的に押し上げているメカニズムについて、複数の関係者への取材をもとに詳しく報じている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0617d849a7d098b46f42dd?from=rss</guid>
-      <pubDate>Tue, 24 Nov 2026 23:03:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Corpus2Skillに近づけた「階層ナビゲーション型RAG」と、ベクトルDB版RAGを「どの段階で失敗したか」まで比べてみた</title>
-      <link>https://zenn.dev/aiforall/articles/133752ce2d97ad</link>
-      <description>はじめに
-前回の記事では、ベクトルDBを使わずにLLMが目次を辿って文書を探す「階層ナビゲーション型RAG」を、Corpus2Skillを参考に自作し、ベクトルDB版RAGと比べました。28文書・20問の比較で、正答数は同等という結果でした。
-
-この記事を公開したあと、次のコメントをいただきました。
-
-正解文書への到達と、回答に必要な箇所を渡せたかを分けた分析が参考になりました。次に比較するなら、各問の必須根拠を短いスパンで付与し、8,000文字への切り詰め後に残った根拠の割合も見ると、ナビゲーションと証拠選択の失敗をさらに切り分けられそうです。
-
-前回の実装は、Corpus2Ski... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/aiforall/articles/133752ce2d97ad</guid>
-      <pubDate>Wed, 25 Nov 2026 02:35:47 +0000</pubDate>
-    </item>
-    <item>
       <title>なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方</title>
       <link>https://zenn.dev/mediaforce/articles/27df1f22a00546</link>
-      <description>はじめに
-株式会社メディアフォースでエンジニアをしている池田です。自社プロダクトの開発を担当しています。
-弊社の開発チームは、設計や実装にClaude Codeを利用しています。
-周りのエンジニアに勧められたことをきっかけに、最近はMatt PocockのSkillsを利用しています。
-このSkillsは2026年春頃から話題になっていたgrill-me（grilling）[1]を含んだスキル集です。
-仕様の曖昧さを排除しながら設計できる便利さを感じつつも、質問の多さに疲れたり、途中で仕事の進め方を見失ったりと、時折使いこなせていないと感じることも出てきました。
-そこで、公式ドキュメ... (source: Zennのトレンド)</description>
+      <description>株式会社メディアフォースでエンジニアをしている池田です。自社プロダクトの開発を担当しています。 弊社の開発チームは、設計や実装にClaude Codeを利用しています。 周りのエンジニアに勧められたことをきっかけに、最近はMatt PocockのSkillsを利用しています。 このSkillsは2026年春頃から話題になっていたgrill-me（grilling）を含んだスキル集です。 仕様の曖昧さを排除しながら設計できる便利さを感じつつも、質問の多さに疲れたり、途中で仕事の進め方を見失ったりと、時折使いこなせていないと感じることも出てきました。 そこで、公式ドキュメントや彼の発言、実際... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/mediaforce/articles/27df1f22a00546</guid>
       <pubDate>Tue, 24 Nov 2026 22:30:05 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った</title>
       <link>https://zenn.dev/nexta_/articles/a3ff76a9f98f1c</link>
-      <description>Claude Code は、VSCode の拡張機能で使うのが好きだ。
-Markdown が見やすく、コードも Git の変更差分もその場で見られる。
-パネルを横に並べられるので、セッション同士が隠れない。VSCode から離れずに済む。
-ただ、セッションを5つほど並べると困ることが出てくる。
-一番困ったのは、パネルの見出しが短くて、どれが何の作業をしているのか一目で分からないことだった。
-一時期はメモ帳にパネルの並び順と同じ順で、それぞれ何をしているかを書いていた。
-困りごとはほかにもあった。
-
-どれが自分の返事を待っているのか、パネルを1つずつ見て回らないと分からない
-Slack を... (source: Zennのトレンド)</description>
+      <description>Claude Code は、VSCode の拡張機能で使うのが好きだ。 Markdown が見やすく、コードも Git の変更差分もその場で見られる。 パネルを横に並べられるので、セッション同士が隠れない。VSCode から離れずに済む。 ただ、セッションを5つほど並べると困ることが出てくる。 一番困ったのは、パネルの見出しが短くて、どれが何の作業をしているのか一目で分からないことだった。 一時期はメモ帳にパネルの並び順と同じ順で、それぞれ何をしているかを書いていた。 困りごとはほかにもあった。 どれが自分の返事を待っているのか、パネルを1つずつ見て回らないと分からない Slack を読... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/nexta_/articles/a3ff76a9f98f1c</guid>
       <pubDate>Tue, 24 Nov 2026 02:30:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>マーダーミステリーのシナリオを形式手法で検証しようとしたら、バグと曖昧さが見つかった</title>
+      <link>https://zenn.dev/henteko/articles/ed8d1458246d7a</link>
+      <description>形式手法の勉強のために、マーダーミステリーのシナリオの矛盾を検出するCLIを開発しました。 決まった仕様(JSON)でシナリオを記述すると、到達しないエンディングがあるなど、矛盾を指摘してくれます。 これでAIによって自動で作成したシナリオが矛盾がないものになっているかを機械的に判定することができるようになりました。マーダーミステリーのシナリオジェネレーターが作れるってことですね、夢がある。 またHTMLで人間が見やすいようにシナリオと検証結果を表示する機能もあります。 マーダーミステリーのシナリオは各キャラクターごとにハンドアウトというルールが定義されており、そのルールに則ってプレイヤ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/henteko/articles/ed8d1458246d7a</guid>
+      <pubDate>Tue, 24 Nov 2026 16:45:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude CodeとLLM Wikiで全国の自治体の入札参加資格を、一人で回す</title>
+      <link>https://zenn.dev/wisevine/articles/97b7ba8db70657</link>
+      <description>入札参加資格は、自治体ごとにやり方が違います。 申請の窓口（電子申請、紙、複数自治体の共同受付） 様式 必要な書類 締切 全国の分を一人でやるのは、正直しんどいです。 これまでは、要綱を読んで、様式を集めて、書類を書いて、を自治体ごとに繰り返していました。 目指したのは「話しているうちに終わっている」状態です。 調べる、読む、まとめる、書き込む、は Claude Code と一緒に進める 実印、電子認証、送信ボタンだけは人が押す（書類の郵送の場合はもちろん） 自治体の名前を伝えると、公式の窓口を探すところから始まります。 流れは6段階です。 守るルールは4つだけです。 要件は自治体の公式... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/wisevine/articles/97b7ba8db70657</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
