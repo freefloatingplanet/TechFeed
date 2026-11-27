@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 26 Nov 2026 16:37:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 16:22:33 +0000</lastBuildDate>
     <item>
-      <title>AWS Lambda、8年間15分だったタイムアウトを30分に倍増</title>
-      <link>https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>AWSは、オンデマンドLambdaイベント関数の最大タイムアウトを、すべての商用リージョンで15分から30分に引き上げました。オプトインや料金改定は不要です。この制限は2018年から維持されていました。AWSの投稿では、コストとして、同じリクエストレートでの同時実行数の2倍、SQSの可視性タイムアウトが3時間、Kafkaマッピングの再作成が必要になることなどが挙げられています。実務担当者はこの変更を歓迎する一方で、他の場所で処理すべきものは何かと疑問を呈しています。執筆：Steef-Jan Wiggers (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Wed, 25 Nov 2026 07:02:00 +0000</pubDate>
+      <title>MozillaがMistralと提携し、FirefoxスマートウィンドウにオープンウェイトAIモデルを導入</title>
+      <link>https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>MozillaはMistral AIと提携し、現在ベータ版として提供中のFirefoxのスマートウィンドウAIアシスタントに、オープンウェイトモデルであるMistral Small 4を導入しました。フランス、米国、カナダのユーザーに推奨されています。ユーザーは複数のモデルから選択でき、Mistralはデータ保持をゼロにすることに同意しています。ベータ版のフィードバックは賛否両論です。執筆：Daniel Curtis (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Fri, 27 Nov 2026 06:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

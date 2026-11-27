@@ -7,41 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 16:36:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 16:22:26 +0000</lastBuildDate>
     <item>
-      <title>MetaのAIエージェント「Muse」による買い物をAmazonがブロックしている件について「解除」する方向での提携について協議中との報道</title>
-      <link>https://gigazine.net/news/20261126-muse-amazon-discuss/</link>
-      <description>AIエージェントを使いやすいアプリに落とし込んだMetaの「Muse」は、40日間で1000万ダウンロードされるなど高い人気を集めました。このMuseをAmazonがブロックしている件で、AmazonとMetaがブロックを解除する方針で協議していると報じられました。 Exclusive: Meta and Amazon discuss ending Muse blockade; ads, sear... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://gigazine.net/news/20261126-muse-amazon-discuss/</guid>
-      <pubDate>Thu, 26 Nov 2026 10:04:37 +0000</pubDate>
+      <title>分離推論の KV 転送を push と pull で整理する</title>
+      <link>https://zenn.dev/tosshi/articles/4e75a768f14852</link>
+      <description>prefill と decode を別のインスタンスで動かす分離推論では、prefill が作った KV キャッシュを decode へ運ぶ転送が、最初のトークンが出るまでの時間、TTFT に直接効きます。分離推論そのものは「P/D Disaggregated Inference with LMCache - 1」で説明しています。vLLM の公式ブログは 2026 年 10 月 14 日に、prefill が decode へ書き込む push 型の NIXL コネクタを紹介し、TTFT が大きく縮んだと報告しています。この記事では、この push と従来の pull を中心に、vLL... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/tosshi/articles/4e75a768f14852</guid>
+      <pubDate>Thu, 26 Nov 2026 18:29:14 +0000</pubDate>
     </item>
     <item>
-      <title>Personal Agent Protocol (Poppy) が解く問題と仕組み</title>
-      <link>https://zenn.dev/sierra_japan/articles/0b9ba590232345</link>
-      <description>こんにちは、Sierra で Agent Engineer をしている konippi です。 この度、Sierra Japan の有志で Engineering Blog を始めました 🎉🎉🎉 記念すべき最初の記事では、パーソナル AI エージェントと企業をつなぐオープンなプロトコル、Personal Agent Protocol を取り上げます。 Meta の Muse のように、ユーザーの代わりに予約や買い物、問い合わせをこなすパーソナル AI エージェントが増えています。一方で、企業側にはエージェントを受け入れる仕組みがありません。アクセスしてきたのが本人なのか、本人に頼まれたエ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/sierra_japan/articles/0b9ba590232345</guid>
-      <pubDate>Tue, 24 Nov 2026 23:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Orca Botsが良さそう、何ができるのか</title>
-      <link>https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</link>
-      <description>こんにちは！KGモーターズの中村です！ KGモーターズは、1人乗り小型 EV mibot を開発しているスタートアップです。 今回は、最近リリースされた Orca Bots についてのお話です。 普段からAI Agentを使って開発しているのですが、Orca Botsはなかなか面白かったので、実際に触ってみた内容を簡単にまとめようと思います。 まず最初にOrcaについて。 Orcaは、Claude CodeやCodexなどのAI Agentを使って開発するためのIDEです。 最近はAIを前提にしたソフトウェア開発が必須ですが、そんなAI Agent時代だと今までコーディングを前提としてい... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro</guid>
-      <pubDate>Sat, 21 Nov 2026 15:14:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>MetaのAIエージェント「Muse」が英国で正式展開——仮想カード決済で本物のカード情報に触れずに買い物・予約・払い戻し交渉まで代行</title>
-      <link>https://techfeed.io/entries/6b076a1049a7d098b46ffdce?from=rss</link>
-      <description>11月24日、Metaが「Introducing Muse in the UK: A Personal AI Agent You Control」と題した記事を公開した。AIエージェントが「実際に購買や予約を代行する」段階に各社が踏み込み始める中、Metaは英国でパーソナルAIエージェント「Muse」の正式提供を開始した。注目点は機能の広さだけでなく、ユーザーの実際のカード情報にエージェントが触れることなく決済を完結させる仕組みにある。クリスマスショッピングのリスト作成から格安エネルギープランの探索、Instagramの動画から旅行の行程表生成、そして払い戻し交渉まで、Museが代行するタスクの幅は従来のAIアシスタントとは一線を画す。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b076a1049a7d098b46ffdce?from=rss</guid>
-      <pubDate>Wed, 25 Nov 2026 23:06:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>TenkaCloudSimulator 開発日記：ChatGPTのDotで開発が自律的に続く仕組みをつくる</title>
-      <link>https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126</link>
-      <description>この記事は2026年11月時点の開発記録です。TenkaCloudSimulatorの実装を、ChatGPTのDotとサブエージェントで進めています。今回は、Issueを渡してから実装、レビュー、マージまで回すために、実際に入れた設定と、途中でやめた設定を紹介します。 AWSのAPIを使うアプリが手元で動くかを確認するだけなら、対応済みの機能はAWS公式エミュレーターをそのまま使えば十分です。公式は追加料金なしで使えます。一方、実クラウドでチームごとに環境を用意すれば利用料がかかり、商用エミュレーターにも有料プランがあります。費用を抑えつつ、参加者がAWS・Azure・Google Cl... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126</guid>
-      <pubDate>Thu, 26 Nov 2026 03:59:02 +0000</pubDate>
+      <title>アウトプットの「質」ってじゃあなんなんだよ</title>
+      <link>https://zenn.dev/watany/articles/1efe3adea67dd5</link>
+      <description>登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。 他にもあるかもしれませんが、1番近いなと思うものを選んでください 公式ドキュメントからの逸脱はあるか？ - 差分や制約があると面白い - ドキュメント外のナレッジは知りたい 公式ドキュメントの逸脱を見つけられたか？ - できると書いてあるのに実はできないところはみんな知りたい 変な前提 - 社内proxy、マイナーOS、廃課金環境など環境を... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/watany/articles/1efe3adea67dd5</guid>
+      <pubDate>Wed, 25 Nov 2026 11:31:18 +0000</pubDate>
     </item>
     <item>
       <title>結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜</title>
@@ -49,6 +28,20 @@
       <description>こんにちは。11月より、Algomaticでエンジニアをしているひさふるです。 最近、AIに関連するワードで"オントロジー"という用語をよく耳にします。 「オントロジーを使えば企業のデータを文脈としてAIに理解させられる」のように説明されることも多く、AI時代の企業のデータの持ち方として今非常に注目されています。AIの会社を名乗る我々Algomaticでも、オントロジーの活用は避けては通れず、今様々な領域でオントロジー活用にチャレンジしています。 しかしこの"オントロジー"、概念自体が非常に複雑であり、また人によって"オントロジー"が指す範囲が異なることもあるため解説記事を見てもその本質... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/algomatic/articles/ece749a7e3cb24</guid>
       <pubDate>Wed, 25 Nov 2026 09:23:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>日本語のFull-duplex音声対話モデルを実際に動かしてみた話</title>
+      <link>https://zenn.dev/knowledgework/articles/12a80d8cd4b21f</link>
+      <description>この記事でわかること 日本語Full-duplex音声対話モデル「J-Moshi-ext」のMLX変換版を、Apple Silicon搭載Macでローカル実行する方法 実際に13回の日本語対話を行って観察した相槌、割り込み、発話タイミングなどの挙動 約4分付近で発話内容が崩れる現象と、コンテキスト長との関係についての考察 音声対話では、何を答えるかに加えて「いつ話すか」が重要です。人間同士の会話では、相手の話の途中で相槌を打ったり、割り込んで質問したりすることがあります。こうしたやり取りを実現するための技術として、Full-duplex（全二重）音声対話が注目されています。 実際の研究動... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/knowledgework/articles/12a80d8cd4b21f</guid>
+      <pubDate>Fri, 27 Nov 2026 02:27:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>「日本語で」と書いても AI が英語に戻るので、Stop フックで止めた</title>
+      <link>https://zenn.dev/hitori_pm/articles/cc955887656339</link>
+      <description>Claude Code の指示ファイル（CLAUDE.md）に「返答は必ず日本語」と書いていました。それでも英語に戻りました。ルールを足しても戻ったので、最後は仕組みで止めた話です。 2026 年 11 月の 2 日間の記録です。私は失敗のたびに「起きたこと・原因・再発防止」を残しています。 ちなみに 3 回目の「誤字」は、日本語の「案内」の 1 文字が韓国語の文字に化けたものでした。それを直す報告が英語です。 4 回目は特に目立ちました。私は返答の中の 1 文を音声で読み上げる仕組みを使っています。その読み上げ用の文も英語になり、日本語の音声が英語を読み始めました。 4 回目をたどると... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/hitori_pm/articles/cc955887656339</guid>
+      <pubDate>Thu, 26 Nov 2026 13:22:44 +0000</pubDate>
     </item>
     <item>
       <title>なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方</title>
@@ -65,18 +58,25 @@
       <pubDate>Tue, 24 Nov 2026 02:30:05 +0000</pubDate>
     </item>
     <item>
-      <title>マーダーミステリーのシナリオを形式手法で検証しようとしたら、バグと曖昧さが見つかった</title>
-      <link>https://zenn.dev/henteko/articles/ed8d1458246d7a</link>
-      <description>形式手法の勉強のために、マーダーミステリーのシナリオの矛盾を検出するCLIを開発しました。 決まった仕様(JSON)でシナリオを記述すると、到達しないエンディングがあるなど、矛盾を指摘してくれます。 これでAIによって自動で作成したシナリオが矛盾がないものになっているかを機械的に判定することができるようになりました。マーダーミステリーのシナリオジェネレーターが作れるってことですね、夢がある。 またHTMLで人間が見やすいようにシナリオと検証結果を表示する機能もあります。 マーダーミステリーのシナリオは各キャラクターごとにハンドアウトというルールが定義されており、そのルールに則ってプレイヤ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/henteko/articles/ed8d1458246d7a</guid>
-      <pubDate>Tue, 24 Nov 2026 16:45:47 +0000</pubDate>
+      <title>禁止しても止まらないClaudeの「欲」を飼いならしてみる</title>
+      <link>https://zenn.dev/rescuenow/articles/9d1e89a941f4f1</link>
+      <description>Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグループ別に集計するCLI csvsumを新しく作らせました。 以下の内容で依頼してみました。 --group-byと-... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/rescuenow/articles/9d1e89a941f4f1</guid>
+      <pubDate>Fri, 27 Nov 2026 02:47:09 +0000</pubDate>
     </item>
     <item>
-      <title>Claude CodeとLLM Wikiで全国の自治体の入札参加資格を、一人で回す</title>
-      <link>https://zenn.dev/wisevine/articles/97b7ba8db70657</link>
-      <description>入札参加資格は、自治体ごとにやり方が違います。 申請の窓口（電子申請、紙、複数自治体の共同受付） 様式 必要な書類 締切 全国の分を一人でやるのは、正直しんどいです。 これまでは、要綱を読んで、様式を集めて、書類を書いて、を自治体ごとに繰り返していました。 目指したのは「話しているうちに終わっている」状態です。 調べる、読む、まとめる、書き込む、は Claude Code と一緒に進める 実印、電子認証、送信ボタンだけは人が押す（書類の郵送の場合はもちろん） 自治体の名前を伝えると、公式の窓口を探すところから始まります。 流れは6段階です。 守るルールは4つだけです。 要件は自治体の公式... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/wisevine/articles/97b7ba8db70657</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:07 +0000</pubDate>
+      <title>Hikvisionのレコーダーの録画を論文を手がかりにSSDから直接取り出す</title>
+      <link>https://zenn.dev/nauh_blog/articles/f5d9201a04db47</link>
+      <description>こんにちは。ナウア株式会社の柳です。 私たちは測定装置とエッジAI端末を組み合わせた調査機器を運用しています。 調査ではカメラの映像をレコーダーに録画することがあり、そのレコーダーの1つがHikvisionの製品です。 Hikvisionのレコーダーから録画を取り出そうとすると、ネットワーク経由での取り出しになってしまいます。 録画が少なければそれで十分ですが、何十台ものレコーダーにそれぞれ24時間分の録画があると転送にかなりの時間がかかります。 そこでレコーダーからSSDを外してPCに接続し、録画を直接取り出すツールを作りました。 手がかりにしたのはHikvisionのファイルシステム... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/nauh_blog/articles/f5d9201a04db47</guid>
+      <pubDate>Fri, 27 Nov 2026 09:47:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>迷惑メール対策をしているのに、なぜ詐欺メールは届くのか</title>
+      <link>https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars</link>
+      <description>つい先日、知り合いがメールの受け取りを「キャッチオール」にしてみたそうです。 キャッチオールとは？ 特定の宛先（ローカル部）を決めず、ドメイン全体に届いたメールをまるごと受け取る設定のこと。 すると、1 時間も経たないうちに迷惑メールが数十通届き、しかもそのすべてが詐欺メールだったとのこと。 「キャッチオールでも迷惑メールフィルターや SPF などの認証は動いているはずなのに、なぜすり抜けて受信箱に入ってしまうんだろう？」 気になったので、実際に届いたデータをもとに、詐欺メールがフィルターを突破する仕組みと、それに対する判定ロジックの作り直し方を書いていきます。 まずは、どんなメールが届... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars</guid>
+      <pubDate>Thu, 26 Nov 2026 14:08:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
