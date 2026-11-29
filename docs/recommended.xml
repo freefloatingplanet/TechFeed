@@ -7,20 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:15:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:17:31 +0000</lastBuildDate>
     <item>
-      <title>AIスキル不足はL&amp;Dに丸投げしても解決しない — IT・HR・L&amp;Dが同じ計画で動かなければAI導入は失速する</title>
-      <link>https://techfeed.io/entries/6b0a086b49a7d098b4715654?from=rss</link>
-      <description>11月27日、ITnewsが「AI's skills gaps need IT, HR and L&amp;D working to one plan」と題した記事を公開した。企業のAI投資が急拡大する一方、現場では「導入したが使いこなせない」「プロジェクトが予算を超過した」という失敗事例が後を絶たない。その根本原因はツールや予算ではなく、組織横断のスキル戦略の欠如にある——テクノロジー人材育成プラットフォームPluralsightのAPAC担当ソリューション責任者、Geo Verghese氏はそう断言する。AIが露わにしたスキルギャップは、IT・HR・L&amp;Dの3部門が「同じ一つの計画」のもとで動かなければ埋まらない、というのが同氏の主張だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0a086b49a7d098b4715654?from=rss</guid>
-      <pubDate>Fri, 27 Nov 2026 22:47:07 +0000</pubDate>
+      <title>心電図を24時間見守る専門職をAIに置き換えた病院 — 誤検知・サイバー攻撃・自動化バイアスのリスクに地域住民が猛反発</title>
+      <link>https://techfeed.io/entries/6b0b57e949a7d098b471af3b?from=rss</link>
+      <description>11月28日、Futurismが「Community Outraged When Hospital Moves to Automate Healthcare Jobs With AI」と題した記事を公開した。患者の心電図を24時間監視し、異常があれば即座に看護師へ通報するという、まさに「命綱」ともいえる専門職をAIシステムへ置き換えると病院が決定した——その事実だけで、地域住民の怒りが爆発するには十分だった。誤検知によるアラーム疲労、サイバー攻撃で監視機能が丸ごと停止するリスク、そしてAIへの過信が人間の判断力を蝕む「自動化バイアス」。医療AIの光と影が、オハイオ州の一病院を舞台に凝縮されて現れている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b0b57e949a7d098b471af3b?from=rss</guid>
+      <pubDate>Sat, 28 Nov 2026 22:38:33 +0000</pubDate>
     </item>
     <item>
-      <title>ZennのHTML埋め込みを試してみた</title>
-      <link>https://zenn.dev/tyanakaz/articles/3577887b9d2d57</link>
-      <description>Claude CodeやCodexに頼むと、配色やレイアウトを整えたHTMLを作ってくれます。これを記事にも使えたら、図を用意する手間を減らせそうです。 ZennのHTML埋め込みで、どこまでできるのか試してみました。カードやタブから、クリックできる構成図、CSSアニメーションまで、38個の例を載せています。 見た目を変えることで、説明も読みやすくなるでしょうか。使ってみたい場面と、気になった点を各例に添えました。図はHTML・CSS・SVGだけで作っています。 表示・動作について この記事は2026年11月27日時点の検証です。HTML埋め込みはBeta機能のため、Zennの仕様変更や... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/tyanakaz/articles/3577887b9d2d57</guid>
-      <pubDate>Fri, 27 Nov 2026 23:00:06 +0000</pubDate>
+      <title>アウトプットの「質」ってじゃあなんなんだよ</title>
+      <link>https://zenn.dev/watany/articles/1efe3adea67dd5</link>
+      <description>登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。 他にもあるかもしれませんが、1番近いなと思うものを選んでください 公式ドキュメントからの逸脱はあるか？ - 差分や制約があると面白い - ドキュメント外のナレッジは知りたい 公式ドキュメントの逸脱を見つけられたか？ - できると書いてあるのに実はできないところはみんな知りたい 変な前提 - 社内proxy、マイナーOS、廃課金環境など環境を... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/watany/articles/1efe3adea67dd5</guid>
+      <pubDate>Wed, 25 Nov 2026 11:31:18 +0000</pubDate>
     </item>
     <item>
       <title>Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成</title>
@@ -30,18 +30,25 @@
       <pubDate>Sat, 28 Nov 2026 02:37:47 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントは「許可された操作」だけで情報漏洩できる — 権限管理では防げない指示源汚染のリスク</title>
-      <link>https://techfeed.io/entries/6b0a086049a7d098b471564e?from=rss</link>
-      <description>11月25日、Zeus Kerravalaが「Your AI agents can be fully authorized and still do damage」と題した記事を公開した。AIエージェントが正規の権限を持っていても意図しない有害なアクションを引き起こしうるという構造的リスクと、その対処法について詳しく論じている。AIエージェントの業務導入が急加速する中、既存のアクセス制御では根本的に防ぎきれない攻撃経路が存在することは、セキュリティ担当者が今すぐ認識すべき問題だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0a086049a7d098b471564e?from=rss</guid>
-      <pubDate>Fri, 27 Nov 2026 22:46:56 +0000</pubDate>
+      <title>米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</link>
+      <description>筆者の息子の大学の同級生は、卒業を前に1000社に履歴書を送ったが、1社からも内定を得られなかった。今は職を探しながら、ニューヨークのレストランでウエーターをしている。もう一人の同級生は、母親の知人が勤める会社1社に履歴書を送り、面接を経て就職を決めた。2人の就職活動の明暗を分けるキーワードが、「フロン... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</guid>
+      <pubDate>Sun, 29 Nov 2026 05:43:11 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントにWebのファイルを取得させるリスクについて考える</title>
-      <link>https://zenn.dev/layerx/articles/65b4828efcaee2</link>
-      <description>こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索してPDFを開くだけの作業です。 ところが、エージェントに「任意のURLからファイルを取ってきて読む」能力を持たせるのは、セキュリティの観点ではかなり危ない行為です。 この記事は、あるAIエージェントのアプリケーションに、Webからファイルを取得する機能を足したときに考えたことをまとめたもので... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/layerx/articles/65b4828efcaee2</guid>
-      <pubDate>Fri, 27 Nov 2026 01:48:19 +0000</pubDate>
+      <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
+      <link>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</link>
+      <description>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれている事の表れだと考えた。 芯は 2 つだ。AI の確認には必ず「私ならこうする」という推奨を付けさせる。そして答えが... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</guid>
+      <pubDate>Sat, 28 Nov 2026 12:38:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
+      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
+      <description>こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 背景は、Kiroの開発チームが書いたブログ記事で説明されています。出発点は、エージェントがコードを書く速さに人のレビューが追いつかなくなったことです。エージェントに任せられる量を決めているのは人の... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
+      <pubDate>Sun, 29 Nov 2026 01:20:16 +0000</pubDate>
     </item>
     <item>
       <title>なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方</title>
@@ -63,13 +70,6 @@
       <description>Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグループ別に集計するCLI csvsumを新しく作らせました。 以下の内容で依頼してみました。 --group-byと-... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/rescuenow/articles/9d1e89a941f4f1</guid>
       <pubDate>Fri, 27 Nov 2026 02:47:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>ドミノ・ピザが深夜のシステム障害対応を45分から10分に短縮 — AIエージェントが81サービスを自律分析し、見えない障害を検知する仕組みとは</title>
-      <link>https://techfeed.io/entries/6b0a09d849a7d098b47156e8?from=rss</link>
-      <description>11月26日、New Relicが「Automating the 2am triage: How Domino's upleveled its AI for incident response」と題した記事を公開した。この記事では、Domino'sが深夜のインシデント対応をAI駆動の自動トリアージで大幅に効率化した取り組みについて詳しく紹介されている。「正常に見えるダッシュボード」という罠深夜2時、アラートが鳴る。眠い目をこすりながらログインしたエンジニアが見たのは、「すべて正常」と表示されたトップレベルのダッシュボードだった。しかし実際には、顧客はエラーを踏んでいてピザを注文できない。Domino'sで起きたのはまさにこのパターンだ。特定トランザクションの高エラー率が、全体の正常に見えるエラーレートに埋もれてしまい、特定市場の障害が検知されなかった。APMのサービスレベルは健全に見えながら、単一マーケットのトラフィックが問題を覆い隠していた。この「サイレント障害」を起点に、Domino'sのエンジニアリングチームはインシデント対応の仕組みを根本から作り直した。元記事ではその中心的な推 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0a09d849a7d098b47156e8?from=rss</guid>
-      <pubDate>Fri, 27 Nov 2026 22:53:12 +0000</pubDate>
     </item>
     <item>
       <title>迷惑メール対策をしているのに、なぜ詐欺メールは届くのか</title>

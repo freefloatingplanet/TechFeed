@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:15:55 +0000</lastBuildDate>
-    <item>
-      <title>「宇宙の応援団を増やしたい」漫画『宇宙兄弟』の監修者に聞く、宇宙兄弟を監修したきっかけとその思い</title>
-      <link>https://sorabatake.jp/47435/</link>
-      <description>2026年7月22日に最終巻となる第46巻が発売され、堂々の完結を迎えた漫画『宇宙兄弟』。その監修者である山方健士さんに、監修に至るまでの思いやその結果得られたものを教えていただきました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47435/</guid>
-      <pubDate>Thu, 19 Nov 2026 23:00:29 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 15:17:35 +0000</lastBuildDate>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
       <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
@@ -28,6 +21,13 @@
       <description>NASA（アメリカ航空宇宙局）は2026年11月24日付で、原子炉を搭載する惑星間宇宙機「SR-1 Freedom（フリーダム）」の設計変更と運用計画を発表しました。原子炉は当初より本体に近い位置に置かれ、飛行中に起動と… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/space/20261127-sr-1-freedom.html</guid>
       <pubDate>Fri, 27 Nov 2026 07:49:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESAの「ユークリッド」宇宙望遠鏡がクエーサーの観測史上最遠記録を更新　ビッグバンから6億3000万年後</title>
+      <link>https://sorae.info/astronomy/20261129-quasar-euclid.html</link>
+      <description>マックス・プランク天文学研究所などに所属するJulien Wolf氏を筆頭とする研究チームは、観測史上最も遠いクエーサー「J1504+6252」を発見したとする研究成果を発表しました。発見に使われたのは、ESA（ヨーロッ… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261129-quasar-euclid.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:11:53 +0000</pubDate>
     </item>
     <item>
       <title>独Isar Aerospace、衛星打ち上げに初成功。7号機まで製造中【宇宙ビジネスニュース】</title>
@@ -44,6 +44,13 @@
       <pubDate>Sun, 15 Nov 2026 00:34:04 +0000</pubDate>
     </item>
     <item>
+      <title>安全保障に向けた衛星活用が加速。ICEYEがインド・オランダ・韓国で立て続けに現地法人設立を発表【宇宙ビジネスニュース】</title>
+      <link>https://sorabatake.jp/47576/</link>
+      <description>フィンランドの衛星企業ICEYEが、インド・オランダ・韓国における現地法人の設立を発表しました。リリースは2026年8月24日から26日にかけて3日連続で公開されました。現地法人は、いずれも防衛・インテリジェンス（情報収集）部門を主な顧客に据えています。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47576/</guid>
+      <pubDate>Wed, 25 Nov 2026 23:02:06 +0000</pubDate>
+    </item>
+    <item>
       <title>ispace米国法人、NASAの「CLPS 2」に日本発企業で唯一の選定。ULTRAランダーで受注を目指す【宇宙ビジネスニュース】</title>
       <link>https://sorabatake.jp/47484/</link>
       <description>NASAは、次期月面輸送サービス「CLPS 2」の契約企業8社を選定しました。日本のispaceの米国法人も選ばれ、月着陸船「ULTRA」を活用した個別ミッションの受注を目指します。 (source: 宙畑)</description>
@@ -56,13 +63,6 @@
       <description>約19年にわたって、監修者として漫画『宇宙兄弟』と伴走し続けた山方健士さん。ちょっと先の宇宙開発の未来を私たちに届けてくれた山方さんに、宇宙での暮らしで求められる家電についてお話を伺いました。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47448/</guid>
       <pubDate>Thu, 19 Nov 2026 23:01:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>安全保障に向けた衛星活用が加速。ICEYEがインド・オランダ・韓国で立て続けに現地法人設立を発表【宇宙ビジネスニュース】</title>
-      <link>https://sorabatake.jp/47576/</link>
-      <description>フィンランドの衛星企業ICEYEが、インド・オランダ・韓国における現地法人の設立を発表しました。リリースは2026年8月24日から26日にかけて3日連続で公開されました。現地法人は、いずれも防衛・インテリジェンス（情報収集）部門を主な顧客に据えています。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47576/</guid>
-      <pubDate>Wed, 25 Nov 2026 23:02:06 +0000</pubDate>
     </item>
     <item>
       <title>暗黒物質由来の「内部寄生型ブラックホール」が “宿主” の天体を食いつくす条件を探索</title>
