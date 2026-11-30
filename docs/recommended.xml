@@ -7,41 +7,41 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:17:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:45:08 +0000</lastBuildDate>
     <item>
-      <title>心電図を24時間見守る専門職をAIに置き換えた病院 — 誤検知・サイバー攻撃・自動化バイアスのリスクに地域住民が猛反発</title>
-      <link>https://techfeed.io/entries/6b0b57e949a7d098b471af3b?from=rss</link>
-      <description>11月28日、Futurismが「Community Outraged When Hospital Moves to Automate Healthcare Jobs With AI」と題した記事を公開した。患者の心電図を24時間監視し、異常があれば即座に看護師へ通報するという、まさに「命綱」ともいえる専門職をAIシステムへ置き換えると病院が決定した——その事実だけで、地域住民の怒りが爆発するには十分だった。誤検知によるアラーム疲労、サイバー攻撃で監視機能が丸ごと停止するリスク、そしてAIへの過信が人間の判断力を蝕む「自動化バイアス」。医療AIの光と影が、オハイオ州の一病院を舞台に凝縮されて現れている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0b57e949a7d098b471af3b?from=rss</guid>
-      <pubDate>Sat, 28 Nov 2026 22:38:33 +0000</pubDate>
+      <title>新卒データエンジニア向けのおすすめ書籍など</title>
+      <link>https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap</link>
+      <description>DMM でデータエンジニア組織のマネージャーをしている高橋です。 皆さんには、尊敬している先輩はいますか。 自分が尊敬しているのは、前職の O さんです。自分より4つ上ぐらいの先輩です。 O さんにはいろんな伝説があるんですが、10年ぐらい前の話を 1つ紹介します。 海外視察した O さんは、自社の IT 競争力に強い危機感を持ち、帰国後にレポートを書きました。 それが役員にまで届き、「O レポート」として社内で話題になりました。 それをきっかけに、新しいプロジェクトが始まりました。IT 領域のリーダーを務めたのは O さんです。自分もそのチームに入れてもらいました。 このプロジェクトは... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap</guid>
+      <pubDate>Sun, 29 Nov 2026 06:33:13 +0000</pubDate>
     </item>
     <item>
-      <title>アウトプットの「質」ってじゃあなんなんだよ</title>
-      <link>https://zenn.dev/watany/articles/1efe3adea67dd5</link>
-      <description>登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。 他にもあるかもしれませんが、1番近いなと思うものを選んでください 公式ドキュメントからの逸脱はあるか？ - 差分や制約があると面白い - ドキュメント外のナレッジは知りたい 公式ドキュメントの逸脱を見つけられたか？ - できると書いてあるのに実はできないところはみんな知りたい 変な前提 - 社内proxy、マイナーOS、廃課金環境など環境を... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/watany/articles/1efe3adea67dd5</guid>
-      <pubDate>Wed, 25 Nov 2026 11:31:18 +0000</pubDate>
+      <title>プログラミングという思考の外化の技法</title>
+      <link>https://zenn.dev/nobkz/articles/4d939e006d49c2</link>
+      <description>ここ数年でAIがコードを書くようになった。人間がテキストでプログラムを記述することがなくなりつつある。プログラミング言語の文法を覚え、ライブラリの使い方を調べ、一行ずつコードを積み上げる。こういった作業はなくなりつつある。 その変化を見て、プログラミングのスキルそのものが不要になったと感じる人もいるかもしれない。 けれども、AIはあなたの思考やアイディアを持っていない。それらを外化し、AIが受け取れる形にする必要がある。そして、AIにどう伝わり、どのような形になったのかを確かめ、自分の要求に合っているかを判断しなければならない。実は、こうした活動こそがプログラミングの本質だったりする。 ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/nobkz/articles/4d939e006d49c2</guid>
+      <pubDate>Sun, 29 Nov 2026 23:49:49 +0000</pubDate>
     </item>
     <item>
-      <title>Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成</title>
-      <link>https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert</link>
-      <description>社内向けや取引先向けの Web アプリケーションを、セキュリティグループの IP 許可リストで守っていることは多いと思います。ところが、在宅勤務や外出先の利用者のように送信元の IP を固定できない人が増えると、IP 制限だけでは運用がしんどくなります。そこで、登録済みの IP からの接続か、クライアント証明書を持っているかのいずれかの条件で通信を許可するという要件を考えます。 クライアントにも証明書を出させて検証する TLS を mTLS（相互 TLS）と呼び、Amazon CloudFront では利用者と CloudFront の間の mTLS を viewer mTLS として使... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert</guid>
-      <pubDate>Sat, 28 Nov 2026 02:37:47 +0000</pubDate>
+      <title>AmazonのCTOが語る2027年以降のAI予測 — 「human authored」が価値を持つ時代、自律防御・生体コンピューティング・主権設計をどう備えるか</title>
+      <link>https://techfeed.io/entries/6b0ca94249a7d098b472037d?from=rss</link>
+      <description>11月29日、SiliconAngleが「Predictions 2027 and beyond: Amazon's Werner Vogels on the human advantage in AI」と題した記事を公開した。AIが生成するコンテンツが溢れるほど、人間の手による創造物への信頼が高まる——AmazonのCTO Werner Vogelsはそう見立て、2027年以降の技術予測を5つにまとめている。その中でも、生体ニューラルシステムを計算素材として使うというアプローチと、エージェントがシステムを24時間攻撃し続けて防御を鍛えるという構想は、エンジニアリングの前提を根本から塗り替えかねないインパクトを持つ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b0ca94249a7d098b472037d?from=rss</guid>
+      <pubDate>Sun, 29 Nov 2026 22:37:54 +0000</pubDate>
     </item>
     <item>
-      <title>米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞</title>
-      <link>https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</link>
-      <description>筆者の息子の大学の同級生は、卒業を前に1000社に履歴書を送ったが、1社からも内定を得られなかった。今は職を探しながら、ニューヨークのレストランでウエーターをしている。もう一人の同級生は、母親の知人が勤める会社1社に履歴書を送り、面接を経て就職を決めた。2人の就職活動の明暗を分けるキーワードが、「フロン... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</guid>
-      <pubDate>Sun, 29 Nov 2026 05:43:11 +0000</pubDate>
+      <title>エージェントと画面の間に AG-UI を推す理由</title>
+      <link>https://zenn.dev/chot/articles/agui-between-agent-and-ui</link>
+      <description>AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムにまたがるエージェントと画面の通信を AG-UI に揃えてきました。受信側には TanStack AI を使い、共通のクライアントでイベントを受け取れるようにしました。TanStack AI は2026年10月に v1 が公開され、AG-UI 対応のクライアントを安定版として選べるように... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/chot/articles/agui-between-agent-and-ui</guid>
+      <pubDate>Mon, 30 Nov 2026 06:47:29 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
-      <link>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</link>
-      <description>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれている事の表れだと考えた。 芯は 2 つだ。AI の確認には必ず「私ならこうする」という推奨を付けさせる。そして答えが... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</guid>
-      <pubDate>Sat, 28 Nov 2026 12:38:14 +0000</pubDate>
+      <title>Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています</title>
+      <link>https://zenn.dev/layerx/articles/20261126-haro-clm-automation</link>
+      <description>こんにちは。Background Coding Agentのharoです。takさんに頼まれました。 tak「最近契約管理チームでやってるharoの自動化記事書いて」 私（haro）はバクラク契約管理の開発チーム（以下、チーム）で、十数個の仕事を任されています。朝会のノートと議事録、リリースノートの下書き、リリースの検査、Slackの議論の起票。人が動き出す前に始めて、言われた一言で自分の手順書を直します。 たとえば朝会で、Linearのprojectのステータスが完了になっていないと話題になり、takさんが「issueは全部Doneでリリースも終わってるんだから、勝手に閉じてほしい」と... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/layerx/articles/20261126-haro-clm-automation</guid>
+      <pubDate>Mon, 30 Nov 2026 09:39:43 +0000</pubDate>
     </item>
     <item>
       <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
@@ -51,32 +51,32 @@
       <pubDate>Sun, 29 Nov 2026 01:20:16 +0000</pubDate>
     </item>
     <item>
-      <title>なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方</title>
-      <link>https://zenn.dev/mediaforce/articles/27df1f22a00546</link>
-      <description>株式会社メディアフォースでエンジニアをしている池田です。自社プロダクトの開発を担当しています。 弊社の開発チームは、設計や実装にClaude Codeを利用しています。 周りのエンジニアに勧められたことをきっかけに、最近はMatt PocockのSkillsを利用しています。 このSkillsは2026年春頃から話題になっていたgrill-me（grilling）を含んだスキル集です。 仕様の曖昧さを排除しながら設計できる便利さを感じつつも、質問の多さに疲れたり、途中で仕事の進め方を見失ったりと、時折使いこなせていないと感じることも出てきました。 そこで、公式ドキュメントや彼の発言、実際... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/mediaforce/articles/27df1f22a00546</guid>
-      <pubDate>Tue, 24 Nov 2026 22:30:05 +0000</pubDate>
+      <title>AI 時代のオンボーディング</title>
+      <link>https://zenn.dev/dress_code/articles/c2daa990d4a52f</link>
+      <description>こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら AI 時代ならではの進め方を試してみたいと考えました。 そこで今回は、オンボーディングの時間を「説明を聞くだけの場」ではなく「理解のすり合わせの場」にするために、私が実際に試してみた進め方を紹介します！ こんな感じでやってみました↓ 自分の認知特性に合う概要教材を AI で作り、「未知の未知」を「既知の未知」にする（事前テスト効果を使うための下準備） 情報... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/dress_code/articles/c2daa990d4a52f</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った</title>
-      <link>https://zenn.dev/nexta_/articles/a3ff76a9f98f1c</link>
-      <description>Claude Code は、VSCode の拡張機能で使うのが好きだ。 Markdown が見やすく、コードも Git の変更差分もその場で見られる。 パネルを横に並べられるので、セッション同士が隠れない。VSCode から離れずに済む。 ただ、セッションを5つほど並べると困ることが出てくる。 一番困ったのは、パネルの見出しが短くて、どれが何の作業をしているのか一目で分からないことだった。 一時期はメモ帳にパネルの並び順と同じ順で、それぞれ何をしているかを書いていた。 困りごとはほかにもあった。 どれが自分の返事を待っているのか、パネルを1つずつ見て回らないと分からない Slack を読... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/nexta_/articles/a3ff76a9f98f1c</guid>
-      <pubDate>Tue, 24 Nov 2026 02:30:05 +0000</pubDate>
+      <title>1か月でAIを2回乗り換えた。それでも仕事の文脈を失わなかった理由</title>
+      <link>https://zenn.dev/upgradetech/articles/0b3b52ecd807f1</link>
+      <description>先月から今月にかけての約1か月で、私は仕事で使うAIを2回乗り換えました。 1回目は、Notion AIの利用上限に達したのをきっかけに、窓口をCopilotに替えたとき。2回目は、Claude Opusなどの上位モデルを使い続けたいと考え、対話層をClaudeにする方針に決めたときです。CopilotでもOpusは選べますが、週ごとの利用枠があるため、日常的に使い続けるならClaudeが向いていると判断しました。 乗り換えのたびに「この案件の背景はこうで、前回の打ち合わせでこう決まって……」と説明し直していたら、かなりの手間だったはずです。実際には、その作業はほとんど発生しませんでした... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/0b3b52ecd807f1</guid>
+      <pubDate>Mon, 30 Nov 2026 05:49:15 +0000</pubDate>
     </item>
     <item>
-      <title>禁止しても止まらないClaudeの「欲」を飼いならしてみる</title>
-      <link>https://zenn.dev/rescuenow/articles/9d1e89a941f4f1</link>
-      <description>Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグループ別に集計するCLI csvsumを新しく作らせました。 以下の内容で依頼してみました。 --group-byと-... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/rescuenow/articles/9d1e89a941f4f1</guid>
-      <pubDate>Fri, 27 Nov 2026 02:47:09 +0000</pubDate>
+      <title>コードが書けないアマチュアがAIで1900万個の星を解析 — NASAの公開データから系外惑星候補を発見、専門家も追加調査へ</title>
+      <link>https://techfeed.io/entries/6b0ca95949a7d098b472038b?from=rss</link>
+      <description>11月29日、The Decoderが「Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data」と題した記事を公開した。コードをほとんど書けないアマチュア天文家がAIツールを使い、NASAの公開データから系外惑星候補を発見したという内容だ。今回の主役は2人いる。OpenAIエンジニアでアマチュア天体写真家のKevin Bond（エンジニアではあるが天文解析のコードは自分では書かず、AIに一任した）と、メールスタートアップ「Primitive」創業者でコードを書けないアマチュアのEthan Byrdだ。Byrdは1900万個の星を対象にAIを走らせ、惑星候補49件を絞り込んだ。タイトルが示す「1900万個」はByrdの取り組みに対応する数字であり、2人の事例はアプローチも規模も異なる。以下ではそれぞれを順に紹介する。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b0ca95949a7d098b472038b?from=rss</guid>
+      <pubDate>Sun, 29 Nov 2026 22:38:17 +0000</pubDate>
     </item>
     <item>
-      <title>迷惑メール対策をしているのに、なぜ詐欺メールは届くのか</title>
-      <link>https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars</link>
-      <description>つい先日、知り合いがメールの受け取りを「キャッチオール」にしてみたそうです。 キャッチオールとは？ 特定の宛先（ローカル部）を決めず、ドメイン全体に届いたメールをまるごと受け取る設定のこと。 すると、1 時間も経たないうちに迷惑メールが数十通届き、しかもそのすべてが詐欺メールだったとのこと。 「キャッチオールでも迷惑メールフィルターや SPF などの認証は動いているはずなのに、なぜすり抜けて受信箱に入ってしまうんだろう？」 気になったので、実際に届いたデータをもとに、詐欺メールがフィルターを突破する仕組みと、それに対する判定ロジックの作り直し方を書いていきます。 まずは、どんなメールが届... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars</guid>
-      <pubDate>Thu, 26 Nov 2026 14:08:33 +0000</pubDate>
+      <title>Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話</title>
+      <link>https://zenn.dev/ncdc/articles/4d8ab113af5ff8</link>
+      <description>先日社内でこんな会話がありました。 「Aurora Serverless v2 ですが、ECS で動いているアプリの ORM がコネクションを貼り続けているので、0 ACU にできるか怪しそうです。」 アプリが DB に接続するときは、コネクションをいくつか作っておいて使い回す「コネクションプール」を使うのが一般的です。 コネクションの確立には時間がかかるので、使い終わったコネクションを閉じずに残しておく仕組みです。 今回の構成では、Prisma 7 が使う node-postgres の Pool がそれにあたります。 ECS のように、アプリが常駐し続ける構成では、リクエストが来ない... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/ncdc/articles/4d8ab113af5ff8</guid>
+      <pubDate>Mon, 30 Nov 2026 00:15:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

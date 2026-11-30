@@ -7,20 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:45:11 +0000</lastBuildDate>
+    <item>
+      <title>「宇宙の応援団を増やしたい」漫画『宇宙兄弟』の監修者に聞く、宇宙兄弟を監修したきっかけとその思い</title>
+      <link>https://sorabatake.jp/47435/</link>
+      <description>2026年7月22日に最終巻となる第46巻が発売され、堂々の完結を迎えた漫画『宇宙兄弟』。その監修者である山方健士さんに、監修に至るまでの思いやその結果得られたものを教えていただきました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47435/</guid>
+      <pubDate>Thu, 19 Nov 2026 23:00:29 +0000</pubDate>
+    </item>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
       <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
       <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
       <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
       <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>原子力と太陽光を使い分けて火星へ　NASAが惑星間宇宙機「SR-1 Freedom」の運用計画を発表</title>
-      <link>https://sorae.info/space/20261127-sr-1-freedom.html</link>
-      <description>NASA（アメリカ航空宇宙局）は2026年11月24日付で、原子炉を搭載する惑星間宇宙機「SR-1 Freedom（フリーダム）」の設計変更と運用計画を発表しました。原子炉は当初より本体に近い位置に置かれ、飛行中に起動と… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261127-sr-1-freedom.html</guid>
-      <pubDate>Fri, 27 Nov 2026 07:49:43 +0000</pubDate>
     </item>
     <item>
       <title>ESAの「ユークリッド」宇宙望遠鏡がクエーサーの観測史上最遠記録を更新　ビッグバンから6億3000万年後</title>
@@ -30,11 +30,18 @@
       <pubDate>Sun, 29 Nov 2026 12:11:53 +0000</pubDate>
     </item>
     <item>
-      <title>独Isar Aerospace、衛星打ち上げに初成功。7号機まで製造中【宇宙ビジネスニュース】</title>
-      <link>https://sorabatake.jp/47420/</link>
-      <description>ドイツのIsar Aerospaceが、小型ロケット「Spectrum」の2回目の打ち上げで初の衛星軌道投入に成功しました。追加の打ち上げ契約や機体の量産計画など、記者会見で語られた今後の事業展開も紹介します。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47420/</guid>
-      <pubDate>Tue, 03 Nov 2026 06:06:58 +0000</pubDate>
+      <title>原子力と太陽光を使い分けて火星へ　NASAが惑星間宇宙機「SR-1 Freedom」の運用計画を発表</title>
+      <link>https://sorae.info/space/20261127-sr-1-freedom.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年11月24日付で、原子炉を搭載する惑星間宇宙機「SR-1 Freedom（フリーダム）」の設計変更と運用計画を発表しました。原子炉は当初より本体に近い位置に置かれ、飛行中に起動と… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261127-sr-1-freedom.html</guid>
+      <pubDate>Fri, 27 Nov 2026 07:49:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>初期宇宙の天体「リトル・レッド・ドット」最古の候補発見　ビッグバンから約4億5000万年後</title>
+      <link>https://sorae.info/astronomy/20261130-cw-lrd-z10.html</link>
+      <description>東京大学の田中匠氏を筆頭とする研究チームは、初期宇宙の天体「リトル・レッド・ドット」の有力候補について、ビッグバンから約4億5000万年後の宇宙に存在していたものを確認したとする研究成果を発表しました。 今回報告されたリ… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261130-cw-lrd-z10.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:58:51 +0000</pubDate>
     </item>
     <item>
       <title>Rocket Labが「Electron」100回目の打ち上げ成功を盛大に祝福。搭載衛星はQPS研究所の小型SAR衛星【現地取材】</title>
@@ -51,13 +58,6 @@
       <pubDate>Wed, 25 Nov 2026 23:02:06 +0000</pubDate>
     </item>
     <item>
-      <title>ispace米国法人、NASAの「CLPS 2」に日本発企業で唯一の選定。ULTRAランダーで受注を目指す【宇宙ビジネスニュース】</title>
-      <link>https://sorabatake.jp/47484/</link>
-      <description>NASAは、次期月面輸送サービス「CLPS 2」の契約企業8社を選定しました。日本のispaceの米国法人も選ばれ、月着陸船「ULTRA」を活用した個別ミッションの受注を目指します。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47484/</guid>
-      <pubDate>Sun, 08 Nov 2026 22:00:01 +0000</pubDate>
-    </item>
-    <item>
       <title>「水を使わない洗濯機があれば……」宇宙での暮らしで求められる家電とは？宇宙兄弟の監修者に宇宙生活の現実と課題を聞く</title>
       <link>https://sorabatake.jp/47448/</link>
       <description>約19年にわたって、監修者として漫画『宇宙兄弟』と伴走し続けた山方健士さん。ちょっと先の宇宙開発の未来を私たちに届けてくれた山方さんに、宇宙での暮らしで求められる家電についてお話を伺いました。 (source: 宙畑)</description>
@@ -65,18 +65,18 @@
       <pubDate>Thu, 19 Nov 2026 23:01:33 +0000</pubDate>
     </item>
     <item>
+      <title>ispace米国法人、NASAの「CLPS 2」に日本発企業で唯一の選定。ULTRAランダーで受注を目指す【宇宙ビジネスニュース】</title>
+      <link>https://sorabatake.jp/47484/</link>
+      <description>NASAは、次期月面輸送サービス「CLPS 2」の契約企業8社を選定しました。日本のispaceの米国法人も選ばれ、月着陸船「ULTRA」を活用した個別ミッションの受注を目指します。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47484/</guid>
+      <pubDate>Sun, 08 Nov 2026 22:00:01 +0000</pubDate>
+    </item>
+    <item>
       <title>暗黒物質由来の「内部寄生型ブラックホール」が “宿主” の天体を食いつくす条件を探索</title>
       <link>https://sorae.info/astronomy/20261126-endoparasitic-black-hole.html</link>
       <description>私たちの宇宙には、未知の重力源である「暗黒物質（ダークマター）」があると言われています。暗黒物質の性質次第では、これが天体の中心部に集まって重力崩壊し、「内部寄生型ブラックホール（Endoparasitic Black … (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261126-endoparasitic-black-hole.html</guid>
       <pubDate>Thu, 26 Nov 2026 12:34:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>土星の衛星エンケラドゥスから噴き出した氷の粒子はなぜ粒ごとに異なる塩類を含むのか</title>
-      <link>https://sorae.info/astronomy/20261124-enceladus.html</link>
-      <description>ベルリン自由大学のFrank Postberg氏を筆頭とする研究チームは、土星の衛星エンケラドゥス（Enceladus）から噴き出した氷の粒子について、含まれている塩類（えんるい）が粒子ごとに異なっている理由を調べた研究… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261124-enceladus.html</guid>
-      <pubDate>Tue, 24 Nov 2026 11:16:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

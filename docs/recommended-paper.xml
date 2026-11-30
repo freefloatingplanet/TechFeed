@@ -7,15 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:17:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:45:14 +0000</lastBuildDate>
     <item>
-      <title>潜在空間表現を用いた海洋領域認識の向上</title>
-      <link>https://arxiv.org/abs/2611.34899v1</link>
-      <description>本研究では、地理空間基盤モデルTerraMindの観点から、海洋領域認識（MDA）のための地球観測（EO）埋め込みの斬新な応用例を提示する。このアプローチは、元のSentinel-1画像ではなく、圧縮された潜在空間表現を直接操作することで、運用EO処理をますます制約するデータ重力ボトルネックに直接対処し、Embed2Scaleプロジェクトの目標に合致する。具体的には、合成開口レーダー（SAR）画像の潜在空間表現である圧縮埋め込みの線形および非線形プロービングを用いて、Sentinel-1 GRD画像から船舶を検出、位置特定、および特徴付けを行う。船舶検出ではROC-AUCが0.95を達成し、船舶位置特定では全長100mを超える船舶で中央値誤差が約300m、船舶AISタイプコード分類では大部分のクラスで62%の精度を達成した。ただし、後者は船舶の長さと高い相関関係にある。これらの結果は、現実世界のシナリオにおける詳細なMDA理解に地理空間基盤モデル（GeoFM）を適用した場合の、その潜在能力と現状の限界の両方を明らかにしています。
-
-さらに、約2,000枚のSentinel-1画像と、商 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34899v1</guid>
-      <pubDate>Wed, 25 Nov 2026 18:51:36 +0000</pubDate>
+      <title>JWSTによる47 Tucanaeの観測：I. 水素燃焼限界までの低質量主系列</title>
+      <link>https://arxiv.org/abs/2610.18995v1</link>
+      <description>本稿では、NIRCamを用いて取得した球状星団47 Tucanae（47 Tuc、またはNGC 104）のJWST観測に基づく一連の研究の最初の結果を発表する。新しいデータと以前のJWST観測を組み合わせることにより、複数年にわたるベースライン（約3年）で高精度の固有運動（PM）を導出し、主系列（MS）に沿って非常に暗い等級（F444W～24.25等級、約0.077太陽質量に相当、47 Tucの推定水素燃焼限界（約0.074太陽質量）をわずかに上回る）まで広がる星団メンバーのクリーンなサンプルを構築する。我々は、新しいF090WおよびF444W測光を用いて、47 Tucで以前に特定された低質量MSキンクの存在を調査した。これらのフィルターを使用しても、この特徴の有意な兆候は見つからず、これは、非常に低質量の星における炭素化学がメタン優勢平衡へと移行した結果であるという、提案された物理的解釈と一致しています。理論的な等時曲線との比較から、MSの底付近の恒星集団は酸素欠乏星が優勢である可能性が高く、これは以前の発見と一致しています。人工星テストを使用して、サンプルの完全性を定量化し、PMベ (source: arXiv Query: search_query=all:observation AND (all:star OR all:stellar) AND (all:formation OR all:forming OR all:star-forming) AND (all:region OR all:regions OR all:cluster) AND ( (all:planetary AND all:mass) OR (all:brown AND all:dwarf) OR (all:free AND all:floating) )&amp;id_list=&amp;start=0&amp;max_results=20)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2610.18995v1</guid>
+      <pubDate>Tue, 13 Oct 2026 18:01:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

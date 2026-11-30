@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:17:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:45:15 +0000</lastBuildDate>
     <item>
-      <title>MozillaがMistralと提携し、FirefoxスマートウィンドウにオープンウェイトAIモデルを導入</title>
-      <link>https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>MozillaはMistral AIと提携し、現在ベータ版として提供中のFirefoxのスマートウィンドウAIアシスタントに、オープンウェイトモデルであるMistral Small 4を導入しました。フランス、米国、カナダのユーザーに推奨されています。ユーザーは複数のモデルから選択でき、Mistralはデータ保持をゼロにすることに同意しています。ベータ版のフィードバックは賛否両論です。執筆：Daniel Curtis (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Fri, 27 Nov 2026 06:58:00 +0000</pubDate>
+      <title>Javaニュースまとめ：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J</title>
+      <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>2026年11月23日付けの今週のJavaニュースまとめでは、JDK 28向けに提案されたVector API、Quarkus 4.0、Hibernate Reactive 5.0、Apache Juneau 10.0のGAリリース、Lottie4Jのポイントリリース、そしてKotlin Security Newsletterの導入といったニュースを取り上げています。執筆：Michael Redlich (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
