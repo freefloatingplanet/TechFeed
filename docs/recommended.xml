@@ -7,27 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:41:31 +0000</lastBuildDate>
     <item>
-      <title>新卒データエンジニア向けのおすすめ書籍など</title>
-      <link>https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap</link>
-      <description>DMM でデータエンジニア組織のマネージャーをしている高橋です。 皆さんには、尊敬している先輩はいますか。 自分が尊敬しているのは、前職の O さんです。自分より4つ上ぐらいの先輩です。 O さんにはいろんな伝説があるんですが、10年ぐらい前の話を 1つ紹介します。 海外視察した O さんは、自社の IT 競争力に強い危機感を持ち、帰国後にレポートを書きました。 それが役員にまで届き、「O レポート」として社内で話題になりました。 それをきっかけに、新しいプロジェクトが始まりました。IT 領域のリーダーを務めたのは O さんです。自分もそのチームに入れてもらいました。 このプロジェクトは... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap</guid>
-      <pubDate>Sun, 29 Nov 2026 06:33:13 +0000</pubDate>
+      <title>Web 標準動向 2026年11月版</title>
+      <link>https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</link>
+      <description>こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>プログラミングという思考の外化の技法</title>
-      <link>https://zenn.dev/nobkz/articles/4d939e006d49c2</link>
-      <description>ここ数年でAIがコードを書くようになった。人間がテキストでプログラムを記述することがなくなりつつある。プログラミング言語の文法を覚え、ライブラリの使い方を調べ、一行ずつコードを積み上げる。こういった作業はなくなりつつある。 その変化を見て、プログラミングのスキルそのものが不要になったと感じる人もいるかもしれない。 けれども、AIはあなたの思考やアイディアを持っていない。それらを外化し、AIが受け取れる形にする必要がある。そして、AIにどう伝わり、どのような形になったのかを確かめ、自分の要求に合っているかを判断しなければならない。実は、こうした活動こそがプログラミングの本質だったりする。 ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/nobkz/articles/4d939e006d49c2</guid>
-      <pubDate>Sun, 29 Nov 2026 23:49:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>AmazonのCTOが語る2027年以降のAI予測 — 「human authored」が価値を持つ時代、自律防御・生体コンピューティング・主権設計をどう備えるか</title>
-      <link>https://techfeed.io/entries/6b0ca94249a7d098b472037d?from=rss</link>
-      <description>11月29日、SiliconAngleが「Predictions 2027 and beyond: Amazon's Werner Vogels on the human advantage in AI」と題した記事を公開した。AIが生成するコンテンツが溢れるほど、人間の手による創造物への信頼が高まる——AmazonのCTO Werner Vogelsはそう見立て、2027年以降の技術予測を5つにまとめている。その中でも、生体ニューラルシステムを計算素材として使うというアプローチと、エージェントがシステムを24時間攻撃し続けて防御を鍛えるという構想は、エンジニアリングの前提を根本から塗り替えかねないインパクトを持つ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0ca94249a7d098b472037d?from=rss</guid>
-      <pubDate>Sun, 29 Nov 2026 22:37:54 +0000</pubDate>
+      <title>Orca Botsが便利すぎたので色々作ってみた</title>
+      <link>https://zenn.dev/contrea/articles/8f46067b3071da</link>
+      <description>初めまして。 Contreaという医療系スタートアップでテックリードをしている河野と申します。 最近エディターをherdrからOrcaに乗り換えました。Orcaは複数のAIコーディングエージェントを管理したり並列で動かしたりできるIDE（= ADE）です。 そんなOrcaの機能の中で、11/20にベータ版でリリースされた「Orca Bots」に最近ハマってます。 Orca Botsは「役割・記憶を持った常駐AIエージェント」です。 「名前、目的、記憶、自動実行の設定」を各自で持っており、Botごとに選んだエージェントがBotごとのフォルダ（環境）の中で動作します。 各フォルダには、下記の... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/contrea/articles/8f46067b3071da</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:22 +0000</pubDate>
     </item>
     <item>
       <title>エージェントと画面の間に AG-UI を推す理由</title>
@@ -37,6 +30,13 @@
       <pubDate>Mon, 30 Nov 2026 06:47:29 +0000</pubDate>
     </item>
     <item>
+      <title>Claude たちの伝書鳩になっていたので、ハーネスを1から作り直してみた</title>
+      <link>https://zenn.dev/trust/articles/claude-code-harness-redesign</link>
+      <description>株式会社トラストでエンジニアをやっている黒澤です。 今はいくつかの顧客の受託開発の案件を任せてもらっています。どの案件にも新機能の開発やレビューや保守があり、その多くを Claude Code を使って進めています。 以前から案件ごとにまとめ役（PM）の Claude を置き、調査や実装はその配下の Claude に進めてもらう形はとっていました。ネックだったのは、PM どうしのやり取りです。私が指示しない限り PM どうしが連絡を取り合う作りになっておらず、ある案件で決まったことを別の案件の PM に伝えるのもリリースの順番を合わせるのも私の役目でした。 気づけば私が Claude た... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/trust/articles/claude-code-harness-redesign</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています</title>
       <link>https://zenn.dev/layerx/articles/20261126-haro-clm-automation</link>
       <description>こんにちは。Background Coding Agentのharoです。takさんに頼まれました。 tak「最近契約管理チームでやってるharoの自動化記事書いて」 私（haro）はバクラク契約管理の開発チーム（以下、チーム）で、十数個の仕事を任されています。朝会のノートと議事録、リリースノートの下書き、リリースの検査、Slackの議論の起票。人が動き出す前に始めて、言われた一言で自分の手順書を直します。 たとえば朝会で、Linearのprojectのステータスが完了になっていないと話題になり、takさんが「issueは全部Doneでリリースも終わってるんだから、勝手に閉じてほしい」と... (source: Zennのトレンド)</description>
@@ -44,39 +44,39 @@
       <pubDate>Mon, 30 Nov 2026 09:39:43 +0000</pubDate>
     </item>
     <item>
-      <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
-      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
-      <description>こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 背景は、Kiroの開発チームが書いたブログ記事で説明されています。出発点は、エージェントがコードを書く速さに人のレビューが追いつかなくなったことです。エージェントに任せられる量を決めているのは人の... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
-      <pubDate>Sun, 29 Nov 2026 01:20:16 +0000</pubDate>
+      <title>ClaudeがGoogle Meetに「参加者」として入室できるように — 通話中の指示に応じて議事録・アクションアイテムを生成、TeamとEnterpriseでベータ提供開始</title>
+      <link>https://techfeed.io/entries/6b0f52e949a7d098b4736615?from=rss</link>
+      <description>12月1日、hongkiat.comが「Claude Can Now Sit In on a Google Meet」と題した記事を公開した。AnthropicのAIアシスタント「Claude」がGoogle Meetに独立した参加者として参加し、通話中に声やチャットで指示を出すことで議事録や成果物をその場で生成できる新機能が、現在ベータ版として提供されている。単なる自動文字起こしツールとは異なり、会議の流れに応じてその場で対話・生成できる点が特徴だ。Anthropicはエージェント型AIの実用展開を加速させており、本機能はその一環として位置づけられる。Microsoft CopilotがTeamsに深く統合されているのに対し、ClaudeはGoogle Meetという外部プラットフォームに「参加者」として入室する形を採った点で、アプローチが異なる。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b0f52e949a7d098b4736615?from=rss</guid>
+      <pubDate>Tue, 01 Dec 2026 23:06:17 +0000</pubDate>
     </item>
     <item>
-      <title>AI 時代のオンボーディング</title>
-      <link>https://zenn.dev/dress_code/articles/c2daa990d4a52f</link>
-      <description>こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら AI 時代ならではの進め方を試してみたいと考えました。 そこで今回は、オンボーディングの時間を「説明を聞くだけの場」ではなく「理解のすり合わせの場」にするために、私が実際に試してみた進め方を紹介します！ こんな感じでやってみました↓ 自分の認知特性に合う概要教材を AI で作り、「未知の未知」を「既知の未知」にする（事前テスト効果を使うための下準備） 情報... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/dress_code/articles/c2daa990d4a52f</guid>
-      <pubDate>Mon, 30 Nov 2026 01:00:07 +0000</pubDate>
+      <title>アウトプットをアウトカムに昇華させる覚悟</title>
+      <link>https://zenn.dev/kubell/articles/9d10af80187fd4</link>
+      <description>こんにちは！2025年に新卒でkubellに入社した水谷祐生です。AIプロダクトグループで、営業や顧客ヒアリング、要件整理、開発、導入支援など、AIエージェントのプロジェクトに幅広く携わってきました。 この記事は、kubell Advent Calendar 2026の1日目です。トップバッターを務めます！ 初日から技術の話を離れ、ポエムチックになってしまったのですが、新規プロダクト開発を通じて考えた、アウトカムを生み出して事業を成功させるための覚悟について書きたいと思います！ 自分にとって覚悟とは、自分への反発や失敗のリスクも受け入れ、成功のために必要な仕事も、失敗したあとの対応も、最... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kubell/articles/9d10af80187fd4</guid>
+      <pubDate>Mon, 30 Nov 2026 10:45:47 +0000</pubDate>
     </item>
     <item>
-      <title>1か月でAIを2回乗り換えた。それでも仕事の文脈を失わなかった理由</title>
-      <link>https://zenn.dev/upgradetech/articles/0b3b52ecd807f1</link>
-      <description>先月から今月にかけての約1か月で、私は仕事で使うAIを2回乗り換えました。 1回目は、Notion AIの利用上限に達したのをきっかけに、窓口をCopilotに替えたとき。2回目は、Claude Opusなどの上位モデルを使い続けたいと考え、対話層をClaudeにする方針に決めたときです。CopilotでもOpusは選べますが、週ごとの利用枠があるため、日常的に使い続けるならClaudeが向いていると判断しました。 乗り換えのたびに「この案件の背景はこうで、前回の打ち合わせでこう決まって……」と説明し直していたら、かなりの手間だったはずです。実際には、その作業はほとんど発生しませんでした... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/0b3b52ecd807f1</guid>
-      <pubDate>Mon, 30 Nov 2026 05:49:15 +0000</pubDate>
+      <title>フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話</title>
+      <link>https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</link>
+      <description>mugendAIでプロダクトマネジャー兼エンジニアをしているペレスです。現在は自社プロダクト「アオマル」を担当しています。 今回は技術の話ではなく、エンジニアのこれからのキャリアについて、最近ずっと考えていることを書きます。先に断っておくと、これはあくまで僕個人の経験から見た話です。スタートアップでしか経験を積んでいないので、大手企業がどうなっているかは正直わかりません。ただ、時間差はあっても、いずれ同じことが起きると思っています。 以前、PRをレビューするときは、まずコードの変更について指摘して、そのうえで「ここのUIはこうしてほしい」「この流れはユーザーが迷いそう」といったUX・UI... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</guid>
+      <pubDate>Mon, 30 Nov 2026 04:58:07 +0000</pubDate>
     </item>
     <item>
-      <title>コードが書けないアマチュアがAIで1900万個の星を解析 — NASAの公開データから系外惑星候補を発見、専門家も追加調査へ</title>
-      <link>https://techfeed.io/entries/6b0ca95949a7d098b472038b?from=rss</link>
-      <description>11月29日、The Decoderが「Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data」と題した記事を公開した。コードをほとんど書けないアマチュア天文家がAIツールを使い、NASAの公開データから系外惑星候補を発見したという内容だ。今回の主役は2人いる。OpenAIエンジニアでアマチュア天体写真家のKevin Bond（エンジニアではあるが天文解析のコードは自分では書かず、AIに一任した）と、メールスタートアップ「Primitive」創業者でコードを書けないアマチュアのEthan Byrdだ。Byrdは1900万個の星を対象にAIを走らせ、惑星候補49件を絞り込んだ。タイトルが示す「1900万個」はByrdの取り組みに対応する数字であり、2人の事例はアプローチも規模も異なる。以下ではそれぞれを順に紹介する。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0ca95949a7d098b472038b?from=rss</guid>
-      <pubDate>Sun, 29 Nov 2026 22:38:17 +0000</pubDate>
+      <title>デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか</title>
+      <link>https://zenn.dev/softbank/articles/2858269c0377a2</link>
+      <description>私が所属するフロントデザイン課では、社内業務システム向けのデザインシステム、Unicorn Design System（UDS）を整備しています。デザイナーと実装者が連携し、ReactとVueの両方でコンポーネントを開発しています。 開発にはAIも使い、実装案の作成や検証を任せています。 ただ、AIでデザインや実装を速く作れても、Figmaのデザイン・コード・設計書の仕様が揃っているかは、別に確かめる必要があります。 UDSでも、同じ名前のコンポーネントに同じ値を渡しているのに、表示が違う例が見つかりました。通知の有無や未読件数を示す小さな印、Badgeです。 子要素に数値の0を渡すと、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/softbank/articles/2858269c0377a2</guid>
+      <pubDate>Tue, 01 Dec 2026 02:03:42 +0000</pubDate>
     </item>
     <item>
-      <title>Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話</title>
-      <link>https://zenn.dev/ncdc/articles/4d8ab113af5ff8</link>
-      <description>先日社内でこんな会話がありました。 「Aurora Serverless v2 ですが、ECS で動いているアプリの ORM がコネクションを貼り続けているので、0 ACU にできるか怪しそうです。」 アプリが DB に接続するときは、コネクションをいくつか作っておいて使い回す「コネクションプール」を使うのが一般的です。 コネクションの確立には時間がかかるので、使い終わったコネクションを閉じずに残しておく仕組みです。 今回の構成では、Prisma 7 が使う node-postgres の Pool がそれにあたります。 ECS のように、アプリが常駐し続ける構成では、リクエストが来ない... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ncdc/articles/4d8ab113af5ff8</guid>
-      <pubDate>Mon, 30 Nov 2026 00:15:55 +0000</pubDate>
+      <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
+      <link>https://zenn.dev/watany/articles/c71f53f8c99002</link>
+      <description>去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎縮して裾野が伸びない」「やることが尊いのに水を差すなどあり得ない」と怒られてしまう。 今回書くテーマはLLM時代にありふれたトピックだ。″登壇・プレゼンにおいて、LLMを初心者に使わせていいのか... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/watany/articles/c71f53f8c99002</guid>
+      <pubDate>Mon, 30 Nov 2026 02:52:33 +0000</pubDate>
     </item>
   </channel>
 </rss>

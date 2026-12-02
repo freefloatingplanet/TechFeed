@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:45:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:41:35 +0000</lastBuildDate>
+    <item>
+      <title>宇宙スタートアップ「Chart」が資金調達　ハイブリッドロケットの開発を加速</title>
+      <link>https://sorae.info/biz/20261130-chart-preseed.html</link>
+      <description>埼玉県川越市を拠点にハイブリッドロケットを開発するChart株式会社は2026年11月27日、プレシードラウンドにおいて第三者割当増資による資金調達を実施したと発表しました。 引受先は、埼玉りそな創業応援投資事業有限責任… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/biz/20261130-chart-preseed.html</guid>
+      <pubDate>Mon, 30 Nov 2026 03:34:46 +0000</pubDate>
+    </item>
     <item>
       <title>「宇宙の応援団を増やしたい」漫画『宇宙兄弟』の監修者に聞く、宇宙兄弟を監修したきっかけとその思い</title>
       <link>https://sorabatake.jp/47435/</link>
@@ -70,13 +77,6 @@
       <description>NASAは、次期月面輸送サービス「CLPS 2」の契約企業8社を選定しました。日本のispaceの米国法人も選ばれ、月着陸船「ULTRA」を活用した個別ミッションの受注を目指します。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47484/</guid>
       <pubDate>Sun, 08 Nov 2026 22:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>暗黒物質由来の「内部寄生型ブラックホール」が “宿主” の天体を食いつくす条件を探索</title>
-      <link>https://sorae.info/astronomy/20261126-endoparasitic-black-hole.html</link>
-      <description>私たちの宇宙には、未知の重力源である「暗黒物質（ダークマター）」があると言われています。暗黒物質の性質次第では、これが天体の中心部に集まって重力崩壊し、「内部寄生型ブラックホール（Endoparasitic Black … (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261126-endoparasitic-black-hole.html</guid>
-      <pubDate>Thu, 26 Nov 2026 12:34:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
