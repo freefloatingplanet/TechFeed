@@ -7,6 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:41:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:38:25 +0000</lastBuildDate>
+    <item>
+      <title>オープンセットベンガル語手書き文字分析のための統一フレームワーク：筆者検証、検索、クラスタリング、および逐次的な複数筆者によるセグメンテーション</title>
+      <link>https://arxiv.org/abs/2612.04190v1</link>
+      <description>自動手書き分析は、法医学やアーカイブ処理においてさまざまな用途があります。しかし、ほとんどのフレームワークは、クローズドセット条件と、文字または単語レベルの識別のみに限定されています。これらの課題は、文書全体の分析が極めてまれなベンガル語（バングラ語）のような複雑な文字体系では特に顕著です。本研究では、ゼロショット、オープンセットプロトコルの下で、全ページレベルでの筆者検証、筆者検索、教師なし文書クラスタリング、および連続的な複数筆者セグメンテーションという4つのオフラインタスクを実行する統合ディープエンベディングフレームワークを提案します。生体認証スタイルをページレイアウトノイズから分離するために、人間の筆跡の空間シーケンスを保持するパッチから行、ページへの階層的統合パイプラインを導入します。計算上のボトルネックに対処するため、高度に最適化されたカスタムCNNであるデュアルパスパッチエンコーダ（DPE-Net）を設計し、事前学習済みのFasterNet-T0を適応させました。 425 人の著者の厳選されたデータセットで評価した結果、2 つのエンコーダーは精度と計算コストの間で相補的な (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.04190v1</guid>
+      <pubDate>Wed, 02 Dec 2026 17:16:55 +0000</pubDate>
+    </item>
   </channel>
 </rss>

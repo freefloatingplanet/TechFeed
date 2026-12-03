@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:41:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:38:23 +0000</lastBuildDate>
     <item>
-      <title>宇宙スタートアップ「Chart」が資金調達　ハイブリッドロケットの開発を加速</title>
-      <link>https://sorae.info/biz/20261130-chart-preseed.html</link>
-      <description>埼玉県川越市を拠点にハイブリッドロケットを開発するChart株式会社は2026年11月27日、プレシードラウンドにおいて第三者割当増資による資金調達を実施したと発表しました。 引受先は、埼玉りそな創業応援投資事業有限責任… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/biz/20261130-chart-preseed.html</guid>
-      <pubDate>Mon, 30 Nov 2026 03:34:46 +0000</pubDate>
+      <title>NASAが生物学AI「BridgeRNA」を公開　宇宙実験のデータも学習、医療研究や有人探査への活用に期待</title>
+      <link>https://sorae.info/space/20261202-nasa-bridgerna.html</link>
+      <description>NASA（アメリカ航空宇宙局）は現地時間2026年12月1日、生物学のデータを学習させた機械学習モデル「BridgeRNA」を公開したと発表しました。モデルはAIプラットフォームの「Hugging Face」で、コード一… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261202-nasa-bridgerna.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:03:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国CAS Space、「力箭1号」初の洋上打ち上げに成功　測位補強の衛星3機を軌道投入</title>
+      <link>https://sorae.info/ssn/20261202-kinetica-1-y17.html</link>
+      <description>中国の商業宇宙企業CAS Space（中科宇航）は日本時間2026年12月1日、広東省付近の海域から「力箭1号（Kinetica 1）」ロケットを打ち上げ、「天罡システム01組衛星」3機を所定の軌道へ投入しました。力箭1… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/ssn/20261202-kinetica-1-y17.html</guid>
+      <pubDate>Wed, 02 Dec 2026 02:03:45 +0000</pubDate>
     </item>
     <item>
       <title>「宇宙の応援団を増やしたい」漫画『宇宙兄弟』の監修者に聞く、宇宙兄弟を監修したきっかけとその思い</title>
@@ -23,13 +30,6 @@
       <pubDate>Thu, 19 Nov 2026 23:00:29 +0000</pubDate>
     </item>
     <item>
-      <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
-      <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
-      <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
-      <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
-      <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ESAの「ユークリッド」宇宙望遠鏡がクエーサーの観測史上最遠記録を更新　ビッグバンから6億3000万年後</title>
       <link>https://sorae.info/astronomy/20261129-quasar-euclid.html</link>
       <description>マックス・プランク天文学研究所などに所属するJulien Wolf氏を筆頭とする研究チームは、観測史上最も遠いクエーサー「J1504+6252」を発見したとする研究成果を発表しました。発見に使われたのは、ESA（ヨーロッ… (source: sorae 宇宙へのポータルサイト)</description>
@@ -37,11 +37,11 @@
       <pubDate>Sun, 29 Nov 2026 12:11:53 +0000</pubDate>
     </item>
     <item>
-      <title>原子力と太陽光を使い分けて火星へ　NASAが惑星間宇宙機「SR-1 Freedom」の運用計画を発表</title>
-      <link>https://sorae.info/space/20261127-sr-1-freedom.html</link>
-      <description>NASA（アメリカ航空宇宙局）は2026年11月24日付で、原子炉を搭載する惑星間宇宙機「SR-1 Freedom（フリーダム）」の設計変更と運用計画を発表しました。原子炉は当初より本体に近い位置に置かれ、飛行中に起動と… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261127-sr-1-freedom.html</guid>
-      <pubDate>Fri, 27 Nov 2026 07:49:43 +0000</pubDate>
+      <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
+      <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
+      <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
+      <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
       <title>初期宇宙の天体「リトル・レッド・ドット」最古の候補発見　ビッグバンから約4億5000万年後</title>

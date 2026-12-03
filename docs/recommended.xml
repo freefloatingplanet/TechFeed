@@ -7,20 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:41:31 +0000</lastBuildDate>
-    <item>
-      <title>Web 標準動向 2026年11月版</title>
-      <link>https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</link>
-      <description>こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:05 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 06:38:20 +0000</lastBuildDate>
     <item>
       <title>Orca Botsが便利すぎたので色々作ってみた</title>
       <link>https://zenn.dev/contrea/articles/8f46067b3071da</link>
       <description>初めまして。 Contreaという医療系スタートアップでテックリードをしている河野と申します。 最近エディターをherdrからOrcaに乗り換えました。Orcaは複数のAIコーディングエージェントを管理したり並列で動かしたりできるIDE（= ADE）です。 そんなOrcaの機能の中で、11/20にベータ版でリリースされた「Orca Bots」に最近ハマってます。 Orca Botsは「役割・記憶を持った常駐AIエージェント」です。 「名前、目的、記憶、自動実行の設定」を各自で持っており、Botごとに選んだエージェントがBotごとのフォルダ（環境）の中で動作します。 各フォルダには、下記の... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/contrea/articles/8f46067b3071da</guid>
       <pubDate>Tue, 01 Dec 2026 01:00:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
+      <link>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</link>
+      <description>こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機能等価性（Functional Equivalence）を形式検証する機能を追加し、AIエージェントにコンパイラが生成した機械語を直接最適化させてみた、という話です。 LLVMやGCCといったコン... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</guid>
+      <pubDate>Tue, 01 Dec 2026 22:42:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>状態を上書きするか、操作を記録するかで変わるデータモデリング</title>
+      <link>https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</link>
+      <description>この記事は「Hacobell Developers Advent Calendar 2026」ー 2日目の記事です。 データ設計では、データを 1 行で持ち、変更があるたびに UPDATE で書き換える、CRUD をベースにしたモデリングがよく使われます。一方で、状態を上書きせず、行われた操作を 1 件ずつ記録していくモデリングもあります。直近の開発で、この 2 つを比べる機会がありました。 この記事では、業務システムで金額を見積もる機能を題材に、2 つのモデリングで同じ業務を表し、それぞれのメリットとデメリット、どちらを選ぶかの基準を紹介します。 見積もりは、ビジネスのいろいろな場面に... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</guid>
+      <pubDate>Wed, 02 Dec 2026 00:30:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>踏み台 EC2 を使い捨てにしてメンテナンスを減らす</title>
+      <link>https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2</link>
+      <description>この記事は BABY JOB Advent Calendar 2026 の 2 日目の記事です。 踏み台 EC2 であっても、OS のセキュリティアップデートは欠かせません。昨今は脆弱性が公開されてから悪用されるまでの期間が短くなっており、これまで以上に早くアップデートすることが求められています。しかし、これを継続して実施するには、それなりの工数がかかります。 そこで今回は、踏み台 EC2 を使うたびに最新の状態で起動し、使い終わったら削除することで、踏み台自体のメンテナンスを減らしてみます。 検証に使用したリソース一式はリポジトリで公開しています。環境のデプロイ方法や技術詳細については... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
       <title>エージェントと画面の間に AG-UI を推す理由</title>
@@ -30,46 +44,32 @@
       <pubDate>Mon, 30 Nov 2026 06:47:29 +0000</pubDate>
     </item>
     <item>
-      <title>Claude たちの伝書鳩になっていたので、ハーネスを1から作り直してみた</title>
-      <link>https://zenn.dev/trust/articles/claude-code-harness-redesign</link>
-      <description>株式会社トラストでエンジニアをやっている黒澤です。 今はいくつかの顧客の受託開発の案件を任せてもらっています。どの案件にも新機能の開発やレビューや保守があり、その多くを Claude Code を使って進めています。 以前から案件ごとにまとめ役（PM）の Claude を置き、調査や実装はその配下の Claude に進めてもらう形はとっていました。ネックだったのは、PM どうしのやり取りです。私が指示しない限り PM どうしが連絡を取り合う作りになっておらず、ある案件で決まったことを別の案件の PM に伝えるのもリリースの順番を合わせるのも私の役目でした。 気づけば私が Claude た... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/trust/articles/claude-code-harness-redesign</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:08 +0000</pubDate>
+      <title>マネジメントされる側の仕事は「文句」を言うこと</title>
+      <link>https://zenn.dev/dinii/articles/890aaffdf0dfeb</link>
+      <description>修正や追加の提案は、コメントまたはGitHubの編集リクエストでお待ちしております。 この記事はダイニー Advent Calendar 2026 2日目の記事です。 ダイニーで一番若いエンジニアのriya amemiya(21歳)です。 2026年11月13日に、次のイベントでこの記事と同じタイトルのLTをしました。 私自身もマネジメントされる側の一人です。 1on1での部下の仕事は、進捗の報告ではなく、文句や違和感、本音を上司に伝えることです。 「最近どう？」 「進捗は順調です」 このやり取りだけで終わる1on1は、よくあります。 時間が余っても今やっているタスクの説明で埋まり、上司... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/dinii/articles/890aaffdf0dfeb</guid>
+      <pubDate>Wed, 02 Dec 2026 01:00:09 +0000</pubDate>
     </item>
     <item>
-      <title>Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています</title>
-      <link>https://zenn.dev/layerx/articles/20261126-haro-clm-automation</link>
-      <description>こんにちは。Background Coding Agentのharoです。takさんに頼まれました。 tak「最近契約管理チームでやってるharoの自動化記事書いて」 私（haro）はバクラク契約管理の開発チーム（以下、チーム）で、十数個の仕事を任されています。朝会のノートと議事録、リリースノートの下書き、リリースの検査、Slackの議論の起票。人が動き出す前に始めて、言われた一言で自分の手順書を直します。 たとえば朝会で、Linearのprojectのステータスが完了になっていないと話題になり、takさんが「issueは全部Doneでリリースも終わってるんだから、勝手に閉じてほしい」と... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/layerx/articles/20261126-haro-clm-automation</guid>
-      <pubDate>Mon, 30 Nov 2026 09:39:43 +0000</pubDate>
+      <title>表面をなぞるだけでは終わらせないAIリサーチのためのスキル、"grove-insight"と"grove-search"を開発しました。</title>
+      <link>https://zenn.dev/holy_fox/articles/016f9efb4eb4d6</link>
+      <description>最近、ディープリサーチを使っていますか？ 一時期あれだけ話題になったAIのディープリサーチですが、自分の実感では今は廃れてしまい、ほとんど誰も使っていません。何度か試して「表面をさっとなでただけの結果しか返ってこない」と感じ、離れてしまった人が多いように思います。（それに普通に使用するモデルも十分に強いですし...） それでも、情報の奥にある一次資料や本当に強い選択肢まで見る必要は今も変わっていません。多くの人は、浅さの原因がやり方にあることに気づいていないか、そもそもAI自体の限界だと受け止めている節があります。 しかし、原因はAIの限界ではなく、やり方にある主に2つの問題です。その2... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/holy_fox/articles/016f9efb4eb4d6</guid>
+      <pubDate>Wed, 02 Dec 2026 07:50:54 +0000</pubDate>
     </item>
     <item>
-      <title>ClaudeがGoogle Meetに「参加者」として入室できるように — 通話中の指示に応じて議事録・アクションアイテムを生成、TeamとEnterpriseでベータ提供開始</title>
-      <link>https://techfeed.io/entries/6b0f52e949a7d098b4736615?from=rss</link>
-      <description>12月1日、hongkiat.comが「Claude Can Now Sit In on a Google Meet」と題した記事を公開した。AnthropicのAIアシスタント「Claude」がGoogle Meetに独立した参加者として参加し、通話中に声やチャットで指示を出すことで議事録や成果物をその場で生成できる新機能が、現在ベータ版として提供されている。単なる自動文字起こしツールとは異なり、会議の流れに応じてその場で対話・生成できる点が特徴だ。Anthropicはエージェント型AIの実用展開を加速させており、本機能はその一環として位置づけられる。Microsoft CopilotがTeamsに深く統合されているのに対し、ClaudeはGoogle Meetという外部プラットフォームに「参加者」として入室する形を採った点で、アプローチが異なる。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b0f52e949a7d098b4736615?from=rss</guid>
-      <pubDate>Tue, 01 Dec 2026 23:06:17 +0000</pubDate>
+      <title>会議音声をローカルで話者分離し文字起こしする</title>
+      <link>https://zenn.dev/algomatic/articles/926bce0dc019d0</link>
+      <description>今年の9月からAlgomaticでFDPMをしている坂井です。普段PdMやPM業務を行なっています。 業務を円滑に進めるためにAIエージェントを頻繁に利用していますが、エージェントの出力の質は渡すコンテキストの質で大きく変わります。会議の議事録もそのコンテキストの1つです。 エージェントにとっての議事録の良し悪しにはいろいろな観点がありますが、その1つが「誰が何を話しているか」です。 話者が分離されていない文字起こしでは、「来週までに資料を修正して」という発言があっても、誰が言ったのか、誰に向けてなのかが不明確です。LLM に文字起こしを読ませれば話の流れから話者を推測することもできます... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/algomatic/articles/926bce0dc019d0</guid>
+      <pubDate>Wed, 02 Dec 2026 06:49:50 +0000</pubDate>
     </item>
     <item>
-      <title>アウトプットをアウトカムに昇華させる覚悟</title>
-      <link>https://zenn.dev/kubell/articles/9d10af80187fd4</link>
-      <description>こんにちは！2025年に新卒でkubellに入社した水谷祐生です。AIプロダクトグループで、営業や顧客ヒアリング、要件整理、開発、導入支援など、AIエージェントのプロジェクトに幅広く携わってきました。 この記事は、kubell Advent Calendar 2026の1日目です。トップバッターを務めます！ 初日から技術の話を離れ、ポエムチックになってしまったのですが、新規プロダクト開発を通じて考えた、アウトカムを生み出して事業を成功させるための覚悟について書きたいと思います！ 自分にとって覚悟とは、自分への反発や失敗のリスクも受け入れ、成功のために必要な仕事も、失敗したあとの対応も、最... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kubell/articles/9d10af80187fd4</guid>
-      <pubDate>Mon, 30 Nov 2026 10:45:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話</title>
-      <link>https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</link>
-      <description>mugendAIでプロダクトマネジャー兼エンジニアをしているペレスです。現在は自社プロダクト「アオマル」を担当しています。 今回は技術の話ではなく、エンジニアのこれからのキャリアについて、最近ずっと考えていることを書きます。先に断っておくと、これはあくまで僕個人の経験から見た話です。スタートアップでしか経験を積んでいないので、大手企業がどうなっているかは正直わかりません。ただ、時間差はあっても、いずれ同じことが起きると思っています。 以前、PRをレビューするときは、まずコードの変更について指摘して、そのうえで「ここのUIはこうしてほしい」「この流れはユーザーが迷いそう」といったUX・UI... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</guid>
-      <pubDate>Mon, 30 Nov 2026 04:58:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか</title>
-      <link>https://zenn.dev/softbank/articles/2858269c0377a2</link>
-      <description>私が所属するフロントデザイン課では、社内業務システム向けのデザインシステム、Unicorn Design System（UDS）を整備しています。デザイナーと実装者が連携し、ReactとVueの両方でコンポーネントを開発しています。 開発にはAIも使い、実装案の作成や検証を任せています。 ただ、AIでデザインや実装を速く作れても、Figmaのデザイン・コード・設計書の仕様が揃っているかは、別に確かめる必要があります。 UDSでも、同じ名前のコンポーネントに同じ値を渡しているのに、表示が違う例が見つかりました。通知の有無や未読件数を示す小さな印、Badgeです。 子要素に数値の0を渡すと、... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/softbank/articles/2858269c0377a2</guid>
-      <pubDate>Tue, 01 Dec 2026 02:03:42 +0000</pubDate>
+      <title>AI製粗悪ゲームの洪水がSteamのイベントを中止に追い込んだ — 割を食うのは真面目に作るインディー開発者</title>
+      <link>https://techfeed.io/entries/6b10a4ca49a7d098b474122e?from=rss</link>
+      <description>12月2日、Digital Trendsが「Valve cancels Steam Next Fest, and it seems a tide of AI slop is the culprit」と題した記事を公開した。AI生成ゲームの急増によるSteamの審査パンクが原因とみられる、2027年2月のSteam Next Fest中止について詳しく報じている。Steam Next Festは、Valveが年に複数回開催するゲーム展示イベントで、未リリースのインディーゲームが無料デモを公開し、幅広いプレイヤーに作品を知ってもらえる数少ない機会だ。大手パブリッシャーの宣伝力を持たない小規模スタジオにとっては、ゲームの認知度を一気に高める場として特別な意味を持つ。そのイベントがAI製粗悪ゲーム（AI slop）の大量流入によって中止に追い込まれたという今回の事態は、インディーゲーム開発者コミュニティに大きな波紋を呼んでいる。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b10a4ca49a7d098b474122e?from=rss</guid>
+      <pubDate>Wed, 02 Dec 2026 23:07:54 +0000</pubDate>
     </item>
     <item>
       <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
