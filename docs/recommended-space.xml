@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:38:23 +0000</lastBuildDate>
-    <item>
-      <title>NASAが生物学AI「BridgeRNA」を公開　宇宙実験のデータも学習、医療研究や有人探査への活用に期待</title>
-      <link>https://sorae.info/space/20261202-nasa-bridgerna.html</link>
-      <description>NASA（アメリカ航空宇宙局）は現地時間2026年12月1日、生物学のデータを学習させた機械学習モデル「BridgeRNA」を公開したと発表しました。モデルはAIプラットフォームの「Hugging Face」で、コード一… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261202-nasa-bridgerna.html</guid>
-      <pubDate>Wed, 02 Dec 2026 08:03:04 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 14:31:05 +0000</lastBuildDate>
     <item>
       <title>中国CAS Space、「力箭1号」初の洋上打ち上げに成功　測位補強の衛星3機を軌道投入</title>
       <link>https://sorae.info/ssn/20261202-kinetica-1-y17.html</link>
@@ -23,18 +16,25 @@
       <pubDate>Wed, 02 Dec 2026 02:03:45 +0000</pubDate>
     </item>
     <item>
+      <title>16世紀に観測された超新星の衝撃波　チャンドラなどが観測した「ティコの超新星残骸」</title>
+      <link>https://sorae.info/astronomy/20261202-tycho-supernova-remnant.html</link>
+      <description>こちらは、NASA（アメリカ航空宇宙局）のチャンドラX線宇宙望遠鏡などが観測した「ティコの超新星残骸」。カシオペヤ座の方向、地球から約9200光年先にあります。 1572年11月、カシオペヤ座に突然明るい星が現れ、金星に… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261202-tycho-supernova-remnant.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:06:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>タイタンの風景を捉える7台のカメラ　NASAのドローン型探査機「ドラゴンフライ」に取り付け完了</title>
+      <link>https://sorae.info/space/20261203-dragonfly-dragoncam.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年11月24日付で、土星の衛星タイタンを探査する「Dragonfly（ドラゴンフライ）」ミッションの探査機に、科学カメラシステム「DragonCam」を構成する7台のカメラが取り付… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261203-dragonfly-dragoncam.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:05:37 +0000</pubDate>
+    </item>
+    <item>
       <title>「宇宙の応援団を増やしたい」漫画『宇宙兄弟』の監修者に聞く、宇宙兄弟を監修したきっかけとその思い</title>
       <link>https://sorabatake.jp/47435/</link>
       <description>2026年7月22日に最終巻となる第46巻が発売され、堂々の完結を迎えた漫画『宇宙兄弟』。その監修者である山方健士さんに、監修に至るまでの思いやその結果得られたものを教えていただきました。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47435/</guid>
       <pubDate>Thu, 19 Nov 2026 23:00:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESAの「ユークリッド」宇宙望遠鏡がクエーサーの観測史上最遠記録を更新　ビッグバンから6億3000万年後</title>
-      <link>https://sorae.info/astronomy/20261129-quasar-euclid.html</link>
-      <description>マックス・プランク天文学研究所などに所属するJulien Wolf氏を筆頭とする研究チームは、観測史上最も遠いクエーサー「J1504+6252」を発見したとする研究成果を発表しました。発見に使われたのは、ESA（ヨーロッ… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261129-quasar-euclid.html</guid>
-      <pubDate>Sun, 29 Nov 2026 12:11:53 +0000</pubDate>
     </item>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>

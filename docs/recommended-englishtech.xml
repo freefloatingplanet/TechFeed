@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:38:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:31:08 +0000</lastBuildDate>
     <item>
-      <title>Javaニュースまとめ：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J</title>
-      <link>https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>2026年11月23日付けの今週のJavaニュースまとめでは、JDK 28向けに提案されたVector API、Quarkus 4.0、Hibernate Reactive 5.0、Apache Juneau 10.0のGAリリース、Lottie4Jのポイントリリース、そしてKotlin Security Newsletterの導入といったニュースを取り上げています。執筆：Michael Redlich (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+      <title>CloudflareがAIエージェント向けブラウザエンジン「Kitesurf」をオープンソース化</title>
+      <link>https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>Cloudflareは、約束から3か月後、AIエージェント向けのRustとWebAssemblyで構築したブラウザエンジン「Kitesurf」をApache 2.0ライセンスでGitHubに公開した。このエンジンはChrome DevToolsプロトコルに対応し、Wranglerでローカルに実行でき、独自の認証なしでWorkers Paidプランにデプロイできる。Redditのエージェント開発者たちは、ボット対策企業のブラウザがボット検出を回避できるのかどうか疑問を呈している。Steef-Jan Wiggers著 (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Wed, 02 Dec 2026 09:25:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:38:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:31:07 +0000</lastBuildDate>
     <item>
-      <title>オープンセットベンガル語手書き文字分析のための統一フレームワーク：筆者検証、検索、クラスタリング、および逐次的な複数筆者によるセグメンテーション</title>
-      <link>https://arxiv.org/abs/2612.04190v1</link>
-      <description>自動手書き分析は、法医学やアーカイブ処理においてさまざまな用途があります。しかし、ほとんどのフレームワークは、クローズドセット条件と、文字または単語レベルの識別のみに限定されています。これらの課題は、文書全体の分析が極めてまれなベンガル語（バングラ語）のような複雑な文字体系では特に顕著です。本研究では、ゼロショット、オープンセットプロトコルの下で、全ページレベルでの筆者検証、筆者検索、教師なし文書クラスタリング、および連続的な複数筆者セグメンテーションという4つのオフラインタスクを実行する統合ディープエンベディングフレームワークを提案します。生体認証スタイルをページレイアウトノイズから分離するために、人間の筆跡の空間シーケンスを保持するパッチから行、ページへの階層的統合パイプラインを導入します。計算上のボトルネックに対処するため、高度に最適化されたカスタムCNNであるデュアルパスパッチエンコーダ（DPE-Net）を設計し、事前学習済みのFasterNet-T0を適応させました。 425 人の著者の厳選されたデータセットで評価した結果、2 つのエンコーダーは精度と計算コストの間で相補的な (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04190v1</guid>
-      <pubDate>Wed, 02 Dec 2026 17:16:55 +0000</pubDate>
+      <title>DarijaEEG：モロッコ・ダリヤ語での想像発話と発音発話の脳波コーパス、再現可能なデコーディングベンチマーク</title>
+      <link>https://arxiv.org/abs/2612.06184v1</link>
+      <description>目的。想像音声脳コンピュータインターフェースは、ほぼ完全にインド・ヨーロッパ語族の言語と、単一セッションで記録されたコーパスで評価されています。我々は、再現可能なデコーディングベンチマークとともに、我々の知る限りモロッコのダリジャ語で想像音声と発音音声の最初のEEGコーパスであるDarijaEEGを公開します。アプローチ。1人のネイティブスピーカーが、別々の日に8つのセッションで、条件ごとに15回ずつ、15個の介護語を想像と発音で生成しました。同期音声付きの64チャンネルEEGの1797回の想像試行と1796回の発音試行がXDFとBIDSで公開されています。ベンチマークは、1セッション除外とサブブロック分割を事前に定義し、バランスのとれた精度をサンプルサイズによって示される検出限界とともに報告し、ネストされたパイプライン選択と時間的、スペクトル的、電極制御を備えた10の表現と2つの畳み込みネットワークの参照結果を提供します。主な結果。イベントのタイミングは 1.1 ms で安定しており、書かれたキューに対する視覚誘発反応は 8 日間を通して一貫していました。明瞭な音声のデコーディングは (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06184v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:10:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
