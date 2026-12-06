@@ -7,20 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:22:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:25:22 +0000</lastBuildDate>
     <item>
-      <title>病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル</title>
-      <link>https://togetter.com/li/2778803</link>
-      <description>SeGEN 💚 @NomenSineCausa 病院の待合室でスマホから「早く〇〇しないとこの携帯電話は廃止されます。今すぐに･･･」と派手な警告音と一緒に鳴らしてる初老の女性がいた。声掛けたら案の定Android。FlowPDFというアプリ。明らかに詐欺なので削除方法をググってやってもらうも削除したそばからインストール開始。続く 2026... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://togetter.com/li/2778803</guid>
-      <pubDate>Fri, 04 Dec 2026 22:33:54 +0000</pubDate>
+      <title>AIに任せて作った個人ツールたち</title>
+      <link>https://zenn.dev/babyjob/articles/introduction-to-personal-tools</link>
+      <description>この記事は BABY JOB Advent Calendar 2026 の 6 日目の記事です。 AIが登場してから、その活用方法についてたくさんの話題が上がっています。 プロンプトエンジニアリング、ガードレール、ループエンジニアリング、ソフトウェアファクトリー……。毎週のように新しい言葉が生まれ、追いかけるだけでも一苦労... 正直なところ、AI関連の話題に少し疲れてきた方もいるのではないでしょうか。 そこで！この記事では箸休めとして、深いことは何も考えずにAIに頼んで作った、しょうもない個人ツールをいくつか紹介しようと思います！！ 肩の力を抜いてお読みください！！ 一言でいうと、どう... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/babyjob/articles/introduction-to-personal-tools</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>秋田の実家は売れなかった。最後は250万円払って引き取ってもらった - どかれふのExcel画廊</title>
-      <link>https://www.dokarefu.com/entry/jikkajimai_shobun</link>
-      <description>※本記事はアフィリエイト広告を利用しています。 2025年12月、母が亡くなった。 91歳だった。 父が亡くなってからの15年、母は秋田の実家で一人暮らしをしていた。 それから1年かけて、実家じまいを進めてきた。 電気、片付け、墓と仏壇。 この記事は、その最後。 実家そのものを手放した話だ。 結論から書くと、実家は... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://www.dokarefu.com/entry/jikkajimai_shobun</guid>
-      <pubDate>Thu, 03 Dec 2026 07:45:02 +0000</pubDate>
+      <title>HuaweiのAIチップがNVIDIAを「メモリ帯域幅」で逆転へ — 米輸出規制下で加速するAscend戦略、2027年以降に演算性能ではなく帯域幅で勝負</title>
+      <link>https://techfeed.io/entries/6b14923801fd2761cd8a829a?from=rss</link>
+      <description>12月5日、Omar Sohailが「Huawei AI Accelerator Roadmap Highlights Ascend 960DT &amp; Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin」と題した記事を公開した。HuaweiがNVIDIAに対して逆転を狙う指標として選んだのは、FLOPSではなくメモリ帯域幅だ。同社のロードマップによれば、2027年以降に投入予定のAIアクセラレータ「Ascend 960DT」および「Ascend 980」は、メモリ帯域幅においてNVIDIAの次世代GPU「Rubin」を上回る仕様を目標としている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b14923801fd2761cd8a829a?from=rss</guid>
+      <pubDate>Sat, 05 Dec 2026 22:37:44 +0000</pubDate>
     </item>
     <item>
       <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
@@ -39,6 +39,13 @@
       <pubDate>Sat, 05 Dec 2026 02:59:20 +0000</pubDate>
     </item>
     <item>
+      <title>Orca Botsが便利すぎたので色々作ってみた</title>
+      <link>https://zenn.dev/contrea/articles/8f46067b3071da</link>
+      <description>初めまして。 Contreaという医療系スタートアップでテックリードをしている河野と申します。 最近エディターをherdrからOrcaに乗り換えました。Orcaは複数のAIコーディングエージェントを管理したり並列で動かしたりできるIDE（= ADE）です。 そんなOrcaの機能の中で、11/20にベータ版でリリースされた「Orca Bots」に最近ハマってます。 Orca Botsは「役割・記憶を持った常駐AIエージェント」です。 「名前、目的、記憶、自動実行の設定」を各自で持っており、Botごとに選んだエージェントがBotごとのフォルダ（環境）の中で動作します。 各フォルダには、下記の... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/contrea/articles/8f46067b3071da</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:22 +0000</pubDate>
+    </item>
+    <item>
       <title>マンションの屋上にStarlinkを置かせてもらった話</title>
       <link>https://zenn.dev/oukoda/articles/d3f7bfa8771698</link>
       <description>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直後の数日間の計測では、夜（20〜23時台）の通信速度が約20倍になりました。 この記事は、私が管理会社やオーナーとやり取りをして、Starlinkのアンテナの設置にこぎつけるまでの約3か月の記録... (source: Zennのトレンド)</description>
@@ -53,25 +60,18 @@
       <pubDate>Fri, 04 Dec 2026 00:00:13 +0000</pubDate>
     </item>
     <item>
-      <title>カリフォルニア州がChatGPT Enterpriseを職員向けに月額費用ゼロ・利用料50%オフで導入 — 政府機関のAI調達モデルを変えるか</title>
-      <link>https://techfeed.io/entries/6b13466601fd2761cd8a30e9?from=rss</link>
-      <description>12月5日、OpenAIが「Expanding AI access for California's public servants」と題した記事を公開した。政府機関がAIツールを導入する際、最大の壁となるのはセキュリティ要件や調達規則の複雑さではなく、しばしば「コスト構造そのもの」である。今回OpenAIがカリフォルニア州と締結したパートナーシップは、月額プラットフォーム費用ゼロ・利用料50%オフ・最低契約なしという異例の条件を提示することで、その壁を正面から崩しにきた。州レベルの一括調達合意によって個々の機関が独自交渉する手間を省く、このモデルが他州・他国へ波及するかどうかは、政府機関のAI活用を語る上で注目に値する。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b13466601fd2761cd8a30e9?from=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 23:01:58 +0000</pubDate>
+      <title>履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」</title>
+      <link>https://zenn.dev/azookey/articles/1f566c7167b6e4</link>
+      <description>2024年に公開したazooKey（macOS）では「ニューラルかな漢字変換システム Zenzai」という新しい仕組みを提案・搭載し、従来式の変換では実現不可能だった高精度な変換と実用的な速度を両立しました。 今回、これまで利用していた「zenz」というニューラルかな漢字変換モデルのシリーズと異なるアーキテクチャを持つ「nagamochi-v1」というモデルを構築し、履歴学習を大きく改善しました。この記事では履歴学習がこれまで難しかった背景や、nagamochi-v1の仕組みを紹介します。 nagamochi-v1は以下で試すことができます。 Zenzaiのコアにあるのは、zenzと呼ぶ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/azookey/articles/1f566c7167b6e4</guid>
+      <pubDate>Sun, 06 Dec 2026 02:01:28 +0000</pubDate>
     </item>
     <item>
-      <title>脳波をLLMへの入力に変換する「BrainLLM」登場 — スキー動画を96%の精度で識別、思考でAIを操作する未来を目指す</title>
-      <link>https://techfeed.io/entries/6b13468b01fd2761cd8a30f5?from=rss</link>
-      <description>12月4日、Digital Trendsが「Neurotechnology startup Sabi launches BrainLLM, an AI model that turns brain signals into information for AI systems」と題した記事を公開した。ニューロテックスタートアップのSabiが、脳波（EEG）信号をAIが解釈できる情報に変換するモデル「BrainLLM」をリリースした。スキー動画の視聴中に取得した10秒間のEEGから「スキー」という活動を96%の信頼度で識別する一方、「主な被写体がスノーボーダーか」という判定は**59%**にとどまるなど、現段階での精度には明確な幅がある。自由に思考を読み取るシステムではなく、「制御されたEEG記録から知覚の一側面を解読する」段階にある技術だが、テキストプロンプトを不要にしてAIと人間のギャップを縮めるという構想は注目に値する。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b13468b01fd2761cd8a30f5?from=rss</guid>
-      <pubDate>Fri, 04 Dec 2026 23:02:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方</title>
-      <link>https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in</link>
-      <description>DMM でレコメンドを作っている田中です。 新卒で DMM に入り、今の部署に配属されてから1年と4ヶ月が経ちました。 社会人になる前の期待・不安、配属されてからの焦燥感も落ち着いて、まぁそこそこ独り立ちできたかなという気持ち…… 振り返ると、就活していた頃の漠然としたイメージとは、全然違う社会人をやっている気がする。 学生時代の自分にも伝えるつもりで、昔と今とのギャップを順番に振り返っていこうと思います。 就職前に思っていた「エンジニア」は、技術を身につけて、良いモデルやコードを作る人だった 配属先の機械学習エンジニアは、成果（売上や UX の改善）に責任を持つことが仕事だった。技術は... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in</guid>
-      <pubDate>Thu, 03 Dec 2026 10:26:47 +0000</pubDate>
+      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
+      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
+      <description>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主張/意思決定を濃い密度で書いているテックブログの価値が高くなっていると思います。私はそういうテックブログが読みたいですし、自分としてもそれを目指して書くことにしました。 ということで早速、本題で... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
+      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
     <item>
       <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
