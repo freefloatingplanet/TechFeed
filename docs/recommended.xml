@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:25:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:49:18 +0000</lastBuildDate>
+    <item>
+      <title>YouTubeが完全AI生成楽曲をサブスク収益の分配対象から除外 — 大量生産で稼ぐ手法に守るための第一歩か</title>
+      <link>https://techfeed.io/entries/6b15e3d201fd2761cd8adb16?from=rss</link>
+      <description>12月5日、Digital Trendsが「YouTube just made mass-producing AI songs a whole lot less profitable, and real artists should be cheering」と題した記事を公開した。YouTubeが完全AI生成楽曲をサブスクリプション収益の分配対象から除外すると発表したことを受け、その内容と業界的背景を詳しく紹介している。AIツールの普及で誰でも楽曲を秒単位で量産できるようになった今、プラットフォームが「収益の希薄化」という構造的問題にどう向き合うかが問われており、今回の変更はその点で業界の転換点となりうる動きだ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b15e3d201fd2761cd8adb16?from=rss</guid>
+      <pubDate>Sun, 06 Dec 2026 22:38:10 +0000</pubDate>
+    </item>
     <item>
       <title>AIに任せて作った個人ツールたち</title>
       <link>https://zenn.dev/babyjob/articles/introduction-to-personal-tools</link>
@@ -16,41 +23,18 @@
       <pubDate>Sat, 05 Dec 2026 15:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>HuaweiのAIチップがNVIDIAを「メモリ帯域幅」で逆転へ — 米輸出規制下で加速するAscend戦略、2027年以降に演算性能ではなく帯域幅で勝負</title>
-      <link>https://techfeed.io/entries/6b14923801fd2761cd8a829a?from=rss</link>
-      <description>12月5日、Omar Sohailが「Huawei AI Accelerator Roadmap Highlights Ascend 960DT &amp; Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin」と題した記事を公開した。HuaweiがNVIDIAに対して逆転を狙う指標として選んだのは、FLOPSではなくメモリ帯域幅だ。同社のロードマップによれば、2027年以降に投入予定のAIアクセラレータ「Ascend 960DT」および「Ascend 980」は、メモリ帯域幅においてNVIDIAの次世代GPU「Rubin」を上回る仕様を目標としている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b14923801fd2761cd8a829a?from=rss</guid>
-      <pubDate>Sat, 05 Dec 2026 22:37:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
-      <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <description>🐛この記事の概要
-生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？
-「脆弱性に... (source: Qiita - 人気の記事)</description>
-      <guid isPermaLink="true">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
-      <link>https://zenn.dev/imaimai17468/articles/c786a7991bc272</link>
-      <description>Reactをはじめとする現代のWebフロントエンドでは、宣言的なUI、状態管理の抽象化、サーバーサイドレンダリング、非同期処理の宣言的な制御など、アプリケーション開発者が直接記述する命令的な処理を減らす仕組みが発展してきました。 一方で、アプリケーションそのもののアーキテクチャについては、依然として多くの設計上の課題が存在します。 ある機能を変更するために、複数のディレクトリを横断する必要がある 機能間の依存関係が複雑になり、変更の影響範囲を把握できない ビジネスロジックと副作用が混在し、テストや動作の予測が難しくなる フレームワークが提供する抽象化と、アプリケーション独自の設計が噛み合... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/imaimai17468/articles/c786a7991bc272</guid>
-      <pubDate>Sat, 05 Dec 2026 02:59:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Orca Botsが便利すぎたので色々作ってみた</title>
-      <link>https://zenn.dev/contrea/articles/8f46067b3071da</link>
-      <description>初めまして。 Contreaという医療系スタートアップでテックリードをしている河野と申します。 最近エディターをherdrからOrcaに乗り換えました。Orcaは複数のAIコーディングエージェントを管理したり並列で動かしたりできるIDE（= ADE）です。 そんなOrcaの機能の中で、11/20にベータ版でリリースされた「Orca Bots」に最近ハマってます。 Orca Botsは「役割・記憶を持った常駐AIエージェント」です。 「名前、目的、記憶、自動実行の設定」を各自で持っており、Botごとに選んだエージェントがBotごとのフォルダ（環境）の中で動作します。 各フォルダには、下記の... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/contrea/articles/8f46067b3071da</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:22 +0000</pubDate>
-    </item>
-    <item>
       <title>マンションの屋上にStarlinkを置かせてもらった話</title>
       <link>https://zenn.dev/oukoda/articles/d3f7bfa8771698</link>
       <description>こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直後の数日間の計測では、夜（20〜23時台）の通信速度が約20倍になりました。 この記事は、私が管理会社やオーナーとやり取りをして、Starlinkのアンテナの設置にこぎつけるまでの約3か月の記録... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/oukoda/articles/d3f7bfa8771698</guid>
       <pubDate>Thu, 03 Dec 2026 20:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
+      <link>https://zenn.dev/dalab/articles/574b7fd4c42313</link>
+      <description>データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだけ変わったのかは分かりにくいと感じていました。 そこで、2021年に発売されたミドルレンジのGPUであるRTX 3060と、RAM 32GBを搭載した自宅のPCを使い、次の3つを調べました。 同じPCで動くモデルの精度は、この1年でどれだけ向上したのか 精度と速度はどのような関係にあり、推論エンジンの更... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/dalab/articles/574b7fd4c42313</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:08 +0000</pubDate>
     </item>
     <item>
       <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
@@ -74,11 +58,25 @@
       <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
     <item>
-      <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
-      <link>https://zenn.dev/watany/articles/c71f53f8c99002</link>
-      <description>去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎縮して裾野が伸びない」「やることが尊いのに水を差すなどあり得ない」と怒られてしまう。 今回書くテーマはLLM時代にありふれたトピックだ。″登壇・プレゼンにおいて、LLMを初心者に使わせていいのか... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/watany/articles/c71f53f8c99002</guid>
-      <pubDate>Mon, 30 Nov 2026 02:52:33 +0000</pubDate>
+      <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
+      <link>https://zenn.dev/mediba/articles/8ac621d40b67da</link>
+      <description>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。 利用している AI エージェントは Claude Code です。ほかのエージェントでも使えるように、指示は AGENTS.md に書いています（実際に試したのは Claude Code だけ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mediba/articles/8ac621d40b67da</guid>
+      <pubDate>Sat, 05 Dec 2026 22:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>GoのドメインモデルをRustに変換してLeanで形式検証してみました</title>
+      <link>https://zenn.dev/polysoft/articles/7ae6a5f8386fcc</link>
+      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、私が個人で色々と試しているリポジトリで取り組んでみた「スペック駆動開発」と「Leanによる形式検証」の組み合わせについて、全体の流れを簡単にご紹介させていただきます。 スペック駆動開発は、AIにコードを書かせる前にまず仕様を「スペック」として文書に書き、そのスペックを人間とAI双方のSSOT(Single Source of Truth)として実装や検証を進める開発方式です。 例えばAIにいきなり「パスワードのチェック機能を作って」と頼むと、細かい仕様はAIが勝手に決めてしまいます。先にスペックを書いて人間がレビューしておけば、「何が正し... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/7ae6a5f8386fcc</guid>
+      <pubDate>Sun, 06 Dec 2026 23:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える</title>
+      <link>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</link>
+      <description>生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないからです。 攻撃者もAIを使えます。 その前提に立つと、これからのセキュリティ設計では「脆弱性を作りこまないこと」だけでなく、 脆弱性が見つかり、攻撃が始まっても生き残れること まで考えてシステム... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

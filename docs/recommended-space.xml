@@ -7,28 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:25:26 +0000</lastBuildDate>
-    <item>
-      <title>NASAが生物学AI「BridgeRNA」を公開　宇宙実験のデータも学習、医療研究や有人探査への活用に期待</title>
-      <link>https://sorae.info/space/20261202-nasa-bridgerna.html</link>
-      <description>NASA（アメリカ航空宇宙局）は現地時間2026年12月1日、生物学のデータを学習させた機械学習モデル「BridgeRNA」を公開したと発表しました。モデルはAIプラットフォームの「Hugging Face」で、コード一… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261202-nasa-bridgerna.html</guid>
-      <pubDate>Wed, 02 Dec 2026 08:03:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国CAS Space、「力箭1号」初の洋上打ち上げに成功　測位補強の衛星3機を軌道投入</title>
-      <link>https://sorae.info/ssn/20261202-kinetica-1-y17.html</link>
-      <description>中国の商業宇宙企業CAS Space（中科宇航）は日本時間2026年12月1日、広東省付近の海域から「力箭1号（Kinetica 1）」ロケットを打ち上げ、「天罡システム01組衛星」3機を所定の軌道へ投入しました。力箭1… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/ssn/20261202-kinetica-1-y17.html</guid>
-      <pubDate>Wed, 02 Dec 2026 02:03:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>16世紀に観測された超新星の衝撃波　チャンドラなどが観測した「ティコの超新星残骸」</title>
-      <link>https://sorae.info/astronomy/20261202-tycho-supernova-remnant.html</link>
-      <description>こちらは、NASA（アメリカ航空宇宙局）のチャンドラX線宇宙望遠鏡などが観測した「ティコの超新星残骸」。カシオペヤ座の方向、地球から約9200光年先にあります。 1572年11月、カシオペヤ座に突然明るい星が現れ、金星に… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261202-tycho-supernova-remnant.html</guid>
-      <pubDate>Thu, 03 Dec 2026 12:06:37 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 18:49:22 +0000</lastBuildDate>
     <item>
       <title>タイタンの風景を捉える7台のカメラ　NASAのドローン型探査機「ドラゴンフライ」に取り付け完了</title>
       <link>https://sorae.info/space/20261203-dragonfly-dragoncam.html</link>
@@ -49,6 +28,13 @@
       <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
       <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
       <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NASAの無人探査機「エウロパ・クリッパー」が地球スイングバイに成功　木星に向かう軌道へ</title>
+      <link>https://sorae.info/space/20261207-europa-clipper.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年12月3日付で、木星の衛星エウロパ（Europa）を目指す無人探査機「エウロパ・クリッパー（Europa Clipper）」による地球でのスイングバイ（天体の重力を利用して探査機… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261207-europa-clipper.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:15:06 +0000</pubDate>
     </item>
     <item>
       <title>Rocket Labが「Electron」100回目の打ち上げ成功を盛大に祝福。搭載衛星はQPS研究所の小型SAR衛星【現地取材】</title>
@@ -77,6 +63,20 @@
       <description>NASAは、次期月面輸送サービス「CLPS 2」の契約企業8社を選定しました。日本のispaceの米国法人も選ばれ、月着陸船「ULTRA」を活用した個別ミッションの受注を目指します。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47484/</guid>
       <pubDate>Sun, 08 Nov 2026 22:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>1機の衛星を共有して宇宙での技術実証を支援　英サテリクスが資金調達</title>
+      <link>https://sorae.info/space/20261207-satelyx-headline-asia.html</link>
+      <description>軌道上実証（IOD）向けの衛星開発とサービスを手がける英国のスタートアップ「SATELYX（サテリクス、正式名称：Satelyx Holdings Limited）」は、ベンチャーキャピタルのHeadline Asiaを… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261207-satelyx-headline-asia.html</guid>
+      <pubDate>Mon, 07 Dec 2026 07:12:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>欧州の宇宙ベンチャー投資は過去最高の25億ユーロに。ESPIディレクターが語る日欧の共通課題と協業の機会</title>
+      <link>https://sorabatake.jp/47724/</link>
+      <description>FINOLABが主催する宇宙×金融カンファレンス「G-SFIA 2026」の基調講演にて、欧州宇宙政策研究所（ESPI）のディレクター、Hermann Ludwig Moeller氏が語った内容を紹介します。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47724/</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:01 +0000</pubDate>
     </item>
   </channel>
 </rss>

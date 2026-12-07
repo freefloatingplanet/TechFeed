@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:25:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:49:26 +0000</lastBuildDate>
     <item>
-      <title>Firefox 159でCSSスクロール駆動アニメーションが有効化され、主要ブラウザ全体で基本サポートが完了</title>
-      <link>https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>2026年10月27日にリリースされたFirefox 159では、CSSスクロール駆動アニメーションがデフォルトで有効になりました。この機能は現在、すべての主要ブラウザでサポートされており、ベースラインレベルに達しています。JavaScriptを使用せずに、スクロール位置や要素の表示状態に応じてアニメーションを連動させます。Firefoxでは、アニメーションの継続時間をゼロ以外に指定する必要があり、ネイティブアニメーションではピン留めなどの高度な用途には対応していません。執筆：ダニエル・カーティス (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Fri, 04 Dec 2026 15:41:00 +0000</pubDate>
+      <title>Googleがエージェント駆動型インターフェース向け双方向関数呼び出し機能を搭載したA2UI 1.0をリリース</title>
+      <link>https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>Googleは、AIエージェントがテキストではなくインタラクティブなインターフェースを返すことを可能にするオープンプロトコルであるA2UIのバージョン1.0をリリースした。双方向関数呼び出し、混合コンポーネントカタログ、組み込みのアクセシビリティ機能が追加されている。React、Angular、Lit、Flutter、SwiftUI用のレンダラーが存在する。批評家はセキュリティ上の懸念を指摘しており、Python SDKには新しい呼び出しに対応するヘルパーが不足している。ダニエル・カーティス著 (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Mon, 07 Dec 2026 06:39:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
