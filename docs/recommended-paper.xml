@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:49:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:54:01 +0000</lastBuildDate>
     <item>
-      <title>ピクセルを超えて：状態中心の情報を用いたビデオワールドモデルの基盤構築</title>
-      <link>https://arxiv.org/abs/2612.07837v1</link>
-      <description>ビデオワールドモデルは、入力アクションのストリームから将来のビデオフレームを予測するようにトレーニングされ、ビデオデータのみから高速でインタラクティブかつ物理的に正確なシミュレーション環境を解き放つことを期待しています。多くの最先端のワールドモデルは、テキストからビデオへの生成モデルの市販のVAEエンコーダに依存しているため、解釈や制御が難しく、ワールドモデリングのタスクを念頭に置いて構築されていないアドホックな潜在空間を継承しています。対照的に、ハードコードされた物理シミュレーションが標準となっている環境（たとえば、自動運転やロボット工学）では、ワールドモデルは明示的な3D、センサー情報、または専用のロジックエンジンに依存することがよくあります。この研究では、明示的な状態情報をビデオデータと併用してビデオワールドモデルの新しい特性を解き放つ方法を研究します。まず、モジュール式のトレーニングレシピによって効率が向上することを示します。また、状態空間の構造を利用して、トレーニング中にLLM事前分布を注入し、ポリシーバイアスを修正したり、新しいアクションを導入したりするデータ拡張の一形態と (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.07837v1</guid>
-      <pubDate>Fri, 04 Dec 2026 17:17:02 +0000</pubDate>
+      <title>時空間グラフニューラルネットワークを用いたGRACE地球水貯留量の再構築：南米への応用</title>
+      <link>https://arxiv.org/abs/2606.23833v3</link>
+      <description>陸域貯水量 (TWS) は、雪、土壌水分、地表水、地下水を統合したものであり、気候変動と人間の活動が地球規模の水循環をどのように変化させるかを示す重要な指標です。GRACE および GRACE-FO 衛星ミッションは、TWS の変化を直接的かつ地球規模で一貫して観測できる唯一の手段ですが、その記録は 2002 年までしかなく、多くの気候規模の分析には短すぎます。私たちは、日々の ERA5 気象強制力 (降水量、蒸発散量、流出量) と月ごとの GRACE 観測値との関係を学習することで、1940 年まで遡って GRACE に似た月ごとの TWS 異常値を再構築します。グリッド セル単位の回帰、CNN、または LSTM に基づく従来のアプローチとは対照的に、都市センサー ネットワークでの交通予測用に開発された多変量時系列グラフ ニューラル ネットワーク (MTGNN) をこの衛星測地学タスクに適用します。静的で解釈可能なハイブリッド隣接行列は、測地線近接性と遅延気候相関を組み合わせ、局所的な水文結合と大規模な遠隔相関の両方を捉えます。GRACE 記録全体 (2002 ～ 2023 年) に (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2606.23833v3</guid>
+      <pubDate>Mon, 22 Jun 2026 18:15:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
