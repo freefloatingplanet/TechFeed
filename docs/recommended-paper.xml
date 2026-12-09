@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:54:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:15:51 +0000</lastBuildDate>
     <item>
-      <title>時空間グラフニューラルネットワークを用いたGRACE地球水貯留量の再構築：南米への応用</title>
-      <link>https://arxiv.org/abs/2606.23833v3</link>
-      <description>陸域貯水量 (TWS) は、雪、土壌水分、地表水、地下水を統合したものであり、気候変動と人間の活動が地球規模の水循環をどのように変化させるかを示す重要な指標です。GRACE および GRACE-FO 衛星ミッションは、TWS の変化を直接的かつ地球規模で一貫して観測できる唯一の手段ですが、その記録は 2002 年までしかなく、多くの気候規模の分析には短すぎます。私たちは、日々の ERA5 気象強制力 (降水量、蒸発散量、流出量) と月ごとの GRACE 観測値との関係を学習することで、1940 年まで遡って GRACE に似た月ごとの TWS 異常値を再構築します。グリッド セル単位の回帰、CNN、または LSTM に基づく従来のアプローチとは対照的に、都市センサー ネットワークでの交通予測用に開発された多変量時系列グラフ ニューラル ネットワーク (MTGNN) をこの衛星測地学タスクに適用します。静的で解釈可能なハイブリッド隣接行列は、測地線近接性と遅延気候相関を組み合わせ、局所的な水文結合と大規模な遠隔相関の両方を捉えます。GRACE 記録全体 (2002 ～ 2023 年) に (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2606.23833v3</guid>
-      <pubDate>Mon, 22 Jun 2026 18:15:58 +0000</pubDate>
+      <title>ソースコードは存在するか、そしてそれは動作するか？ロボット工学における可用性と再現性</title>
+      <link>https://arxiv.org/abs/2612.13548v1</link>
+      <description>ロボット工学の論文では、ソースコードが利用可能であると述べるものが増えているが、実際にそれを指している論文の数、そのコードを実行するために必要なもの、そして現在も実行できるかどうかは、分野全体規模で測定されていない。我々は、2015年から2026年にかけて、ロボット工学の二大国際会議であるICRAとIROS、およびIEEEの3つの学術誌（RA-L、T-RO、Robotics &amp; Automation Magazine）に掲載された全44,478件の論文のIEEE Xploreレコードをスクリーニングした。キーワードパイプラインと、境界線上のすべてのケースの手動レビューにより、要約にコードが利用可能である、または利用可能になる予定であると述べている論文が3,471件（7.8%）見つかった。この割合は、2015年の約1%から2025年にはICRAとIROSの論文の約20%に増加したが、学術誌でははるかに低いままだった。要約、プロジェクトの Web サイト、論文の PDF または arXiv 版、および GitHub の検索で各リポジトリを探したところ、コードが現在利用可能であると述べている (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13548v1</guid>
+      <pubDate>Tue, 08 Dec 2026 17:22:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

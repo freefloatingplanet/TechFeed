@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:53:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:15:45 +0000</lastBuildDate>
     <item>
-      <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
-      <link>https://zenn.dev/dalab/articles/574b7fd4c42313</link>
-      <description>データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだけ変わったのかは分かりにくいと感じていました。 そこで、2021年に発売されたミドルレンジのGPUであるRTX 3060と、RAM 32GBを搭載した自宅のPCを使い、次の3つを調べました。 同じPCで動くモデルの精度は、この1年でどれだけ向上したのか 精度と速度はどのような関係にあり、推論エンジンの更... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/dalab/articles/574b7fd4c42313</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:08 +0000</pubDate>
+      <title>ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み</title>
+      <link>https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1</link>
+      <description>※本記事はFLINTERS BLOG Advent Calendar 2026の8日目の記事です。 こんにちは、FLINTERSエンジニアの野崎です。 FLINTERS には Claude Code の各社員の使用トークンを一覧できるシートがあります。 それを見ると、私の cache write（プロンプトキャッシュへの書き込み）が社内1位になっていました。 1位であること自体は「まあたくさん使ってるしな」とそこまで気にならなかったのですが、トークン量を見ると2位の人の2倍くらい使っていました。 ダブルスコアは流石におかしいよなこれ、なんで？ となったわけです。 cache write ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1</guid>
+      <pubDate>Tue, 08 Dec 2026 03:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部</title>
+      <link>https://zenn.dev/kubell/articles/24ee426fe76eca</link>
+      <description>この記事はkubell Advent Calendar 2026の9日目の記事です。kubellでSREをしている山下（@task2021）です。 ChatworkにはScalaやGoで書かれたサービスもありますが、中心にはいまもPHPのモノリスが残っています。機能が一つのアプリに集まっているぶん台数も多く、日中は数百台のPodが動いていて、リリースのたびにこれをローリングアップデートで入れ替えています。この入れ替えが、ときどき30分を超えて詰まり、順調な回でも4分ほどかかっていました。いまは1〜2分ほどで終わっています。 この記事では、どこで時間がかかっていて、何を変えたらどれだけ縮ん... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kubell/articles/24ee426fe76eca</guid>
+      <pubDate>Tue, 08 Dec 2026 23:55:25 +0000</pubDate>
     </item>
     <item>
       <title>個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話</title>
@@ -21,13 +28,6 @@
       <description>先日、何気なく自分のGitHubユーザー名でエゴサをしていたところ、見覚えのない論文が検索結果に出てきました。 タイトルは日本語訳で 「 サプライズ・マスキング：モデルの尤度を用いたプライベートデータのフィルタリング 」。 著者の所属を見てみると、OpenAI と書かれています。 なんでOpenAIの論文が自分のエゴサで引っかかるんだろうと思いながら本文を読んでみると、 私が個人開発しているOSSの ExStruct が研究実験に使われていました。 もちろん、OpenAIから事前に連絡があったわけでもなく、私自身もこの論文の存在を全く知りませんでした。 せっかくの機会なので、どのような研... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/harumikun/articles/9b0af8c027cc2d</guid>
       <pubDate>Mon, 07 Dec 2026 14:02:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」</title>
-      <link>https://zenn.dev/azookey/articles/1f566c7167b6e4</link>
-      <description>2024年に公開したazooKey（macOS）では「ニューラルかな漢字変換システム Zenzai」という新しい仕組みを提案・搭載し、従来式の変換では実現不可能だった高精度な変換と実用的な速度を両立しました。 今回、これまで利用していた「zenz」というニューラルかな漢字変換モデルのシリーズと異なるアーキテクチャを持つ「nagamochi-v1」というモデルを構築し、履歴学習を大きく改善しました。この記事では履歴学習がこれまで難しかった背景や、nagamochi-v1の仕組みを紹介します。 nagamochi-v1は以下で試すことができます。 Zenzaiのコアにあるのは、zenzと呼ぶ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/azookey/articles/1f566c7167b6e4</guid>
-      <pubDate>Sun, 06 Dec 2026 02:01:28 +0000</pubDate>
     </item>
     <item>
       <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
@@ -44,13 +44,6 @@
       <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
     <item>
-      <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
-      <link>https://zenn.dev/mediba/articles/8ac621d40b67da</link>
-      <description>仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。 利用している AI エージェントは Claude Code です。ほかのエージェントでも使えるように、指示は AGENTS.md に書いています（実際に試したのは Claude Code だけ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/mediba/articles/8ac621d40b67da</guid>
-      <pubDate>Sat, 05 Dec 2026 22:00:05 +0000</pubDate>
-    </item>
-    <item>
       <title>AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？</title>
       <link>https://zenn.dev/trustdock/articles/625fb31b1cf4df</link>
       <description>こんにちは！ 株式会社TRUSTDOCKにてモバイルチームのリーダーをしている古川（a.k.a. ふるしん）です。 （社名は「とらすとどっく」と読みます） この記事はTRUSTDOCK Advent Calendar 2026の記事です。 ここ最近のAIの急激な発達により、プロダクト開発のあり方は大きく変わりつつあります。人間が1からコードを書くよりも、AIにコードを書かせる方が圧倒的に高速に開発が進むというのは、今や多くのエンジニアが肌で感じていることでしょう。私自身も、日々の開発の中でそれを強く実感しています。 こうした流れの中で、よく耳にするようになったのが「専業エンジニア不要論」... (source: Zennのトレンド)</description>
@@ -58,25 +51,32 @@
       <pubDate>Tue, 08 Dec 2026 07:41:28 +0000</pubDate>
     </item>
     <item>
-      <title>GoのドメインモデルをRustに変換してLeanで形式検証してみました</title>
-      <link>https://zenn.dev/polysoft/articles/7ae6a5f8386fcc</link>
-      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、私が個人で色々と試しているリポジトリで取り組んでみた「スペック駆動開発」と「Leanによる形式検証」の組み合わせについて、全体の流れを簡単にご紹介させていただきます。 スペック駆動開発は、AIにコードを書かせる前にまず仕様を「スペック」として文書に書き、そのスペックを人間とAI双方のSSOT(Single Source of Truth)として実装や検証を進める開発方式です。 例えばAIにいきなり「パスワードのチェック機能を作って」と頼むと、細かい仕様はAIが勝手に決めてしまいます。先にスペックを書いて人間がレビューしておけば、「何が正し... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/7ae6a5f8386fcc</guid>
-      <pubDate>Sun, 06 Dec 2026 23:00:06 +0000</pubDate>
+      <title>Progate の演習環境はブラウザーの中の自作 OS で動いている</title>
+      <link>https://zenn.dev/progate/articles/progate-browser-os-overview</link>
+      <description>Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の OS で動いているものです。 この記事では、その OS がどうやって生まれたか、どういう作りになっているか、そして OS にしたことで何ができるようになったかを紹介します。 以前の Progat... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/progate/articles/progate-browser-os-overview</guid>
+      <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
     </item>
     <item>
-      <title>「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える</title>
-      <link>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</link>
-      <description>生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないからです。 攻撃者もAIを使えます。 その前提に立つと、これからのセキュリティ設計では「脆弱性を作りこまないこと」だけでなく、 脆弱性が見つかり、攻撃が始まっても生き残れること まで考えてシステム... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</guid>
-      <pubDate>Sun, 06 Dec 2026 15:00:07 +0000</pubDate>
+      <title>本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと</title>
+      <link>https://zenn.dev/herobushi/articles/bf39dff1d07e9c</link>
+      <description>こんにちは。IVRyでデータエンジニア兼Engineering Managerをしている、ジョージと申します。 この記事は、Databricks Advent Calendar 2026 の9日目の記事です。 DatabricksのPostgresであるLakebaseを、Terraformで立てて本番で動かしています。アプリ側から見れば、読み取り専用のPostgresが1つあるだけ、という構成です。詳しい構成は下の章に図で載せています。 選ぶときは、正直けっこう迷いました。Aurora PostgreSQLとAurora DSQLも並べて比べていたので、決めるまでにそれなりに時間を使っ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/herobushi/articles/bf39dff1d07e9c</guid>
+      <pubDate>Wed, 09 Dec 2026 01:43:28 +0000</pubDate>
     </item>
     <item>
-      <title>「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること</title>
-      <link>https://zenn.dev/wn_engineering/articles/6209a82321294f</link>
-      <description>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、ウェルスナビで技術広報をしている安田です。 カンファレンス協賛に関わったことがある人なら共感できると思いますが、一口に協賛といっても、企画、デザイン、ノベルティや備品の手配、登壇準備、当日の運営まで、協賛はめちゃくちゃやることが多いです。協力してくれる関係者の皆さんには毎度頭が上がりません。 そういうわけで、タスクに追われてバタバタ準備が進んでしまうことも多いですが、その中で「そもそも自分たちは何のために協賛していて、どういうスタンスでその場に立ちたいんだっけ？」と考える瞬間が何度も出てきました。 今回は初心... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/wn_engineering/articles/6209a82321294f</guid>
-      <pubDate>Mon, 07 Dec 2026 04:00:05 +0000</pubDate>
+      <title>TLA+とTLC入門：順番によって起きるバグを形式検証で発見する</title>
+      <link>https://zenn.dev/polysoft/articles/613da360ca673c</link>
+      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、同時に動く処理のバグを見つけるツールである、TLA+とTLCをご紹介させていただきます。私が個人で色々と試した内容を、入門編としてまとめてみました。 ユーザー登録した人数を数える「登録カウンター」の値をDBのトランザクションで書き換えるシンプルな例を題材に、考え方、書き方、動かし方の順に説明していきます。最後にFAQも記載しています。 TLA+は、システムの処理と、その処理が守るべきルールを定義するための言語です。処理は「状態」(ある時点の値をまとめたもの)と「手」(状態を変える1つの動き。関数のようなもの)で表します。守るべきルールは、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/613da360ca673c</guid>
+      <pubDate>Tue, 08 Dec 2026 23:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Figmaをやめて、デモサイトを「動く仕様書」にした</title>
+      <link>https://zenn.dev/counterworks/articles/5507ba4406d7d8</link>
+      <description>※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、亀山さんの「実装がタダの時代に、品質はどこでつくるか」も公開されています。 弊社でもFigma、使わなくなっちゃいました。（バナーデザインでは多少使います） デザインも、仕様も、運用の手順も、ブラウザで動く1つのデモサイトに置くのが今のところ三方良しな感覚です。デザイナー、PdM、エンジニアが同じものを触っています。 デモサイトは、本番とは別のリポジトリで作っているReactのアプリです。画面は本番と同じUI部品を移して組んでいて、データはもちろんサンプルです。本番の... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/counterworks/articles/5507ba4406d7d8</guid>
+      <pubDate>Tue, 08 Dec 2026 02:00:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

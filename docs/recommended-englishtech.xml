@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:54:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:15:53 +0000</lastBuildDate>
     <item>
-      <title>Googleがエージェント駆動型インターフェース向け双方向関数呼び出し機能を搭載したA2UI 1.0をリリース</title>
-      <link>https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>Googleは、AIエージェントがテキストではなくインタラクティブなインターフェースを返すことを可能にするオープンプロトコルであるA2UIのバージョン1.0をリリースした。双方向関数呼び出し、混合コンポーネントカタログ、組み込みのアクセシビリティ機能が追加されている。React、Angular、Lit、Flutter、SwiftUI用のレンダラーが存在する。批評家はセキュリティ上の懸念を指摘しており、Python SDKには新しい呼び出しに対応するヘルパーが不足している。ダニエル・カーティス著 (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Mon, 07 Dec 2026 06:39:00 +0000</pubDate>
+      <title>GoogleがAI Studioを拡張し、Firebaseを利用したフルスタックAndroidアプリをサポート</title>
+      <link>https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>Googleは、ブラウザベースのAndroid開発環境であるGoogle AI Studioを強化し、データ永続性、ユーザー認証、AI機能を備えた本番環境対応のKotlin Androidアプリを生成できるようにしました。ユーザーのプロンプトに基づいて、Google AI Studioのビルドエージェントは、クリーンで慣用的なKotlinコードを生成し、必要なGoogleサービスを設定します。セルジオ・デ・シモーネ (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
