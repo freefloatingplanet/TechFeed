@@ -7,20 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:15:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:10:38 +0000</lastBuildDate>
     <item>
-      <title>ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み</title>
-      <link>https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1</link>
-      <description>※本記事はFLINTERS BLOG Advent Calendar 2026の8日目の記事です。 こんにちは、FLINTERSエンジニアの野崎です。 FLINTERS には Claude Code の各社員の使用トークンを一覧できるシートがあります。 それを見ると、私の cache write（プロンプトキャッシュへの書き込み）が社内1位になっていました。 1位であること自体は「まあたくさん使ってるしな」とそこまで気にならなかったのですが、トークン量を見ると2位の人の2倍くらい使っていました。 ダブルスコアは流石におかしいよなこれ、なんで？ となったわけです。 cache write ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1</guid>
-      <pubDate>Tue, 08 Dec 2026 03:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部</title>
-      <link>https://zenn.dev/kubell/articles/24ee426fe76eca</link>
-      <description>この記事はkubell Advent Calendar 2026の9日目の記事です。kubellでSREをしている山下（@task2021）です。 ChatworkにはScalaやGoで書かれたサービスもありますが、中心にはいまもPHPのモノリスが残っています。機能が一つのアプリに集まっているぶん台数も多く、日中は数百台のPodが動いていて、リリースのたびにこれをローリングアップデートで入れ替えています。この入れ替えが、ときどき30分を超えて詰まり、順調な回でも4分ほどかかっていました。いまは1〜2分ほどで終わっています。 この記事では、どこで時間がかかっていて、何を変えたらどれだけ縮ん... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kubell/articles/24ee426fe76eca</guid>
-      <pubDate>Tue, 08 Dec 2026 23:55:25 +0000</pubDate>
+      <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
+      <link>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</link>
+      <description>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理が混ざったコードはそのまま定理証明の対象にならず、状態遷移や業務ルールをドメインモデルとして切り出す設計が前提になる。そこで本稿では、上流の要求整理（EARS記法で書くSRSとGherkin）を... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/j5ik2o/articles/42b724a8f7b533</guid>
+      <pubDate>Wed, 09 Dec 2026 03:14:57 +0000</pubDate>
     </item>
     <item>
       <title>個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話</title>
@@ -30,18 +23,25 @@
       <pubDate>Mon, 07 Dec 2026 14:02:27 +0000</pubDate>
     </item>
     <item>
+      <title>最近の自分の開発スタイルについて</title>
+      <link>https://zenn.dev/nkpoid/articles/72a65bd95b6356</link>
+      <description>Applibot Advent Calendar 2026 の8日目の記事です。 普段は主にバックエンド領域を専門としてゲームの開発を行っています。 1年後にどのくらいここに書いたものを使いつづけているかわかりませんが、とりあえず最近は私はこういうスタイルで日々の開発を進めています。という備忘録です。 未来のためにはクラウドハーネスでチーム・組織単位での再現性を高めていくのがいいのでしょうが、現状モデルの性能や性質は過渡期を極めており、また計算資源の圧迫などを理由としたモデルの性能ナーフも各社で行われる現状、モデルプロバイダーの提供するクラウド基盤には移りづらいなぁと感じています。 もち... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/nkpoid/articles/72a65bd95b6356</guid>
+      <pubDate>Tue, 08 Dec 2026 12:53:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発</title>
+      <link>https://zenn.dev/upgradetech/articles/c4e757a47af66e</link>
+      <description>Excel、毎日のように使っていますよね。関数や表の作り方は分かる。でも「マクロ」となると、急に手が止まる方も多いのではないでしょうか。 毎月同じ整形作業をしている。マクロにすれば一発なのは分かっているけれど、VBAを覚える時間がない ネットで見つけたコードを貼ってみたら、エラーが出て直し方が分からなかった ChatGPTに書いてもらったコードをVBEに貼り付け、エラーが出たらまた聞いて貼り直す…を繰り返している 今は、Claude Codeに「こういうマクロがほしい」と伝えるだけで、コードを書く・Excelに入れる・動かして確かめるところまで任せられます。最初に一度だけ準備をすれば、あ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/c4e757a47af66e</guid>
+      <pubDate>Wed, 09 Dec 2026 23:46:31 +0000</pubDate>
+    </item>
+    <item>
       <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
       <link>https://zenn.dev/dress_code/articles/113cf87a4b76e6</link>
       <description>こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書くようになり、私たちのチームでは「ルールに合っているかの判定は CI と AI に寄せ、人は判断に集中する」と決めました。判定ロジックの約束が守られているかも、人が全組み合わせを追うのではなく仕組みで判定したい。そこで、日本時間の 2026-12-04 に公開されたばかりの TanStack... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/dress_code/articles/113cf87a4b76e6</guid>
       <pubDate>Mon, 07 Dec 2026 06:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
-      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
-      <description>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主張/意思決定を濃い密度で書いているテックブログの価値が高くなっていると思います。私はそういうテックブログが読みたいですし、自分としてもそれを目指して書くことにしました。 ということで早速、本題で... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
-      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
     <item>
       <title>AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？</title>
@@ -58,25 +58,25 @@
       <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
     </item>
     <item>
-      <title>本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと</title>
-      <link>https://zenn.dev/herobushi/articles/bf39dff1d07e9c</link>
-      <description>こんにちは。IVRyでデータエンジニア兼Engineering Managerをしている、ジョージと申します。 この記事は、Databricks Advent Calendar 2026 の9日目の記事です。 DatabricksのPostgresであるLakebaseを、Terraformで立てて本番で動かしています。アプリ側から見れば、読み取り専用のPostgresが1つあるだけ、という構成です。詳しい構成は下の章に図で載せています。 選ぶときは、正直けっこう迷いました。Aurora PostgreSQLとAurora DSQLも並べて比べていたので、決めるまでにそれなりに時間を使っ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/herobushi/articles/bf39dff1d07e9c</guid>
-      <pubDate>Wed, 09 Dec 2026 01:43:28 +0000</pubDate>
+      <title>AIエージェントの「お作法」がコストを増やすだけになっていないか — 新世代モデルで逆効果になる6つのアンチパターンと診断ツール</title>
+      <link>https://techfeed.io/entries/6b19ddf801fd2761cd8cfe3a?from=rss</link>
+      <description>12月8日、claude.devが「Unhobbling agent harnesses / claude.dev Blog」と題した記事を公開した。AIエージェントの制御層（ハーネス）に蓄積されがちなアンチパターンを特定し、フロンティアモデルの能力を妨げている構造をどう取り除くかについて詳しく紹介している。なかでも衝撃的なのは、中間ステップごとのレビューを挟むだけでコストが約89%増加するという実測値だ。これはモデルの性能が上がった結果として、かつてのベストプラクティスが逆効果になっているという現実を端的に示している。モデルが賢くなるほど、ハーネスの「お作法」が邪魔になるAIエージェント開発では、ハーネス（エージェントを動かす制御層・プロンプト設計の総体）に「補助的な構造」を追加することでモデルの弱点を補うのが定石だった。しかし、モデルが高度化するにつれて、かつてのベストプラクティスがコスト増を引き起こすアンチパターンに変わりつつある。claude.devはこの問題を「Unhobbling（足かせを外すこと）」と表現し、具体的なベンチマーク数値とともに複数のアンチパターンを整理した。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b19ddf801fd2761cd8cfe3a?from=rss</guid>
+      <pubDate>Wed, 09 Dec 2026 23:02:16 +0000</pubDate>
     </item>
     <item>
-      <title>TLA+とTLC入門：順番によって起きるバグを形式検証で発見する</title>
-      <link>https://zenn.dev/polysoft/articles/613da360ca673c</link>
-      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、同時に動く処理のバグを見つけるツールである、TLA+とTLCをご紹介させていただきます。私が個人で色々と試した内容を、入門編としてまとめてみました。 ユーザー登録した人数を数える「登録カウンター」の値をDBのトランザクションで書き換えるシンプルな例を題材に、考え方、書き方、動かし方の順に説明していきます。最後にFAQも記載しています。 TLA+は、システムの処理と、その処理が守るべきルールを定義するための言語です。処理は「状態」(ある時点の値をまとめたもの)と「手」(状態を変える1つの動き。関数のようなもの)で表します。守るべきルールは、... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/613da360ca673c</guid>
-      <pubDate>Tue, 08 Dec 2026 23:00:06 +0000</pubDate>
+      <title>完全にAIに実装を任せるようになるまで</title>
+      <link>https://zenn.dev/morikauche/articles/200afa8ab676ee</link>
+      <description>この記事はカウシェ (Part 2) Advent Calendar 2026の10日目の記事です。 こんにちは、カウシェでモバイルエンジニアをしているmorikawaです。 2年前の12月にジョインして現在丸2年となりました。 今回はカウシェにジョインしてからのAIの使い方、実装の任せ方の変化について書きます。 入社した頃は、仕様を読んで、自分でコードを書いて、メンバーにレビューをお願いする。そんな普通の開発をしていました。 AIはというと、たまに調べものに使うくらい。分からないことをちょっと聞いてみる程度で、仕事の中心にはまったく入っていませんでした。 転機は、カウシェとして「開発で... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/morikauche/articles/200afa8ab676ee</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>Figmaをやめて、デモサイトを「動く仕様書」にした</title>
-      <link>https://zenn.dev/counterworks/articles/5507ba4406d7d8</link>
-      <description>※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、亀山さんの「実装がタダの時代に、品質はどこでつくるか」も公開されています。 弊社でもFigma、使わなくなっちゃいました。（バナーデザインでは多少使います） デザインも、仕様も、運用の手順も、ブラウザで動く1つのデモサイトに置くのが今のところ三方良しな感覚です。デザイナー、PdM、エンジニアが同じものを触っています。 デモサイトは、本番とは別のリポジトリで作っているReactのアプリです。画面は本番と同じUI部品を移して組んでいて、データはもちろんサンプルです。本番の... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/counterworks/articles/5507ba4406d7d8</guid>
-      <pubDate>Tue, 08 Dec 2026 02:00:08 +0000</pubDate>
+      <title>人間のためのECから、AIエージェントのためのECへ — カンリーCAIOに聞く、エージェンティックコマース時代のテクノロジー最前線</title>
+      <link>https://techfeed.io/entries/6b18d51501fd2761cd8c7dba?from=rss</link>
+      <description>いまのECサイトは、人間が目で見て、感情で選ぶことを前提に作られている。だが、これからのお客様は、人間の代わりに買い物をするAIエージェントかもしれない。AIエージェントが人間の代わりに買い物をする「エージェンティックコマース」。その決済、認証、検索を支える仕組みは、いままさに世界中で議論され、形になりつつある。この領域で事業者側の支援に取り組むのが、カンリーの専門役員CAIO、萩野貴拓氏だ。ECサイトや基幹システムを持つ企業は、何を備えるべきなのか。エージェンティックコマースの現在地と、それを支えるテクノロジーの最前線を伺った。AIとシステムの境界線に、新しい仕組みが必要になる── まずは自己紹介をお願いします。萩野: 株式会社カンリーで専門役員CAIOを務めている萩野です。現在の主な業務としては、会社の2〜3年先を実現するための新規事業開発や研究開発を担当しています。キャリアはWebエンジニアから始まり、学生時代からスタートアップでチーフエンジニアを務め、創業期のあらゆる仕事を経験してきました。その後ビズリーチに約10年在籍し、検索基盤エンジンの開発や、AIの研究開発部門の立ち上げ (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b18d51501fd2761cd8c7dba?from=rss</guid>
+      <pubDate>Thu, 10 Dec 2026 02:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

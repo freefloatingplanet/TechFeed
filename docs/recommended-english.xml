@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:15:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:10:39 +0000</lastBuildDate>
     <item>
       <title>2027年の宇宙と宇宙産業に対する脅威</title>
       <link>https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</link>
@@ -18,7 +18,7 @@
     <item>
       <title>Cimarron社、AURORA Resilient SpaceミドルウェアにAdaCore社のSPARK Proを採用</title>
       <link>https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</link>
-      <description>Ada言語の形式的に検証可能なサブセットであるSPARKは、Cimarron社が同社の軌道上耐障害性アプリケーション向け高度統合ランタイム製品AURORAの制御中核に採用しました。 […] 投稿「Cimarron社、AURORA耐障害性宇宙ミドルウェアにAdaCore社のSPARK Proを選択」はSpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
+      <description>Ada言語の形式的に検証可能なサブセットであるSPARKは、Cimarron社によって、同社の軌道上耐障害性アプリケーション向け高度統合ランタイム製品AURORAの制御に重要なコアとして採用されました。 […] 投稿「Cimarron社、AURORA耐障害性宇宙ミドルウェアにAdaCore社のSPARK Proを選択」はSpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
       <guid isPermaLink="true">https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</guid>
       <pubDate>Thu, 03 Dec 2026 18:19:00 +0000</pubDate>
     </item>

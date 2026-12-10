@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:15:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:10:44 +0000</lastBuildDate>
     <item>
-      <title>ソースコードは存在するか、そしてそれは動作するか？ロボット工学における可用性と再現性</title>
-      <link>https://arxiv.org/abs/2612.13548v1</link>
-      <description>ロボット工学の論文では、ソースコードが利用可能であると述べるものが増えているが、実際にそれを指している論文の数、そのコードを実行するために必要なもの、そして現在も実行できるかどうかは、分野全体規模で測定されていない。我々は、2015年から2026年にかけて、ロボット工学の二大国際会議であるICRAとIROS、およびIEEEの3つの学術誌（RA-L、T-RO、Robotics &amp; Automation Magazine）に掲載された全44,478件の論文のIEEE Xploreレコードをスクリーニングした。キーワードパイプラインと、境界線上のすべてのケースの手動レビューにより、要約にコードが利用可能である、または利用可能になる予定であると述べている論文が3,471件（7.8%）見つかった。この割合は、2015年の約1%から2025年にはICRAとIROSの論文の約20%に増加したが、学術誌でははるかに低いままだった。要約、プロジェクトの Web サイト、論文の PDF または arXiv 版、および GitHub の検索で各リポジトリを探したところ、コードが現在利用可能であると述べている (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13548v1</guid>
-      <pubDate>Tue, 08 Dec 2026 17:22:57 +0000</pubDate>
+      <title>2層ネットワークにおけるワンステップ特徴学習：多項式特徴</title>
+      <link>https://arxiv.org/abs/2612.15423v1</link>
+      <description>我々は、共分散が異方性で条件が悪い可能性のあるバルクとランク 1 のスパイクを持つガウス入力に対して、NTK スケーリングと平均場スケーリングの両方の下で、重み減衰を伴う 1 つの勾配ステップ後の比例レジームの 2 層ネットワークの特徴行列を解析します。活性化を固定次数の一般化エルミート切断に置き換え、ウィック積を使用して、学習済み特徴行列をバルク項と低ランク項の多項式に分解し、演算子ノルム誤差を $o(\sqrt{n})$ までとします。この補正は、入力スパイクと低ランク勾配方向の純粋なべき乗と混合積、および定数シフトで構成されます。ネットワークスケーリング、スパイク強度、およびステップサイズを組み合わせた単一の閾値指数 $κ$ が、補正の多項式の次数とランクを制限し、$κ= 0$ 境界は最大更新 ($μ$P) パラメータ化に対応します。また、勾配ステップによって各ニューロンの条件付き事前活性化分散がバルク入力にわたってシフトし、高次のエルミート項が低次の項に縮退して、$\sqrt{n}$ スケールで一定の特徴が生成されることを示します。このシフトを省略すると、通常のべき乗展開が失敗 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15423v1</guid>
+      <pubDate>Wed, 09 Dec 2026 18:23:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
