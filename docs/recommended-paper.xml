@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:10:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:01:53 +0000</lastBuildDate>
     <item>
-      <title>2層ネットワークにおけるワンステップ特徴学習：多項式特徴</title>
-      <link>https://arxiv.org/abs/2612.15423v1</link>
-      <description>我々は、共分散が異方性で条件が悪い可能性のあるバルクとランク 1 のスパイクを持つガウス入力に対して、NTK スケーリングと平均場スケーリングの両方の下で、重み減衰を伴う 1 つの勾配ステップ後の比例レジームの 2 層ネットワークの特徴行列を解析します。活性化を固定次数の一般化エルミート切断に置き換え、ウィック積を使用して、学習済み特徴行列をバルク項と低ランク項の多項式に分解し、演算子ノルム誤差を $o(\sqrt{n})$ までとします。この補正は、入力スパイクと低ランク勾配方向の純粋なべき乗と混合積、および定数シフトで構成されます。ネットワークスケーリング、スパイク強度、およびステップサイズを組み合わせた単一の閾値指数 $κ$ が、補正の多項式の次数とランクを制限し、$κ= 0$ 境界は最大更新 ($μ$P) パラメータ化に対応します。また、勾配ステップによって各ニューロンの条件付き事前活性化分散がバルク入力にわたってシフトし、高次のエルミート項が低次の項に縮退して、$\sqrt{n}$ スケールで一定の特徴が生成されることを示します。このシフトを省略すると、通常のべき乗展開が失敗 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15423v1</guid>
-      <pubDate>Wed, 09 Dec 2026 18:23:06 +0000</pubDate>
+      <title>CrypticBio：視覚的に紛らわしい種のための大規模なマルチモーダルデータセット</title>
+      <link>https://arxiv.org/abs/2505.14707v2</link>
+      <description>本稿では、生物多様性アプリケーションの文脈におけるAIモデルの開発を支援するために特別にキュレーションされた、視覚的に紛らわしい種の公開されている最大のマルチモーダルデータセットであるCrypticBioを紹介します。視覚的に紛らわしい種、または隠蔽種とは、視覚的特徴だけでは区別がつかない2つ以上の分類群のグループです。既存の研究の多くは分類学的識別を広い意味で扱っていますが、隠蔽種の形態的混乱に直接取り組むデータセットは小さく、手動でキュレーションされており、単一の分類群のみを対象としています。したがって、広範囲の分類群におけるこのような微妙な違いを識別するという課題は未解決のままです。iNaturalistのコミュニティ注釈者の間での種の誤認に関する実際の傾向からキュレーションされたCrypticBioには、1億6600万枚の画像で表現された6万7000種の5万2000のユニークな隠蔽グループが含まれています。データセットのレコードには、研究グレードの画像注釈（科学的、多文化、多言語の種用語、階層的な分類体系、時空間コンテキスト、および関連する隠蔽種グループ）が含まれています。Cr (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2505.14707v2</guid>
+      <pubDate>Fri, 16 May 2025 14:35:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

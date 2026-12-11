@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:10:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:01:54 +0000</lastBuildDate>
     <item>
-      <title>GoogleがAI Studioを拡張し、Firebaseを利用したフルスタックAndroidアプリをサポート</title>
-      <link>https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>Googleは、ブラウザベースのAndroid開発環境であるGoogle AI Studioを強化し、データ永続性、ユーザー認証、AI機能を備えた本番環境対応のKotlin Androidアプリを生成できるようにしました。ユーザーのプロンプトに基づいて、Google AI Studioのビルドエージェントは、クリーンで慣用的なKotlinコードを生成し、必要なGoogleサービスを設定します。セルジオ・デ・シモーネ (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
+      <title>セックス、ドラッグ、そしてセキュリティクリアランス：AIの国有化に伴う問題点</title>
+      <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</link>
+      <description>米国当局はAIの「緩やかな国有化」を検討しているが、外国籍、薬物使用、型破りなライフスタイルなどが、シリコンバレーで最も引く手あまたの最先端AI研究者の一部にとって、セキュリティクリアランスの取得を複雑にする可能性がある。 (source: TechCrunch)</description>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:05:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,7 +7,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:10:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:01:48 +0000</lastBuildDate>
+    <item>
+      <title>電話番号って、調べると面倒くさい</title>
+      <link>https://zenn.dev/dress_code/articles/phone-number-validation</link>
+      <description>Dress CodeのProduct &amp; Technologyのらいおん (@liondresscode) です 寒さって何かこう身が引き締まると同時に寂しさも運んできますよね、嫌いです 今日は電話番号の話をします ギリシャの国番号 +30 は2カラムを先に連結すると、誤って入力された国番号 3 が電話番号側の 0 を巻き込み、全体がギリシャの番号として検証を通ることがあります libphonenumber-js ではM2M専用番号を原則扱えず、日本の 0200 で始まる14桁の番号も今回の検証では通りませんでした 画面での入力、CSV取込、外部サービスのログインIDで同じ電話番号を扱う... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/dress_code/articles/phone-number-validation</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIが体外受精（IVF）に急速に浸透しているが、妊娠率は改善されず — 開発者たちも「まだ何も証明されていない」と認める現実</title>
+      <link>https://techfeed.io/entries/6b1c7f7401fd2761cd8e7e87?from=rss</link>
+      <description>12月11日、MIT Technology Reviewが「AI is infiltrating IVF. We don't know if it's actually helping.」と題した記事を公開した。体外受精（IVF）へのAI導入が急速に進む一方、1,066人を対象とした無作為化比較試験ではAIツールによる妊娠率の改善が確認されなかったという事例を軸に、効果の実証が追いついていない実態、そして段階的な性能劣化を招く構造的リスクについて詳しく報告している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b1c7f7401fd2761cd8e7e87?from=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 22:55:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rust の統合テストを1本のバイナリに束ねたらうれしいことだらけだった</title>
+      <link>https://zenn.dev/estie/articles/45f10970472d52</link>
+      <description>Rust のプロジェクトで cargo test を回すと、ソースを1行直しただけなのに1分以上待たされる。target/ を見ると数十 GB に膨らんでいて、Docker Desktop のディスクが埋まる。でも画面の Compiling はすぐ終わっていて、何にそんなに時間がかかっているのか分からない。そんな経験はないでしょうか。 こんにちは、株式会社estie（エスティ）でソフトウェアエンジニアをしている mosson です。Rust でウェブアプリケーションを開発しています。 社内の同僚が書いた Rust のテストを実行するとき裏側で何が起きているか という記事があります。car... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/estie/articles/45f10970472d52</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:10 +0000</pubDate>
+    </item>
     <item>
       <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
       <link>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</link>
@@ -30,11 +51,11 @@
       <pubDate>Tue, 08 Dec 2026 12:53:09 +0000</pubDate>
     </item>
     <item>
-      <title>マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発</title>
-      <link>https://zenn.dev/upgradetech/articles/c4e757a47af66e</link>
-      <description>Excel、毎日のように使っていますよね。関数や表の作り方は分かる。でも「マクロ」となると、急に手が止まる方も多いのではないでしょうか。 毎月同じ整形作業をしている。マクロにすれば一発なのは分かっているけれど、VBAを覚える時間がない ネットで見つけたコードを貼ってみたら、エラーが出て直し方が分からなかった ChatGPTに書いてもらったコードをVBEに貼り付け、エラーが出たらまた聞いて貼り直す…を繰り返している 今は、Claude Codeに「こういうマクロがほしい」と伝えるだけで、コードを書く・Excelに入れる・動かして確かめるところまで任せられます。最初に一度だけ準備をすれば、あ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/c4e757a47af66e</guid>
-      <pubDate>Wed, 09 Dec 2026 23:46:31 +0000</pubDate>
+      <title>AnthropicのAIエージェント「Claude Duet」が150カ国以上で正式公開 — 許可を求める頻度が3分の1減少、AIエージェント競争が本格化</title>
+      <link>https://techfeed.io/entries/6b1c80ca01fd2761cd8e8004?from=rss</link>
+      <description>12月11日、Digital Trendsが「Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries」と題した記事を公開した。AnthropicのAIエージェント「Claude Duet」がリサーチプレビューを終了し、150カ国以上で有料プランユーザーへの一般提供が開始されたことを詳しく伝えている。Anthropicはこれまで、Claude.ai上での会話型AIの提供から、PCの画面操作を自律的に行うComputer Useの実験的公開へと、AIエージェント機能の段階的な拡張を進めてきた。Claude Duetはその延長線上に位置する製品であり、単なるチャットボットを超えて「ユーザーの代わりに仕事を進める」プロアクティブ型エージェントとして設計されている。OpenAIやGoogleといった競合各社も同種のエージェント製品を相次いで投入しており、各社の製品が出揃いつつある現在、どのエージェントが実用性で頭ひとつ抜け出すかが業界の焦点となっている。ウェイトリスト廃止 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b1c80ca01fd2761cd8e8004?from=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 23:01:30 +0000</pubDate>
     </item>
     <item>
       <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
@@ -44,13 +65,6 @@
       <pubDate>Mon, 07 Dec 2026 06:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？</title>
-      <link>https://zenn.dev/trustdock/articles/625fb31b1cf4df</link>
-      <description>こんにちは！ 株式会社TRUSTDOCKにてモバイルチームのリーダーをしている古川（a.k.a. ふるしん）です。 （社名は「とらすとどっく」と読みます） この記事はTRUSTDOCK Advent Calendar 2026の記事です。 ここ最近のAIの急激な発達により、プロダクト開発のあり方は大きく変わりつつあります。人間が1からコードを書くよりも、AIにコードを書かせる方が圧倒的に高速に開発が進むというのは、今や多くのエンジニアが肌で感じていることでしょう。私自身も、日々の開発の中でそれを強く実感しています。 こうした流れの中で、よく耳にするようになったのが「専業エンジニア不要論」... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/trustdock/articles/625fb31b1cf4df</guid>
-      <pubDate>Tue, 08 Dec 2026 07:41:28 +0000</pubDate>
-    </item>
-    <item>
       <title>Progate の演習環境はブラウザーの中の自作 OS で動いている</title>
       <link>https://zenn.dev/progate/articles/progate-browser-os-overview</link>
       <description>Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の OS で動いているものです。 この記事では、その OS がどうやって生まれたか、どういう作りになっているか、そして OS にしたことで何ができるようになったかを紹介します。 以前の Progat... (source: Zennのトレンド)</description>
@@ -58,25 +72,11 @@
       <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントの「お作法」がコストを増やすだけになっていないか — 新世代モデルで逆効果になる6つのアンチパターンと診断ツール</title>
-      <link>https://techfeed.io/entries/6b19ddf801fd2761cd8cfe3a?from=rss</link>
-      <description>12月8日、claude.devが「Unhobbling agent harnesses / claude.dev Blog」と題した記事を公開した。AIエージェントの制御層（ハーネス）に蓄積されがちなアンチパターンを特定し、フロンティアモデルの能力を妨げている構造をどう取り除くかについて詳しく紹介している。なかでも衝撃的なのは、中間ステップごとのレビューを挟むだけでコストが約89%増加するという実測値だ。これはモデルの性能が上がった結果として、かつてのベストプラクティスが逆効果になっているという現実を端的に示している。モデルが賢くなるほど、ハーネスの「お作法」が邪魔になるAIエージェント開発では、ハーネス（エージェントを動かす制御層・プロンプト設計の総体）に「補助的な構造」を追加することでモデルの弱点を補うのが定石だった。しかし、モデルが高度化するにつれて、かつてのベストプラクティスがコスト増を引き起こすアンチパターンに変わりつつある。claude.devはこの問題を「Unhobbling（足かせを外すこと）」と表現し、具体的なベンチマーク数値とともに複数のアンチパターンを整理した。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b19ddf801fd2761cd8cfe3a?from=rss</guid>
-      <pubDate>Wed, 09 Dec 2026 23:02:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>完全にAIに実装を任せるようになるまで</title>
-      <link>https://zenn.dev/morikauche/articles/200afa8ab676ee</link>
-      <description>この記事はカウシェ (Part 2) Advent Calendar 2026の10日目の記事です。 こんにちは、カウシェでモバイルエンジニアをしているmorikawaです。 2年前の12月にジョインして現在丸2年となりました。 今回はカウシェにジョインしてからのAIの使い方、実装の任せ方の変化について書きます。 入社した頃は、仕様を読んで、自分でコードを書いて、メンバーにレビューをお願いする。そんな普通の開発をしていました。 AIはというと、たまに調べものに使うくらい。分からないことをちょっと聞いてみる程度で、仕事の中心にはまったく入っていませんでした。 転機は、カウシェとして「開発で... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/morikauche/articles/200afa8ab676ee</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>人間のためのECから、AIエージェントのためのECへ — カンリーCAIOに聞く、エージェンティックコマース時代のテクノロジー最前線</title>
-      <link>https://techfeed.io/entries/6b18d51501fd2761cd8c7dba?from=rss</link>
-      <description>いまのECサイトは、人間が目で見て、感情で選ぶことを前提に作られている。だが、これからのお客様は、人間の代わりに買い物をするAIエージェントかもしれない。AIエージェントが人間の代わりに買い物をする「エージェンティックコマース」。その決済、認証、検索を支える仕組みは、いままさに世界中で議論され、形になりつつある。この領域で事業者側の支援に取り組むのが、カンリーの専門役員CAIO、萩野貴拓氏だ。ECサイトや基幹システムを持つ企業は、何を備えるべきなのか。エージェンティックコマースの現在地と、それを支えるテクノロジーの最前線を伺った。AIとシステムの境界線に、新しい仕組みが必要になる── まずは自己紹介をお願いします。萩野: 株式会社カンリーで専門役員CAIOを務めている萩野です。現在の主な業務としては、会社の2〜3年先を実現するための新規事業開発や研究開発を担当しています。キャリアはWebエンジニアから始まり、学生時代からスタートアップでチーフエンジニアを務め、創業期のあらゆる仕事を経験してきました。その後ビズリーチに約10年在籍し、検索基盤エンジンの開発や、AIの研究開発部門の立ち上げ (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b18d51501fd2761cd8c7dba?from=rss</guid>
-      <pubDate>Thu, 10 Dec 2026 02:30:00 +0000</pubDate>
+      <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
+      <link>https://zenn.dev/microcms/articles/b46c5028f73452</link>
+      <description>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの背景や実際にどのような作業をしたのかを紹介します。 元々rulesファイルであったりエージェントSKILLで、us... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/microcms/articles/b46c5028f73452</guid>
+      <pubDate>Thu, 10 Dec 2026 07:27:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

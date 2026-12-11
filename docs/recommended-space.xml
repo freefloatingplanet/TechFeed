@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:10:42 +0000</lastBuildDate>
-    <item>
-      <title>NASAの無人探査機「エウロパ・クリッパー」が地球スイングバイに成功　木星に向かう軌道へ</title>
-      <link>https://sorae.info/space/20261207-europa-clipper.html</link>
-      <description>NASA（アメリカ航空宇宙局）は2026年12月3日付で、木星の衛星エウロパ（Europa）を目指す無人探査機「エウロパ・クリッパー（Europa Clipper）」による地球でのスイングバイ（天体の重力を利用して探査機… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261207-europa-clipper.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:15:06 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 23:01:51 +0000</lastBuildDate>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
       <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
@@ -23,18 +16,18 @@
       <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>「選択肢を持つことが交渉材料となる」日本がデータプラットフォームという基盤を自前で持つべき理由</title>
+      <link>https://sorabatake.jp/47601/</link>
+      <description>Tellus Globalが掲げるデータとソフトウェアの力を掛け合わせた「宇宙情報産業」とは何か、日本が衛星データの基盤を自前で持つことの意味、そしてTellus Globalが求める人材像について、お話をうかがいました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47601/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:01:58 +0000</pubDate>
+    </item>
+    <item>
       <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
       <link>https://sorabatake.jp/47545/</link>
       <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
       <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rocket Labが「Electron」100回目の打ち上げ成功を盛大に祝福。搭載衛星はQPS研究所の小型SAR衛星【現地取材】</title>
-      <link>https://sorabatake.jp/47500/</link>
-      <description>2026年11月14日、Rocket Labは小型ロケット「Electron」の通算100回目となる打上げに成功しました。搭載されていたのはQPS研究所の衛星で、両者の代表が笑顔で握手する場面もありました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47500/</guid>
-      <pubDate>Sun, 15 Nov 2026 00:34:04 +0000</pubDate>
     </item>
     <item>
       <title>安全保障に向けた衛星活用が加速。ICEYEがインド・オランダ・韓国で立て続けに現地法人設立を発表【宇宙ビジネスニュース】</title>
@@ -58,13 +51,6 @@
       <pubDate>Thu, 19 Nov 2026 23:01:33 +0000</pubDate>
     </item>
     <item>
-      <title>ispace米国法人、NASAの「CLPS 2」に日本発企業で唯一の選定。ULTRAランダーで受注を目指す【宇宙ビジネスニュース】</title>
-      <link>https://sorabatake.jp/47484/</link>
-      <description>NASAは、次期月面輸送サービス「CLPS 2」の契約企業8社を選定しました。日本のispaceの米国法人も選ばれ、月着陸船「ULTRA」を活用した個別ミッションの受注を目指します。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47484/</guid>
-      <pubDate>Sun, 08 Nov 2026 22:00:01 +0000</pubDate>
-    </item>
-    <item>
       <title>欧州の宇宙ベンチャー投資は過去最高の25億ユーロに。ESPIディレクターが語る日欧の共通課題と協業の機会</title>
       <link>https://sorabatake.jp/47724/</link>
       <description>FINOLABが主催する宇宙×金融カンファレンス「G-SFIA 2026」の基調講演にて、欧州宇宙政策研究所（ESPI）のディレクター、Hermann Ludwig Moeller氏が語った内容を紹介します。 (source: 宙畑)</description>
@@ -77,6 +63,20 @@
       <description>こちらは、カナリア諸島（スペイン）のテイデ天文台で撮影された、ESA（ヨーロッパ宇宙機関）の光学地上局。口径1mの望遠鏡そのものから夜空に向けて、1本の太いレーザービームが放たれている様子を捉えています。 大気のゆらぎを… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261208-canapy-eso.html</guid>
       <pubDate>Tue, 08 Dec 2026 11:25:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>「100年後に残る仕事を、自分にしかできない方法で」Tellus Globalの独立を支えた経営者と投資家の裏側</title>
+      <link>https://sorabatake.jp/47588/</link>
+      <description>衛星データプラットフォーム「Tellus」を展開するTellus Globalは、さくらインターネット傘下の株式会社Tellusから経営陣によるMBOに伴って事業を承継し、総額9億円超の資金調達を完了したと発表。本MBOのキーマンである2人のキャリアと思いを伺いました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47588/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:00:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>火星衛星探査機「MMX」のカメラ「OROCHI」がファーストライト　すばるや天王星などを撮影</title>
+      <link>https://sorae.info/space/20261211-mmx-orochi.html</link>
+      <description>JAXA（宇宙航空研究開発機構）は2026年12月9日付で、火星衛星探査機「MMX」に搭載されている広角分光カメラ「OROCHI（オロチ）」の初期性能確認が完了し、正常に動作していることを確認したと発表しました。あわせて… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261211-mmx-orochi.html</guid>
+      <pubDate>Fri, 11 Dec 2026 02:26:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
