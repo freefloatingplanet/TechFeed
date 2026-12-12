@@ -7,20 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:01:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:48:49 +0000</lastBuildDate>
     <item>
-      <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
-      <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
-      <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
-      <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
-      <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「選択肢を持つことが交渉材料となる」日本がデータプラットフォームという基盤を自前で持つべき理由</title>
-      <link>https://sorabatake.jp/47601/</link>
-      <description>Tellus Globalが掲げるデータとソフトウェアの力を掛け合わせた「宇宙情報産業」とは何か、日本が衛星データの基盤を自前で持つことの意味、そしてTellus Globalが求める人材像について、お話をうかがいました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47601/</guid>
-      <pubDate>Thu, 10 Dec 2026 23:01:58 +0000</pubDate>
+      <title>赤外線で見る地球　エウロパ・クリッパーが氷衛星探査に向けて予行演習</title>
+      <link>https://sorae.info/space/20261212-europa-clipper-earth.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年12月9日付で、木星の衛星エウロパ（Europa）を目指す無人探査機「エウロパ・クリッパー（Europa Clipper）」が、地球スイングバイの際に赤外線で撮影した地球の画像を… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261212-europa-clipper-earth.html</guid>
+      <pubDate>Sat, 12 Dec 2026 12:28:43 +0000</pubDate>
     </item>
     <item>
       <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
@@ -28,6 +21,13 @@
       <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
       <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>ロシアの「アンガラ1.2」、実用型で8回目の打ち上げ　軍事衛星を軌道投入</title>
+      <link>https://sorae.info/ssn/20261212-angara1-2.html</link>
+      <description>VKS（ロシア航空宇宙軍）は現地時間2026年12月11日、プレセツク宇宙基地からロシアの軽量型ロケット「Angara-1.2（アンガラ1.2）」の打ち上げを実施しました。ロシア国防省が打ち上げの成功を発表しています。 … (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/ssn/20261212-angara1-2.html</guid>
+      <pubDate>Sat, 12 Dec 2026 07:39:48 +0000</pubDate>
     </item>
     <item>
       <title>安全保障に向けた衛星活用が加速。ICEYEがインド・オランダ・韓国で立て続けに現地法人設立を発表【宇宙ビジネスニュース】</title>

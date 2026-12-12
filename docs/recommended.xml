@@ -7,35 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:01:48 +0000</lastBuildDate>
-    <item>
-      <title>電話番号って、調べると面倒くさい</title>
-      <link>https://zenn.dev/dress_code/articles/phone-number-validation</link>
-      <description>Dress CodeのProduct &amp; Technologyのらいおん (@liondresscode) です 寒さって何かこう身が引き締まると同時に寂しさも運んできますよね、嫌いです 今日は電話番号の話をします ギリシャの国番号 +30 は2カラムを先に連結すると、誤って入力された国番号 3 が電話番号側の 0 を巻き込み、全体がギリシャの番号として検証を通ることがあります libphonenumber-js ではM2M専用番号を原則扱えず、日本の 0200 で始まる14桁の番号も今回の検証では通りませんでした 画面での入力、CSV取込、外部サービスのログインIDで同じ電話番号を扱う... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/dress_code/articles/phone-number-validation</guid>
-      <pubDate>Thu, 10 Dec 2026 01:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIが体外受精（IVF）に急速に浸透しているが、妊娠率は改善されず — 開発者たちも「まだ何も証明されていない」と認める現実</title>
-      <link>https://techfeed.io/entries/6b1c7f7401fd2761cd8e7e87?from=rss</link>
-      <description>12月11日、MIT Technology Reviewが「AI is infiltrating IVF. We don't know if it's actually helping.」と題した記事を公開した。体外受精（IVF）へのAI導入が急速に進む一方、1,066人を対象とした無作為化比較試験ではAIツールによる妊娠率の改善が確認されなかったという事例を軸に、効果の実証が追いついていない実態、そして段階的な性能劣化を招く構造的リスクについて詳しく報告している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b1c7f7401fd2761cd8e7e87?from=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 22:55:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rust の統合テストを1本のバイナリに束ねたらうれしいことだらけだった</title>
-      <link>https://zenn.dev/estie/articles/45f10970472d52</link>
-      <description>Rust のプロジェクトで cargo test を回すと、ソースを1行直しただけなのに1分以上待たされる。target/ を見ると数十 GB に膨らんでいて、Docker Desktop のディスクが埋まる。でも画面の Compiling はすぐ終わっていて、何にそんなに時間がかかっているのか分からない。そんな経験はないでしょうか。 こんにちは、株式会社estie（エスティ）でソフトウェアエンジニアをしている mosson です。Rust でウェブアプリケーションを開発しています。 社内の同僚が書いた Rust のテストを実行するとき裏側で何が起きているか という記事があります。car... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/estie/articles/45f10970472d52</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
-      <link>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</link>
-      <description>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理が混ざったコードはそのまま定理証明の対象にならず、状態遷移や業務ルールをドメインモデルとして切り出す設計が前提になる。そこで本稿では、上流の要求整理（EARS記法で書くSRSとGherkin）を... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/j5ik2o/articles/42b724a8f7b533</guid>
-      <pubDate>Wed, 09 Dec 2026 03:14:57 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 21:48:45 +0000</lastBuildDate>
     <item>
       <title>個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話</title>
       <link>https://zenn.dev/harumikun/articles/9b0af8c027cc2d</link>
@@ -51,11 +23,25 @@
       <pubDate>Tue, 08 Dec 2026 12:53:09 +0000</pubDate>
     </item>
     <item>
-      <title>AnthropicのAIエージェント「Claude Duet」が150カ国以上で正式公開 — 許可を求める頻度が3分の1減少、AIエージェント競争が本格化</title>
-      <link>https://techfeed.io/entries/6b1c80ca01fd2761cd8e8004?from=rss</link>
-      <description>12月11日、Digital Trendsが「Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries」と題した記事を公開した。AnthropicのAIエージェント「Claude Duet」がリサーチプレビューを終了し、150カ国以上で有料プランユーザーへの一般提供が開始されたことを詳しく伝えている。Anthropicはこれまで、Claude.ai上での会話型AIの提供から、PCの画面操作を自律的に行うComputer Useの実験的公開へと、AIエージェント機能の段階的な拡張を進めてきた。Claude Duetはその延長線上に位置する製品であり、単なるチャットボットを超えて「ユーザーの代わりに仕事を進める」プロアクティブ型エージェントとして設計されている。OpenAIやGoogleといった競合各社も同種のエージェント製品を相次いで投入しており、各社の製品が出揃いつつある現在、どのエージェントが実用性で頭ひとつ抜け出すかが業界の焦点となっている。ウェイトリスト廃止 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b1c80ca01fd2761cd8e8004?from=rss</guid>
-      <pubDate>Fri, 11 Dec 2026 23:01:30 +0000</pubDate>
+      <title>社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</title>
+      <link>https://zenn.dev/port_inc/articles/8dd023387b5d0a</link>
+      <description>本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら話す会をやっていました。VS CodeやGitHub Copilotの更新が週単位で来ていて追いきれないこともあり、2026年4月からその会を開発部向けに広げました。 目的は次の3つにしました。... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/port_inc/articles/8dd023387b5d0a</guid>
+      <pubDate>Fri, 11 Dec 2026 06:09:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
+      <link>https://zenn.dev/mediba/articles/75b93e3cbd04a2</link>
+      <description>新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の PHP の脆弱性（CVE-2026-109618 / CVE-2026-109619）や、それに関連した情報漏洩のニュース以降、対応に忙しくされているエンジニアの方も多いのではないでしょうか。 私たちも複数のチームにまたがる 11 のリポジトリを開発しており、「何を使っているか」「当たるのか」「誰が対応するのか」を、そのつど人が確かめる必要がありました。 ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mediba/articles/75b93e3cbd04a2</guid>
+      <pubDate>Fri, 11 Dec 2026 07:39:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている</title>
+      <link>https://zenn.dev/wisevine/articles/637e3bc236fcb5</link>
+      <description>あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議です。 打ち合わせの前 前：過去の議事録を遡って「前回どこまで決まったか」を探していた 今：その業務の「決まったこと／まだ決まっていないこと」の一覧を開き、今日何を決めるかから考える 問い合わせに... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/wisevine/articles/637e3bc236fcb5</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:11 +0000</pubDate>
     </item>
     <item>
       <title>TanStack Oracles を導入して、仕様を法則で守るテストを始めました</title>
@@ -70,6 +56,20 @@
       <description>Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の OS で動いているものです。 この記事では、その OS がどうやって生まれたか、どういう作りになっているか、そして OS にしたことで何ができるようになったかを紹介します。 以前の Progat... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/progate/articles/progate-browser-os-overview</guid>
       <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
+      <link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
+      <description>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運転AIを開発しています。2025年11月には都心の公道で30分間の無介入運転に成功し、その後も峠道や夜間の繁華街、非常に狭い住宅地の路地など、全国さまざまな環境での走行を... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/turing_motors/articles/60be102bac7cb4</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>コンテキストスイッチとの戦い</title>
+      <link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
+      <description>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えることに大きな負担を感じていました。 この記事では、その負担を減らすために開発環境をどう変化させて戦ってきたかを紹介します。 各プロジェクトのJiraなどに分散していたTodoを、アプリで1か所に集め... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/s_yoshida/articles/context-switch-battle</guid>
+      <pubDate>Fri, 11 Dec 2026 21:10:15 +0000</pubDate>
     </item>
     <item>
       <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
