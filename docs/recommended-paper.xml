@@ -7,13 +7,6 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:48:51 +0000</lastBuildDate>
-    <item>
-      <title>CrypticBio：視覚的に紛らわしい種のための大規模なマルチモーダルデータセット</title>
-      <link>https://arxiv.org/abs/2505.14707v2</link>
-      <description>本稿では、生物多様性アプリケーションの文脈におけるAIモデルの開発を支援するために特別にキュレーションされた、視覚的に紛らわしい種の公開されている最大のマルチモーダルデータセットであるCrypticBioを紹介します。視覚的に紛らわしい種、または隠蔽種とは、視覚的特徴だけでは区別がつかない2つ以上の分類群のグループです。既存の研究の多くは分類学的識別を広い意味で扱っていますが、隠蔽種の形態的混乱に直接取り組むデータセットは小さく、手動でキュレーションされており、単一の分類群のみを対象としています。したがって、広範囲の分類群におけるこのような微妙な違いを識別するという課題は未解決のままです。iNaturalistのコミュニティ注釈者の間での種の誤認に関する実際の傾向からキュレーションされたCrypticBioには、1億6600万枚の画像で表現された6万7000種の5万2000のユニークな隠蔽グループが含まれています。データセットのレコードには、研究グレードの画像注釈（科学的、多文化、多言語の種用語、階層的な分類体系、時空間コンテキスト、および関連する隠蔽種グループ）が含まれています。Cr (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.14707v2</guid>
-      <pubDate>Fri, 16 May 2025 14:35:56 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 21:05:45 +0000</lastBuildDate>
   </channel>
 </rss>
