@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:05:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:53 +0000</lastBuildDate>
     <item>
-      <title>セックス、ドラッグ、そしてセキュリティクリアランス：AIの国有化に伴う問題点</title>
-      <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</link>
-      <description>米国当局はAIの「緩やかな国有化」を検討しているが、外国籍、薬物使用、型破りなライフスタイルなどが、シリコンバレーで最も引く手あまたの最先端AI研究者の一部にとって、セキュリティクリアランスの取得を複雑にする可能性がある。 (source: TechCrunch)</description>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:05:06 +0000</pubDate>
+      <title>KinferenceがKubernetesにポリシー主導型の推論制御機能を追加</title>
+      <link>https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>Linkerdサービスメッシュの開発元であるBuoyant社は、Kubernetes向けのオープンソース推論制御プレーンであるKinferenceの一般提供開始を発表しました。このプロジェクト（発音は「ケイ・インファレンス」）は、vLLM推論エンジン上に構築され、自己ホスト型推論にルーティング、ロードバランシング、ポリシー駆動型制御機能を追加します。執筆：Matt Saunders (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

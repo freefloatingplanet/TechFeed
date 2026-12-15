@@ -7,20 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:05:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:30 +0000</lastBuildDate>
     <item>
-      <title>赤外線で見る地球　エウロパ・クリッパーが氷衛星探査に向けて予行演習</title>
-      <link>https://sorae.info/space/20261212-europa-clipper-earth.html</link>
-      <description>NASA（アメリカ航空宇宙局）は2026年12月9日付で、木星の衛星エウロパ（Europa）を目指す無人探査機「エウロパ・クリッパー（Europa Clipper）」が、地球スイングバイの際に赤外線で撮影した地球の画像を… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261212-europa-clipper-earth.html</guid>
-      <pubDate>Sat, 12 Dec 2026 12:28:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
-      <link>https://sorabatake.jp/47545/</link>
-      <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
+      <title>アルテミス合意が79か国に　バイコヌール宇宙基地のあるカザフスタンが署名</title>
+      <link>https://sorae.info/space/20261215-artemis-accords-79.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年12月13日付で、カザフスタンが「アルテミス合意」に署名したと発表しました。これにより、署名国は合計79か国となりました。 署名式は現地時間12月13日、アメリカのマイアミビーチ… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261215-artemis-accords-79.html</guid>
+      <pubDate>Mon, 14 Dec 2026 23:45:43 +0000</pubDate>
     </item>
     <item>
       <title>ロシアの「アンガラ1.2」、実用型で8回目の打ち上げ　軍事衛星を軌道投入</title>
@@ -28,6 +21,13 @@
       <description>VKS（ロシア航空宇宙軍）は現地時間2026年12月11日、プレセツク宇宙基地からロシアの軽量型ロケット「Angara-1.2（アンガラ1.2）」の打ち上げを実施しました。ロシア国防省が打ち上げの成功を発表しています。 … (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/ssn/20261212-angara1-2.html</guid>
       <pubDate>Sat, 12 Dec 2026 07:39:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
+      <link>https://sorabatake.jp/47545/</link>
+      <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
     </item>
     <item>
       <title>2026年の「ふたご座流星群」が12月14日夜に極大　月明かりなしの絶好の条件で観察の好機</title>
@@ -44,6 +44,13 @@
       <pubDate>Wed, 25 Nov 2026 23:02:06 +0000</pubDate>
     </item>
     <item>
+      <title>【IAC2026現地レポート】世界最大級の宇宙国際会議から見えた、宇宙産業の最前線</title>
+      <link>https://sorabatake.jp/47752/</link>
+      <description>2026年10月5日～9日、トルコ・アンタルヤで開催された世界最大級の宇宙国際会議「International Astronautical Congress（IAC）」の現地レポートです。宇宙産業の5つのトレンドについて整理しています。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47752/</guid>
+      <pubDate>Sun, 13 Dec 2026 23:00:07 +0000</pubDate>
+    </item>
+    <item>
       <title>「水を使わない洗濯機があれば……」宇宙での暮らしで求められる家電とは？宇宙兄弟の監修者に宇宙生活の現実と課題を聞く</title>
       <link>https://sorabatake.jp/47448/</link>
       <description>約19年にわたって、監修者として漫画『宇宙兄弟』と伴走し続けた山方健士さん。ちょっと先の宇宙開発の未来を私たちに届けてくれた山方さんに、宇宙での暮らしで求められる家電についてお話を伺いました。 (source: 宙畑)</description>
@@ -56,13 +63,6 @@
       <description>FINOLABが主催する宇宙×金融カンファレンス「G-SFIA 2026」の基調講演にて、欧州宇宙政策研究所（ESPI）のディレクター、Hermann Ludwig Moeller氏が語った内容を紹介します。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47724/</guid>
       <pubDate>Mon, 07 Dec 2026 03:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>直径1mの“光の柱”　補償光学の実験装置「CaNaPy」から夜空へ照射されたレーザービーム</title>
-      <link>https://sorae.info/astronomy/20261208-canapy-eso.html</link>
-      <description>こちらは、カナリア諸島（スペイン）のテイデ天文台で撮影された、ESA（ヨーロッパ宇宙機関）の光学地上局。口径1mの望遠鏡そのものから夜空に向けて、1本の太いレーザービームが放たれている様子を捉えています。 大気のゆらぎを… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261208-canapy-eso.html</guid>
-      <pubDate>Tue, 08 Dec 2026 11:25:59 +0000</pubDate>
     </item>
     <item>
       <title>「100年後に残る仕事を、自分にしかできない方法で」Tellus Globalの独立を支えた経営者と投資家の裏側</title>

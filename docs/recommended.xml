@@ -7,34 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:05:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:27 +0000</lastBuildDate>
     <item>
-      <title>Antigravityのスウォーム開発環境にLeanの形式検証を導入する</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</link>
-      <description>佐藤一憲（Google Cloud, Developer Advocate） この記事は Antigravity Advent Calendar 2026 の 13 日目です。Lean や形式検証に触れたことがない開発者向けに書いています。 この記事で扱う agy-swarm-playbook は個人のプロジェクトであり、Google の公式プロダクトではありません。 Antigravity の /swarm を使うと、何十個もの AI エージェントがチームになって、何時間も開発を続けてくれます。前回の記事では、その運用方法を agy-swarm-playbook（スウォーム開発のための... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</guid>
-      <pubDate>Sun, 13 Dec 2026 03:33:01 +0000</pubDate>
+      <title>Nvidiaチップの中国への迂回が発覚 — 米上院議員がAI技術の対中全面禁輸法案を提出</title>
+      <link>https://techfeed.io/entries/6b20752301fd2761cd9001b2?from=rss</link>
+      <description>12月14日、Nikole Killionが「Senator Josh Hawley moves to stop American AI tech from being exported, diverted to China」と題した記事を公開した。NvidiaのCEO自らが議会の公聴会で「チップが中国に迂回輸出された疑いを裏付ける報道がある」と認めた直後、米共和党上院議員Josh Hawleyが先進AIチップと関連技術の対中輸出・迂回輸出を全面禁止する法案を提出した。チップ流出スキャンダルが立法を動かした、AI地政学の新局面だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b20752301fd2761cd9001b2?from=rss</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:51 +0000</pubDate>
     </item>
     <item>
-      <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
-      <link>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</link>
-      <description>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理が混ざったコードはそのまま定理証明の対象にならず、状態遷移や業務ルールをドメインモデルとして切り出す設計が前提になる。そこで本稿では、上流の要求整理（EARS記法で書くSRSとGherkin）を... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/j5ik2o/articles/42b724a8f7b533</guid>
-      <pubDate>Wed, 09 Dec 2026 03:14:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>【一発合格】AWS Microcredentialsの全冠に向けた勉強法と受験のコツ</title>
-      <link>https://zenn.dev/hrtki/articles/aws-microcredentials-strategy</link>
-      <description>2027年度からJapan All AWS Credentials Engineersのクライテリアとして、AWS Microcredentials(全10種)の取得が追加されたため、早速全冠してきました！ 全試験を何とか一発で合格できましたので、勉強法(対策方法)、受験のコツ、各試験の難易度について共有していきたいと思います。 共有の前に、簡単に筆者のスペックです。 いわゆるつよつよのエンジニアというわけではありません。 強いて言えばネットワークやコンテナは得意かもですが、データ分析、AI、機械学習関連はほぼ初心者です。 AWS実務経験5年(全工程を幅広く) EC2基盤の運用・保守 コ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/hrtki/articles/aws-microcredentials-strategy</guid>
-      <pubDate>Sun, 13 Dec 2026 00:30:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた</title>
-      <link>https://zenn.dev/t_kitamura/articles/d4c770661c2dc0</link>
-      <description>この記事はミライトデザイン Advent Calendar 2026の 10日目です。 セキュリティ縛りと言いつつ、予定していたネタが思ったより内容薄かったので差し替えました。 今までは Mac のメンテナンスツールとして、CleanMyMac を使っていました。 CleanMyMac のバージョンが上がったときにライセンス更新の時期が来たので、お金払いたくないなーと他に候補ないかなぁとか思ってたら MoleのポストがXで流れてきました。 アプリ版は CleanMyMac と同様にライセンスが必要みたいなんですが、Mole CLI だと無料で使えるということで半年ほど使ってます。 メンテ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/t_kitamura/articles/d4c770661c2dc0</guid>
-      <pubDate>Thu, 10 Dec 2026 05:17:30 +0000</pubDate>
+      <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
+      <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
+      <description>この記事はカウシェ Advent Calendar 2026の13日目の記事です。 カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてくれます。 人の工数：1回あたり30分以下（体感では10分ほど） リードタイム：AIが自動で実行して、3〜4時間ほど 自動化... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kauche/articles/8bf74bb1e73085</guid>
+      <pubDate>Sun, 13 Dec 2026 10:28:48 +0000</pubDate>
     </item>
     <item>
       <title>社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</title>
@@ -44,32 +30,32 @@
       <pubDate>Fri, 11 Dec 2026 06:09:51 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている</title>
-      <link>https://zenn.dev/wisevine/articles/637e3bc236fcb5</link>
-      <description>あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議です。 打ち合わせの前 前：過去の議事録を遡って「前回どこまで決まったか」を探していた 今：その業務の「決まったこと／まだ決まっていないこと」の一覧を開き、今日何を決めるかから考える 問い合わせに... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/wisevine/articles/637e3bc236fcb5</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:11 +0000</pubDate>
+      <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
+      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
+      <description>この記事は TimeTree Advent Calendar 2026 の 14 日目の記事です 🎅 🌲 TimeTree に入社してもうすぐ 1 年になるバックエンドエンジニアの Merino（yana-gi）です。TimeTree はニックネーム文化があり、社内では Merino という名前で呼ばれています。 今回は誰もいない週末に CI が LLM を呼び続け、月曜の朝には 15 万円が溶けていた話をします。 まだ頭が仕事モードになりきっていない、月曜の朝に同僚から Slack で自分宛てのメンションが来ました。 開発用の Google Cloud プロジェクトで、自分が開発してい... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>AIで攻撃コストが下がり続ける今、「特定の手口を防ぐ」セキュリティ設計は限界を迎えている</title>
-      <link>https://techfeed.io/entries/6b1dcdef01fd2761cd8ed75e?from=rss</link>
-      <description>12月11日、Help Net Securityが「AI cyberattacks are getting cheaper, and security spending has to change」と題した記事を公開した。Gambit SecurityのThreat Intelligence Director、Eyal Selaへのインタビューに基づく内容で、AIエージェントが同一の攻撃者をして組織ごとにまったく異なる手法・ツールを使い分けることを可能にしているという実態が冒頭から提示される。「特定の攻撃パターンを予測して防ぐ」という従来の防御設計が根本から崩れつつある今、セキュリティ投資の優先順位をどう組み替えるべきかを論じた記事だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b1dcdef01fd2761cd8ed75e?from=rss</guid>
-      <pubDate>Sat, 12 Dec 2026 22:42:55 +0000</pubDate>
+      <title>還暦が見えてきたエンジニアの現実</title>
+      <link>https://zenn.dev/moshjp/articles/42dab8d7d0a429</link>
+      <description>MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元ポケットのないドラえもんくらいは見ることができるでしょうか？ 横浜駅の完成よりも早く実現しそうです。 思えば私の30年超のエンジニア人生は重工系のメーカーから始まり、ゲームなどのエンターテインメ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/42dab8d7d0a429</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>Progate の演習環境はブラウザーの中の自作 OS で動いている</title>
-      <link>https://zenn.dev/progate/articles/progate-browser-os-overview</link>
-      <description>Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の OS で動いているものです。 この記事では、その OS がどうやって生まれたか、どういう作りになっているか、そして OS にしたことで何ができるようになったかを紹介します。 以前の Progat... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/progate/articles/progate-browser-os-overview</guid>
-      <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
+      <title>KagglerのためのSRE入門</title>
+      <link>https://zenn.dev/pomcho555/articles/dda506eb3b45e6</link>
+      <description>Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材の行き来がありますが、SREやDevOps、インフラエンジニアといった基盤側のエンジニアが分析側の方と直接関わる機会は多くありません。そこで、両者の橋渡しのような役割になれればと思い、この記事を... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/pomcho555/articles/dda506eb3b45e6</guid>
+      <pubDate>Mon, 14 Dec 2026 12:41:45 +0000</pubDate>
     </item>
     <item>
-      <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
-      <link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
-      <description>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運転AIを開発しています。2025年11月には都心の公道で30分間の無介入運転に成功し、その後も峠道や夜間の繁華街、非常に狭い住宅地の路地など、全国さまざまな環境での走行を... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/turing_motors/articles/60be102bac7cb4</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:06 +0000</pubDate>
+      <title>Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する</title>
+      <link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</link>
+      <description>アプリの画面を変えたとき、操作マニュアルのスクリーンショットを撮り直し、説明を書き直した経験はないでしょうか。 たとえば、設定画面の「保存」ボタンを「変更を保存」に改名し、画面の下から上へ移したとします。プログラムの変更は数行でも、マニュアルでは、そのボタンが写ったスクリーンショットをすべて撮り直して赤枠を描き直し、「保存を押すと」と書いた説明を探して直します。どこを直すかは、プログラムの差分を見ても分かりません。 この手間を後回しにすると、マニュアルは陳腐化していきます。画像には古いボタンが写ったまま、説明は名前の変わったボタンを指したままになり、読んだ人は画面の中で迷います。手作業の... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</guid>
+      <pubDate>Sun, 13 Dec 2026 23:00:07 +0000</pubDate>
     </item>
     <item>
       <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
@@ -77,6 +63,20 @@
       <description>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの背景や実際にどのような作業をしたのかを紹介します。 元々rulesファイルであったりエージェントSKILLで、us... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/microcms/articles/b46c5028f73452</guid>
       <pubDate>Thu, 10 Dec 2026 07:27:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Appleが2027年前半に4つのAIデバイスを連続投入へ — スマートグラス・カメラ付きAirPods・卓上ロボットなど「前例のない」製品ラッシュ、AIが間に合うかが鍵</title>
+      <link>https://techfeed.io/entries/6b20753e01fd2761cd9001c4?from=rss</link>
+      <description>12月14日、MacRumorsが「Apple Reportedly Plans Four AI Product Launches in Just a Few Months」と題した記事を公開した。Appleが2027年に4種類のAIデバイスを数ヶ月という短期間で連続投入する計画を持ち、同社自身が「前例のない」と認めるペースで新カテゴリに踏み込もうとしている。AIモデルの完成度と市場の受容性という二重の不確実性を抱えながらも、端末市場での主導権争いに打って出る姿勢が鮮明だ。Gurmanが伝える「前例のない」製品ラッシュ情報源はBloombergのMark Gurmanだ。Appleウォッチャーの中でも信頼性が高く評価されるジャーナリストであり、彼が最新の「Power On」ニュースレターで明かしたところによると、Appleは2027年前半から後半にかけて4つの新カテゴリデバイスを短期集中でリリースする計画を持っている。Gurman自身が「Appleにとって事実上前例のない」と表現したほど、これは異例のペースだ。同社はこれまで、新カテゴリの製品を慎重に時間をかけて投入してきた。それが一気 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b20753e01fd2761cd9001c4?from=rss</guid>
+      <pubDate>Mon, 14 Dec 2026 23:01:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた</title>
+      <link>https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</link>
+      <description>アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります。このアプリは、ログインしたかは確かめていたのに、「だれが、どのデータを見てよいか」は確かめていませんでした。この確かめを、認可と言います。🔐 情報漏洩の多くは、この認可の甘さから起きているのかも... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</guid>
+      <pubDate>Sun, 13 Dec 2026 02:19:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
