@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:27 +0000</lastBuildDate>
-    <item>
-      <title>Nvidiaチップの中国への迂回が発覚 — 米上院議員がAI技術の対中全面禁輸法案を提出</title>
-      <link>https://techfeed.io/entries/6b20752301fd2761cd9001b2?from=rss</link>
-      <description>12月14日、Nikole Killionが「Senator Josh Hawley moves to stop American AI tech from being exported, diverted to China」と題した記事を公開した。NvidiaのCEO自らが議会の公聴会で「チップが中国に迂回輸出された疑いを裏付ける報道がある」と認めた直後、米共和党上院議員Josh Hawleyが先進AIチップと関連技術の対中輸出・迂回輸出を全面禁止する法案を提出した。チップ流出スキャンダルが立法を動かした、AI地政学の新局面だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b20752301fd2761cd9001b2?from=rss</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:51 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 02:02:36 +0000</lastBuildDate>
     <item>
       <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
       <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
@@ -23,11 +16,11 @@
       <pubDate>Sun, 13 Dec 2026 10:28:48 +0000</pubDate>
     </item>
     <item>
-      <title>社内で毎週30分のAIキャッチアップ会を16回やって、やめた話</title>
-      <link>https://zenn.dev/port_inc/articles/8dd023387b5d0a</link>
-      <description>本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら話す会をやっていました。VS CodeやGitHub Copilotの更新が週単位で来ていて追いきれないこともあり、2026年4月からその会を開発部向けに広げました。 目的は次の3つにしました。... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/port_inc/articles/8dd023387b5d0a</guid>
-      <pubDate>Fri, 11 Dec 2026 06:09:51 +0000</pubDate>
+      <title>プレゼンテーションの自己紹介に意図を持たせる</title>
+      <link>https://zenn.dev/knowledgework/articles/cdca056bf193c0</link>
+      <description>こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に沿う場合でも「なぜそうするのか」の目的を意識することは重要です。場合によっては、典型的なパターン以外の構成にしたほうが効果的なこともあります。 私の最近の発表では、プレゼンテーションの内容に応じ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/knowledgework/articles/cdca056bf193c0</guid>
+      <pubDate>Tue, 15 Dec 2026 03:00:09 +0000</pubDate>
     </item>
     <item>
       <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
@@ -37,25 +30,46 @@
       <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>還暦が見えてきたエンジニアの現実</title>
-      <link>https://zenn.dev/moshjp/articles/42dab8d7d0a429</link>
-      <description>MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり、完成する可能性が見えてきました。生きている間には完成しないだろうと聞いていたのですが、いつかは出来上がるものなんですね。このままAIが順調に進化したら、家庭用の、四次元ポケットのないドラえもんくらいは見ることができるでしょうか？ 横浜駅の完成よりも早く実現しそうです。 思えば私の30年超のエンジニア人生は重工系のメーカーから始まり、ゲームなどのエンターテインメ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/42dab8d7d0a429</guid>
-      <pubDate>Fri, 11 Dec 2026 23:00:07 +0000</pubDate>
+      <title>Apple Watchの「常時周囲録音」機能が無期限延期 — 同意なき第三者の会話を捕捉できる仕様にプライバシー批判、ニューハンプシャー州司法省が調査開始</title>
+      <link>https://techfeed.io/entries/6b21c92401fd2761cd90c1c6?from=rss</link>
+      <description>12月15日、Joseph Coxが「Apple Delaying AI Listening Features on Apple Watch After Backlash」と題した記事を公開した。AppleがApple Watch向けのAI常時聴取機能「Live Rewind」と「Siri Recap」を無期限延期した背景には、周囲の第三者の同意なく会話を捕捉できる仕様への批判があり、ニューハンプシャー州司法省が審査を開始するという事態にまで発展している。Cox氏自身がコーヒーショップで実施したテストでは、自分が関与していない他人の会話が丸ごとAIのサマリーに出力されたことが確認されており、今回の延期はその報道が直接の引き金となった。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b21c92401fd2761cd90c1c6?from=rss</guid>
+      <pubDate>Tue, 15 Dec 2026 23:11:32 +0000</pubDate>
     </item>
     <item>
-      <title>KagglerのためのSRE入門</title>
-      <link>https://zenn.dev/pomcho555/articles/dda506eb3b45e6</link>
-      <description>Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材の行き来がありますが、SREやDevOps、インフラエンジニアといった基盤側のエンジニアが分析側の方と直接関わる機会は多くありません。そこで、両者の橋渡しのような役割になれればと思い、この記事を... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/pomcho555/articles/dda506eb3b45e6</guid>
-      <pubDate>Mon, 14 Dec 2026 12:41:45 +0000</pubDate>
+      <title>新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長</title>
+      <link>https://zenn.dev/wn_engineering/articles/860ac6c7c92239</link>
+      <description>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは！！今年、2026年にウェルスナビに新卒で入社したQAエンジニアの高良です！ 配属されてから10月頭までは、ウェルスナビのコアサービスや、おつりで資産運用を行う「マメタス」といった既存サービスのテスト実施やテスト設計を担当してきました。 そして、現在は新規プロダクトのQAリードをしています。 本記事ではそんな私が、この半年間でどのような学びと成長を得られたのかをご紹介します。 「コード書くの？テスターなの？QAってそもそも何？」 最初は役割がわからなさすぎる上に、これから何をやるのかも全く想像できず、大きな不安... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/wn_engineering/articles/860ac6c7c92239</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する</title>
-      <link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</link>
-      <description>アプリの画面を変えたとき、操作マニュアルのスクリーンショットを撮り直し、説明を書き直した経験はないでしょうか。 たとえば、設定画面の「保存」ボタンを「変更を保存」に改名し、画面の下から上へ移したとします。プログラムの変更は数行でも、マニュアルでは、そのボタンが写ったスクリーンショットをすべて撮り直して赤枠を描き直し、「保存を押すと」と書いた説明を探して直します。どこを直すかは、プログラムの差分を見ても分かりません。 この手間を後回しにすると、マニュアルは陳腐化していきます。画像には古いボタンが写ったまま、説明は名前の変わったボタンを指したままになり、読んだ人は画面の中で迷います。手作業の... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1</guid>
-      <pubDate>Sun, 13 Dec 2026 23:00:07 +0000</pubDate>
+      <title>「AIは疾患を治癒できる」——Anthropic CEOが語る医療AI、希少疾患の研究から臨床試験を数ヶ月から数日に短縮まで</title>
+      <link>https://techfeed.io/entries/6b21c8a901fd2761cd90c0f4?from=rss</link>
+      <description>12月14日、CBS Newsが「Anthropic's Amodei on how AI can help study and potentially cure disease」と題した記事を公開した。AnthropicのCEO Dario AmodeiがCBSの番組「60 Minutes」に出演し、AIを活用した医療研究・創薬への取り組みと展望を語った内容だ。Amodeiはインタビューの中で、「AIは疾患を治癒できる。AIは物質的な豊かさをもたらせる」と述べ、これが自身がAI分野に進んだ「原点の動機」だと語った。その言葉には、ビジネス上の目標だけでなく、個人的な経験に根ざした切実さがにじむ。彼が大学院に在学していた頃、父親が「現在であれば治癒可能な疾患」で亡くなった。当時利用できる治療法は限られていた。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b21c8a901fd2761cd90c0f4?from=rss</guid>
+      <pubDate>Tue, 15 Dec 2026 23:09:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方</title>
+      <link>https://zenn.dev/bun913/articles/9c90507338f432</link>
+      <description>こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 個人的に、最近は特に、テストだけにフォーカスするのではなく、信頼性やセキュリティ、コード品質といった広い意味で品質を捉えて、推進していける人になりたいと思っています。 そんな中で AI 時代の今、あえて ISTQB の試験をたくさん受けてみることにしました。今回はその1つとして、C... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/bun913/articles/9c90507338f432</guid>
+      <pubDate>Tue, 15 Dec 2026 09:51:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI駆動開発をチームで適用しきると、仕事の進め方ごと変わった。開発プロセスを再設計するチームハーネス</title>
+      <link>https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10</link>
+      <description>AIで開発は速くなると言われますが、個人の作業が速くなることと、プロジェクトが速くなることは別だと感じていました。 コードや文書を書く時間は減っても、会議、伝達、レビュー、進捗の管理、決定の記録はそのまま残ります。プロジェクト全体の工数や期間は、あまり変わりません。 品質を担保したまま、プロジェクトの運営そのものをAI駆動にして、生産性の向上、工数の削減、期間の短縮までやり切りたい。 AI駆動開発に取り組む多くの現場が、同じ課題を持っていると感じています。私もその一人でした。 以前の記事「自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス」では、自分... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10</guid>
+      <pubDate>Tue, 15 Dec 2026 06:35:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic CEOのAIリスク発言が3年で激変——MIT物理学者テグマークが「法的リスク管理による発言変化」と推測</title>
+      <link>https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss</link>
+      <description>12月15日、Ramish Zafarが「MIT Physicist Max Tegmark Says Dario Amodei's Softer AI Risk Estimates Reflect What His Lawyers Are Telling Him Not To Say &amp; Not The True Picture」と題した記事を公開した。MITのマックス・テグマーク教授が、AnthropicのDario AmodeiによるAIリスクの楽観的な発言は法律顧問の助言によるものであり、本人の真の見解を反映していないと推測したことを報じている。Amodeiがかつて「10〜25%」と見積もっていた文明規模の壊滅リスクが、今や「10%未満」へと下方修正されているとすれば、変わったのは評価なのか、それとも発言の自由度なのか。テグマークの問いかけは、AI企業の公的コミュニケーションと法的リスク管理の構造的緊張を鋭く照らし出す。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss</guid>
+      <pubDate>Tue, 15 Dec 2026 23:10:58 +0000</pubDate>
     </item>
     <item>
       <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
@@ -63,20 +77,6 @@
       <description>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの背景や実際にどのような作業をしたのかを紹介します。 元々rulesファイルであったりエージェントSKILLで、us... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/microcms/articles/b46c5028f73452</guid>
       <pubDate>Thu, 10 Dec 2026 07:27:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appleが2027年前半に4つのAIデバイスを連続投入へ — スマートグラス・カメラ付きAirPods・卓上ロボットなど「前例のない」製品ラッシュ、AIが間に合うかが鍵</title>
-      <link>https://techfeed.io/entries/6b20753e01fd2761cd9001c4?from=rss</link>
-      <description>12月14日、MacRumorsが「Apple Reportedly Plans Four AI Product Launches in Just a Few Months」と題した記事を公開した。Appleが2027年に4種類のAIデバイスを数ヶ月という短期間で連続投入する計画を持ち、同社自身が「前例のない」と認めるペースで新カテゴリに踏み込もうとしている。AIモデルの完成度と市場の受容性という二重の不確実性を抱えながらも、端末市場での主導権争いに打って出る姿勢が鮮明だ。Gurmanが伝える「前例のない」製品ラッシュ情報源はBloombergのMark Gurmanだ。Appleウォッチャーの中でも信頼性が高く評価されるジャーナリストであり、彼が最新の「Power On」ニュースレターで明かしたところによると、Appleは2027年前半から後半にかけて4つの新カテゴリデバイスを短期集中でリリースする計画を持っている。Gurman自身が「Appleにとって事実上前例のない」と表現したほど、これは異例のペースだ。同社はこれまで、新カテゴリの製品を慎重に時間をかけて投入してきた。それが一気 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b20753e01fd2761cd9001c4?from=rss</guid>
-      <pubDate>Mon, 14 Dec 2026 23:01:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた</title>
-      <link>https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</link>
-      <description>アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が URL の番号を書き換えるだけで、他人の宛先が見えてしまうアプリになっていた、という話です。 他人の住所が見えるので、これは情報漏洩にあたります。このアプリは、ログインしたかは確かめていたのに、「だれが、どのデータを見てよいか」は確かめていませんでした。この確かめを、認可と言います。🔐 情報漏洩の多くは、この認可の甘さから起きているのかも... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws</guid>
-      <pubDate>Sun, 13 Dec 2026 02:19:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:03:00 +0000</lastBuildDate>
+    <item>
+      <title>強化学習における報酬ハッキング監視のためのプローブ設計のニュアンスに関する実証的研究</title>
+      <link>https://arxiv.org/abs/2612.23605v1</link>
+      <description>研究では、特定の条件下では、近視眼的な報酬ポリシーを持つ LLM の強化学習に基づく微調整によって、LLM がハッキングに報酬を与えるように促される可能性があることが示されています。検出プローブは、不正な内部活性化ドリフトを認識するようにトレーニングすることができ、その後、トレーニング プロセスを利用するために使用できます。ただし、プローブはトレーニング 例から学習した内容に基づいてペナルティを適用するため、トレーニング ソースが強制に影響を与えます。MBPP-Honeypot 環境で、モデル ファミリー、プローブ タイプ、配置場所、トレーニング データセット、配置深度を組み合わせ、GRPO ベースの RL 微調整実験の包括的なスイートで、線形プローブと構造プローブの有効性を調べます。プローブは特定のデータセットでトレーニングされ、微調整中に静的なハッキング検出器ペナルティとして報酬ポリシーに適用されました。 144 回の試行のうち、ターゲット ポリシーの未調査タスク展開に適合したプローブを使用した 48 回の試行は、最終的なハッキング率が 9.1%～38.5% で 200 ステップに (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23605v1</guid>
+      <pubDate>Tue, 15 Dec 2026 02:40:09 +0000</pubDate>
+    </item>
   </channel>
 </rss>
