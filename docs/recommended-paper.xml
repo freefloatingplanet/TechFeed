@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:52:51 +0000</lastBuildDate>
     <item>
-      <title>強化学習における報酬ハッキング監視のためのプローブ設計のニュアンスに関する実証的研究</title>
-      <link>https://arxiv.org/abs/2612.23605v1</link>
-      <description>研究では、特定の条件下では、近視眼的な報酬ポリシーを持つ LLM の強化学習に基づく微調整によって、LLM がハッキングに報酬を与えるように促される可能性があることが示されています。検出プローブは、不正な内部活性化ドリフトを認識するようにトレーニングすることができ、その後、トレーニング プロセスを利用するために使用できます。ただし、プローブはトレーニング 例から学習した内容に基づいてペナルティを適用するため、トレーニング ソースが強制に影響を与えます。MBPP-Honeypot 環境で、モデル ファミリー、プローブ タイプ、配置場所、トレーニング データセット、配置深度を組み合わせ、GRPO ベースの RL 微調整実験の包括的なスイートで、線形プローブと構造プローブの有効性を調べます。プローブは特定のデータセットでトレーニングされ、微調整中に静的なハッキング検出器ペナルティとして報酬ポリシーに適用されました。 144 回の試行のうち、ターゲット ポリシーの未調査タスク展開に適合したプローブを使用した 48 回の試行は、最終的なハッキング率が 9.1%～38.5% で 200 ステップに (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23605v1</guid>
-      <pubDate>Tue, 15 Dec 2026 02:40:09 +0000</pubDate>
+      <title>視覚の再検討が必要な場合：地球観測のためのツール拡張型反復知覚</title>
+      <link>https://arxiv.org/abs/2612.24920v1</link>
+      <description>地球観測（EO）は、衛星画像や航空画像を用いて地球表面を監視し、インフラ、農業、気候変動といった重要なアプリケーションを支えています。政府や産業界がEOパイプラインを拡張するにつれ、信頼性の高い自動化が不可欠となっています。しかし、現在のビジョン言語モデルは粗粒度の認識に限定されており、運用上の意思決定に必要な精密な多段階推論を実行するのに苦労しています。GeoBench-VLMなどのベンチマークに関する最近の評価では、この欠点が浮き彫りになっています。最先端のモデルでさえ精度が低く、物体の計数、作物の分類、植生の健康状態の評価など、精密な数値推論とドメイン固有の知識を必要とするタスクで苦戦することがよくあります。これらの制限は、適応的な分析やエラー修正を妨げる、静的でモノリシックな推論パイプラインに起因しています。これらの制限に対処するため、GPT-5-miniのツール機能を組み合わせることでこれらの制約を克服するように設計された自律型エージェントフレームワークであるGeoScout-Agentを紹介します。 LangChain を基盤とするシステムは、コード実行、プログレッシブズー (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24920v1</guid>
+      <pubDate>Tue, 15 Dec 2026 17:20:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

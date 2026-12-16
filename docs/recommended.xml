@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:02:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:52:44 +0000</lastBuildDate>
     <item>
       <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
       <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
       <description>この記事はカウシェ Advent Calendar 2026の13日目の記事です。 カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてくれます。 人の工数：1回あたり30分以下（体感では10分ほど） リードタイム：AIが自動で実行して、3〜4時間ほど 自動化... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/kauche/articles/8bf74bb1e73085</guid>
       <pubDate>Sun, 13 Dec 2026 10:28:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ</title>
+      <link>https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/</link>
+      <description>こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
+      <guid isPermaLink="true">https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:47:38 +0000</pubDate>
     </item>
     <item>
       <title>プレゼンテーションの自己紹介に意図を持たせる</title>
@@ -37,11 +44,18 @@
       <pubDate>Tue, 15 Dec 2026 23:11:32 +0000</pubDate>
     </item>
     <item>
-      <title>新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長</title>
-      <link>https://zenn.dev/wn_engineering/articles/860ac6c7c92239</link>
-      <description>この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは！！今年、2026年にウェルスナビに新卒で入社したQAエンジニアの高良です！ 配属されてから10月頭までは、ウェルスナビのコアサービスや、おつりで資産運用を行う「マメタス」といった既存サービスのテスト実施やテスト設計を担当してきました。 そして、現在は新規プロダクトのQAリードをしています。 本記事ではそんな私が、この半年間でどのような学びと成長を得られたのかをご紹介します。 「コード書くの？テスターなの？QAってそもそも何？」 最初は役割がわからなさすぎる上に、これから何をやるのかも全く想像できず、大きな不安... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/wn_engineering/articles/860ac6c7c92239</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:06 +0000</pubDate>
+      <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
+      <link>https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday</link>
+      <description>こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかったのだが、今年は春先から始まったプロジェクトを回すには心が慌ただしすぎて、セルフマネジメントなんてことを考える余裕はなかったのだ。 しかし時は流れ先日そのプロジェクトも終わった。忙しさも落ち着き、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday</guid>
+      <pubDate>Wed, 16 Dec 2026 01:19:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIで仕事は速くなったのに、なぜ私たちは疲れるのか</title>
+      <link>https://zenn.dev/mkj/articles/f7dd45ec09a336</link>
+      <description>こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考えていました。 関連する調査を見ると、こうした違和感は、私だけのものでもなさそうでした。BCGの「AI at Work 2026」では、日常的なAI利用者の3分の2超が仕事への満足度の向上を報告... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mkj/articles/f7dd45ec09a336</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:08 +0000</pubDate>
     </item>
     <item>
       <title>「AIは疾患を治癒できる」——Anthropic CEOが語る医療AI、希少疾患の研究から臨床試験を数ヶ月から数日に短縮まで</title>
@@ -51,18 +65,11 @@
       <pubDate>Tue, 15 Dec 2026 23:09:29 +0000</pubDate>
     </item>
     <item>
-      <title>衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方</title>
-      <link>https://zenn.dev/bun913/articles/9c90507338f432</link>
-      <description>こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 個人的に、最近は特に、テストだけにフォーカスするのではなく、信頼性やセキュリティ、コード品質といった広い意味で品質を捉えて、推進していける人になりたいと思っています。 そんな中で AI 時代の今、あえて ISTQB の試験をたくさん受けてみることにしました。今回はその1つとして、C... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/bun913/articles/9c90507338f432</guid>
-      <pubDate>Tue, 15 Dec 2026 09:51:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI駆動開発をチームで適用しきると、仕事の進め方ごと変わった。開発プロセスを再設計するチームハーネス</title>
-      <link>https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10</link>
-      <description>AIで開発は速くなると言われますが、個人の作業が速くなることと、プロジェクトが速くなることは別だと感じていました。 コードや文書を書く時間は減っても、会議、伝達、レビュー、進捗の管理、決定の記録はそのまま残ります。プロジェクト全体の工数や期間は、あまり変わりません。 品質を担保したまま、プロジェクトの運営そのものをAI駆動にして、生産性の向上、工数の削減、期間の短縮までやり切りたい。 AI駆動開発に取り組む多くの現場が、同じ課題を持っていると感じています。私もその一人でした。 以前の記事「自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス」では、自分... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10</guid>
-      <pubDate>Tue, 15 Dec 2026 06:35:50 +0000</pubDate>
+      <title>決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話</title>
+      <link>https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a</link>
+      <description>この記事は、MOSH Advent Calendar 2026 の16日目の記事です。 はじめまして！MOSHのPaymentチームでエンジニアをしている中村です。 今年の後半は、主に決済画面のリニューアルに取り組んでいました。 MOSHでサービスを購入する際の商品ページから、購入情報の入力、確認、決済完了までの一連の画面を、既存のフロントエンドから新しい構成に移行するプロジェクトです。 MOSHのビジネスモデル上、決済は売上に直結する部分でもあるので、個人的にはなかなか緊張感のあるプロジェクトでした。 さて、せっかくのアドベントカレンダーなので、今年どれくらいAIを使って開発していたの... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a</guid>
+      <pubDate>Tue, 15 Dec 2026 15:38:50 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic CEOのAIリスク発言が3年で激変——MIT物理学者テグマークが「法的リスク管理による発言変化」と推測</title>
@@ -70,13 +77,6 @@
       <description>12月15日、Ramish Zafarが「MIT Physicist Max Tegmark Says Dario Amodei's Softer AI Risk Estimates Reflect What His Lawyers Are Telling Him Not To Say &amp; Not The True Picture」と題した記事を公開した。MITのマックス・テグマーク教授が、AnthropicのDario AmodeiによるAIリスクの楽観的な発言は法律顧問の助言によるものであり、本人の真の見解を反映していないと推測したことを報じている。Amodeiがかつて「10〜25%」と見積もっていた文明規模の壊滅リスクが、今や「10%未満」へと下方修正されているとすれば、変わったのは評価なのか、それとも発言の自由度なのか。テグマークの問いかけは、AI企業の公的コミュニケーションと法的リスク管理の構造的緊張を鋭く照らし出す。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
       <guid isPermaLink="true">https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss</guid>
       <pubDate>Tue, 15 Dec 2026 23:10:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>人類とAIにuseEffectは早すぎたのでLintで禁止した</title>
-      <link>https://zenn.dev/microcms/articles/b46c5028f73452</link>
-      <description>弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの背景や実際にどのような作業をしたのかを紹介します。 元々rulesファイルであったりエージェントSKILLで、us... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/microcms/articles/b46c5028f73452</guid>
-      <pubDate>Thu, 10 Dec 2026 07:27:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

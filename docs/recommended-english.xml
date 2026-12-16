@@ -7,20 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:52:45 +0000</lastBuildDate>
     <item>
-      <title>2027年の宇宙と宇宙産業に対する脅威</title>
-      <link>https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</link>
-      <description>今回のエピソードでは、SpaceNewsのジェフ・ファウストが、SpaceNewsの年次アイコン賞授賞式で、True AnomalyのCEOであるイーブン・ロジャース氏とKatalyst SpaceのCEOであるゴンヒ・リー氏にインタビューします。2人の[…] 投稿「2027年の宇宙と宇宙産業への脅威」はSpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
-      <guid isPermaLink="true">https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</guid>
-      <pubDate>Thu, 03 Dec 2026 16:44:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cimarron社、AURORA Resilient SpaceミドルウェアにAdaCore社のSPARK Proを採用</title>
-      <link>https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</link>
-      <description>Ada言語の形式的に検証可能なサブセットであるSPARKは、Cimarron社によって、同社の軌道上耐障害性アプリケーション向け高度統合ランタイム製品AURORAの制御に重要なコアとして採用されました。 […] 投稿「Cimarron社、AURORA耐障害性宇宙ミドルウェアにAdaCore社のSPARK Proを選択」はSpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
-      <guid isPermaLink="true">https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:19:00 +0000</pubDate>
+      <title>空間状況認識におけるギャップの発見</title>
+      <link>https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</link>
+      <description>今回のエピソードでは、SpaceNewsのマイク・グルスがLook Up SpaceのCEOであるミシェル・フリードリングと対談します。フリードリングは、宇宙監視データの需要、脅威と[…]の違いについて説明します。投稿「宇宙状況認識のギャップを見つける」はSpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
+      <guid isPermaLink="true">https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:01:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

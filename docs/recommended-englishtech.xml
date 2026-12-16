@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:52:52 +0000</lastBuildDate>
     <item>
-      <title>KinferenceがKubernetesにポリシー主導型の推論制御機能を追加</title>
-      <link>https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>Linkerdサービスメッシュの開発元であるBuoyant社は、Kubernetes向けのオープンソース推論制御プレーンであるKinferenceの一般提供開始を発表しました。このプロジェクト（発音は「ケイ・インファレンス」）は、vLLM推論エンジン上に構築され、自己ホスト型推論にルーティング、ロードバランシング、ポリシー駆動型制御機能を追加します。執筆：Matt Saunders (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+      <title>Javaニュースまとめ：Yupiik BundleBee、Kotlin用ADK、Spring Tools、Azul Payara、JBang、Hibernate</title>
+      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>2026年12月7日付けの今週のJavaニュースまとめでは、以下のニュースを取り上げています。TornadoVM AI ConnectorとSpring AI Agentの新しいユーティリティ、Yupiik BundleBee 2.0とADK for Kotlin 2.0のGAリリース、TornadoVM、Spring Tools、JBang、Yupiik Fusionのポイントリリース、Hibernate 8.0の第3リリース候補、Azul Payaraの2026年12月版、そしてJakarta EE 12の最新アップデート。執筆：Michael Redlich (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
