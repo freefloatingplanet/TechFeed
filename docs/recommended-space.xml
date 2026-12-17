@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:52:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:39:22 +0000</lastBuildDate>
     <item>
       <title>中国CAS Space、「力箭1号（Kinetica 1）」2回目の洋上打ち上げに成功</title>
       <link>https://sorae.info/ssn/20261216-kinetica-1-y16.html</link>
       <description>中国の商業宇宙企業CAS Space（中科宇航）は日本時間2026年12月16日、山東省日照市付近の海上から「力箭1号（Kinetica 1）」ロケットを打ち上げ、「泰景6号」「中国移動03星」の2機の衛星を所定の軌道へ… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/ssn/20261216-kinetica-1-y16.html</guid>
       <pubDate>Wed, 16 Dec 2026 07:46:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
+      <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
+      <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
+      <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ロシアの「アンガラ1.2」、実用型で8回目の打ち上げ　軍事衛星を軌道投入</title>
@@ -70,13 +77,6 @@
       <description>衛星データプラットフォーム「Tellus」を展開するTellus Globalは、さくらインターネット傘下の株式会社Tellusから経営陣によるMBOに伴って事業を承継し、総額9億円超の資金調達を完了したと発表。本MBOのキーマンである2人のキャリアと思いを伺いました。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47588/</guid>
       <pubDate>Thu, 10 Dec 2026 23:00:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>火星衛星探査機「MMX」のカメラ「OROCHI」がファーストライト　すばるや天王星などを撮影</title>
-      <link>https://sorae.info/space/20261211-mmx-orochi.html</link>
-      <description>JAXA（宇宙航空研究開発機構）は2026年12月9日付で、火星衛星探査機「MMX」に搭載されている広角分光カメラ「OROCHI（オロチ）」の初期性能確認が完了し、正常に動作していることを確認したと発表しました。あわせて… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261211-mmx-orochi.html</guid>
-      <pubDate>Fri, 11 Dec 2026 02:26:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

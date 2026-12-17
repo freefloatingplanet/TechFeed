@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:52:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:39:27 +0000</lastBuildDate>
     <item>
-      <title>Javaニュースまとめ：Yupiik BundleBee、Kotlin用ADK、Spring Tools、Azul Payara、JBang、Hibernate</title>
-      <link>https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>2026年12月7日付けの今週のJavaニュースまとめでは、以下のニュースを取り上げています。TornadoVM AI ConnectorとSpring AI Agentの新しいユーティリティ、Yupiik BundleBee 2.0とADK for Kotlin 2.0のGAリリース、TornadoVM、Spring Tools、JBang、Yupiik Fusionのポイントリリース、Hibernate 8.0の第3リリース候補、Azul Payaraの2026年12月版、そしてJakarta EE 12の最新アップデート。執筆：Michael Redlich (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+      <title>AD FS SAML SSO の設定方法: 証明書利用者信頼、クレームルール、メタデータ</title>
+      <link>https://workos.com/blog/adfs-saml-sso-setup</link>
+      <description>SAML SSO接続の背後にあるAD FSコンソールの動作を段階的に解説し、後々サインイン失敗の原因となるクレームとメタデータの詳細についても説明します。 (source: WorkOS Blog)</description>
+      <guid isPermaLink="true">https://workos.com/blog/adfs-saml-sso-setup</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

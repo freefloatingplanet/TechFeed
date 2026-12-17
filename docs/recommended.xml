@@ -7,41 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:52:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:39:19 +0000</lastBuildDate>
     <item>
-      <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
-      <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
-      <description>この記事はカウシェ Advent Calendar 2026の13日目の記事です。 カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてくれます。 人の工数：1回あたり30分以下（体感では10分ほど） リードタイム：AIが自動で実行して、3〜4時間ほど 自動化... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kauche/articles/8bf74bb1e73085</guid>
-      <pubDate>Sun, 13 Dec 2026 10:28:48 +0000</pubDate>
+      <title>今年計算機に使った費用が100万円くらいになってしまった話</title>
+      <link>https://zenn.dev/fufufukakaka/articles/1a58f70c776555</link>
+      <description>この記事は Kaggle Advent Calendar 2026(その2) の 17 日目の記事です。 RunPod は GPU pod よりも CPU pod の方が高い GPUマシンは計画的に はるか昔に Kaggle に登録して、Talking Data で初メダル(銅)を取ったあと、仕事が〜などで言い訳して全然稼働しないまましばらく経っておりました。 なのですが、同じ会社にいる人たちがめっちゃコンペ強いぞ、ということでそれに触発されて 2025 年の atmaCup から復帰しました。 エージェント時代ということで、他のことをしながらでもコンペを継続できる時代が来たことに感動し... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/fufufukakaka/articles/1a58f70c776555</guid>
+      <pubDate>Wed, 16 Dec 2026 20:22:47 +0000</pubDate>
     </item>
     <item>
-      <title>職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ</title>
-      <link>https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/</link>
-      <description>こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:47:38 +0000</pubDate>
+      <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
+      <link>https://zenn.dev/bocek/articles/037e2b8c79b53c</link>
+      <description>この記事は 株式会社Bocek Advent Calendar 2026 の17日目の記事です。 僕は平成13年、西暦でいうと2001年生まれです。最近はClaude・Codexに任せきりで、自分でコードを書くことすら減りました。そんな中でふと、僕が赤ちゃんだった頃のエンジニアはどうやってWebサービスを作っていたんだろう、と気になりました。 そこで、2001年ごろの技術だけでChatGPTを作ってみることにしました。しかも今回は当時のLinuxを仮想マシンに入れて、当時のApacheとPerlで動かし、当時のブラウザで表示しています。 同世代の人には当時の様子を知るきっかけに、当時を知... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/bocek/articles/037e2b8c79b53c</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>プレゼンテーションの自己紹介に意図を持たせる</title>
-      <link>https://zenn.dev/knowledgework/articles/cdca056bf193c0</link>
-      <description>こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に沿う場合でも「なぜそうするのか」の目的を意識することは重要です。場合によっては、典型的なパターン以外の構成にしたほうが効果的なこともあります。 私の最近の発表では、プレゼンテーションの内容に応じ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/knowledgework/articles/cdca056bf193c0</guid>
-      <pubDate>Tue, 15 Dec 2026 03:00:09 +0000</pubDate>
+      <title>会議の終了5分前に光るランプをRaspberry Piで作った</title>
+      <link>https://zenn.dev/safie_inc/articles/ddf42729b63629</link>
+      <description>この記事はセーフィー テックブログ Advent Calendar 2026 17日目の記事です。 初めまして。26年度に新卒入社し、現在はデバイス開発部に所属している吉田です。 今年度の新卒研修のチーム開発で会議の終わりが近づくと赤く光るランプを作りました。この記事ではその構成と実装、ハードウェアまわりで試行錯誤したことを紹介します。 会議室が連続で予約されていると、前の会議が少し延びるだけで次の会議の開始が遅れますよね。 実際に社内でアンケートを取り、議論に集中して終了時刻を過ぎた経験があると答えた人は18人中9人でした。 一方で次の予約者が待っていると分かれば自分から切り上げると答... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/safie_inc/articles/ddf42729b63629</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
-      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
-      <description>この記事は TimeTree Advent Calendar 2026 の 14 日目の記事です 🎅 🌲 TimeTree に入社してもうすぐ 1 年になるバックエンドエンジニアの Merino（yana-gi）です。TimeTree はニックネーム文化があり、社内では Merino という名前で呼ばれています。 今回は誰もいない週末に CI が LLM を呼び続け、月曜の朝には 15 万円が溶けていた話をします。 まだ頭が仕事モードになりきっていない、月曜の朝に同僚から Slack で自分宛てのメンションが来ました。 開発用の Google Cloud プロジェクトで、自分が開発してい... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Apple Watchの「常時周囲録音」機能が無期限延期 — 同意なき第三者の会話を捕捉できる仕様にプライバシー批判、ニューハンプシャー州司法省が調査開始</title>
-      <link>https://techfeed.io/entries/6b21c92401fd2761cd90c1c6?from=rss</link>
-      <description>12月15日、Joseph Coxが「Apple Delaying AI Listening Features on Apple Watch After Backlash」と題した記事を公開した。AppleがApple Watch向けのAI常時聴取機能「Live Rewind」と「Siri Recap」を無期限延期した背景には、周囲の第三者の同意なく会話を捕捉できる仕様への批判があり、ニューハンプシャー州司法省が審査を開始するという事態にまで発展している。Cox氏自身がコーヒーショップで実施したテストでは、自分が関与していない他人の会話が丸ごとAIのサマリーに出力されたことが確認されており、今回の延期はその報道が直接の引き金となった。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b21c92401fd2761cd90c1c6?from=rss</guid>
-      <pubDate>Tue, 15 Dec 2026 23:11:32 +0000</pubDate>
+      <title>自分の認知特性にあったアウトプットを探求する</title>
+      <link>https://zenn.dev/moshjp/articles/b6963d76f3b190</link>
+      <description>技術部プロダクティビティチームの遠藤(@ut61z)です。 この記事は MOSH Advent Calendar 2026 17日目の記事です。 生成AIの進化に伴い、開発スピードは加速し、PRの量は爆発的に増加し、自社のプロダクトやシステムはどんどんアップデートされ、サイバー攻撃も激化し、AIエージェントの進化自体にも追従する必要があり、新しい規格やサービスがバンバン登場するのでキャッチアップを迫られと、あらゆるシーンで大量のアウトプットを高速で捌いていかなければ人間がボトルネックになる、という事態に多くの人が直面しているのではないでしょうか。 私は直面しています。 従来であれば、それ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/b6963d76f3b190</guid>
+      <pubDate>Thu, 17 Dec 2026 01:48:48 +0000</pubDate>
     </item>
     <item>
       <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
@@ -51,32 +44,39 @@
       <pubDate>Wed, 16 Dec 2026 01:19:45 +0000</pubDate>
     </item>
     <item>
-      <title>AIで仕事は速くなったのに、なぜ私たちは疲れるのか</title>
-      <link>https://zenn.dev/mkj/articles/f7dd45ec09a336</link>
-      <description>こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考えていました。 関連する調査を見ると、こうした違和感は、私だけのものでもなさそうでした。BCGの「AI at Work 2026」では、日常的なAI利用者の3分の2超が仕事への満足度の向上を報告... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/mkj/articles/f7dd45ec09a336</guid>
-      <pubDate>Tue, 15 Dec 2026 15:00:08 +0000</pubDate>
+      <title>GitHub の新機能 PR artifacts を色々試してみた</title>
+      <link>https://zenn.dev/peoplex_blog/articles/github-pr-artifacts</link>
+      <description>PeopleX でプロダクト開発をしている Aki です🚀 GitHub の PR に、Markdown や HTML のページを添付できるようになりました。添付したページは PR の Artifacts タブにまとまって表示され、レビュアーに見せられます。2026年12月15日に公開プレビューとして始まりました。 私は普段、見た目を変える PR では本文にビフォーアフターのスクショを貼っています。今回、仕事の PR でビフォーアフターをスライダーで見比べられる HTML を作って Artifacts タブに載せてみたところ、本文に画像を並べるより見比べやすくなりました。 ほかにどんな使... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/peoplex_blog/articles/github-pr-artifacts</guid>
+      <pubDate>Thu, 17 Dec 2026 01:54:45 +0000</pubDate>
     </item>
     <item>
-      <title>「AIは疾患を治癒できる」——Anthropic CEOが語る医療AI、希少疾患の研究から臨床試験を数ヶ月から数日に短縮まで</title>
-      <link>https://techfeed.io/entries/6b21c8a901fd2761cd90c0f4?from=rss</link>
-      <description>12月14日、CBS Newsが「Anthropic's Amodei on how AI can help study and potentially cure disease」と題した記事を公開した。AnthropicのCEO Dario AmodeiがCBSの番組「60 Minutes」に出演し、AIを活用した医療研究・創薬への取り組みと展望を語った内容だ。Amodeiはインタビューの中で、「AIは疾患を治癒できる。AIは物質的な豊かさをもたらせる」と述べ、これが自身がAI分野に進んだ「原点の動機」だと語った。その言葉には、ビジネス上の目標だけでなく、個人的な経験に根ざした切実さがにじむ。彼が大学院に在学していた頃、父親が「現在であれば治癒可能な疾患」で亡くなった。当時利用できる治療法は限られていた。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b21c8a901fd2761cd90c0f4?from=rss</guid>
-      <pubDate>Tue, 15 Dec 2026 23:09:29 +0000</pubDate>
+      <title>自作RDBで学ぶストレージ管理</title>
+      <link>https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</link>
+      <description>スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思います。 SimpleDBでは、ファイルのどこからデータを読み込むのかを以下のように計算しています。 ファイル内の開始位置 = ブロック番号 × ブロックサイズ ここでのブロックは、DBMSがファイ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management</guid>
+      <pubDate>Thu, 17 Dec 2026 05:18:08 +0000</pubDate>
     </item>
     <item>
-      <title>決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話</title>
-      <link>https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a</link>
-      <description>この記事は、MOSH Advent Calendar 2026 の16日目の記事です。 はじめまして！MOSHのPaymentチームでエンジニアをしている中村です。 今年の後半は、主に決済画面のリニューアルに取り組んでいました。 MOSHでサービスを購入する際の商品ページから、購入情報の入力、確認、決済完了までの一連の画面を、既存のフロントエンドから新しい構成に移行するプロジェクトです。 MOSHのビジネスモデル上、決済は売上に直結する部分でもあるので、個人的にはなかなか緊張感のあるプロジェクトでした。 さて、せっかくのアドベントカレンダーなので、今年どれくらいAIを使って開発していたの... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a</guid>
-      <pubDate>Tue, 15 Dec 2026 15:38:50 +0000</pubDate>
+      <title>【前編】なんとなくAWS”をやめた。Google Cloud全面移行の手順と、マネージドで組む基幹システム</title>
+      <link>https://techfeed.io/entries/6b234a5901fd2761cd91a815?from=rss</link>
+      <description>創業から約10年使ってきたAWSを離れ、Google Cloudへ全面移行する。株式会社Hajimariは、この移行を人の手で進めた。どの順番で、何に気をつけて移したのか。移行後のシステムでは、何をマネージドサービスに任せたのか。2026年12月4日のイベントで、同社の奥琉之介さんが語った。10年間の「なんとなくAWS」奥: 2015年の創業から、ずっとAWSを使ってきました。当時は多分、クラウドといえばAWS一択だったと思います。その後も、他のクラウドと比較検討することは特にありませんでした。クラウドは、あくまでサービスをデプロイするためのツール。そういう認識で、技術の中でもプライオリティは低かったんです。いわば「なんとなくAWSを使っている」状態でした。転機は2024年の末ごろです。新しく着任したCTOの岡田が、クラウド基盤をゼロから選び直すと決めました。背景には、コスト、データ、開発の時間、権限という4つの課題がありました。![移行のきっかけになった4つの課題][image2]移行のきっかけになった4つの課題なかでも事業にとって最もきつかったのが、データの分散だった。プロダクトご (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b234a5901fd2761cd91a815?from=rss</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic CEOのAIリスク発言が3年で激変——MIT物理学者テグマークが「法的リスク管理による発言変化」と推測</title>
-      <link>https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss</link>
-      <description>12月15日、Ramish Zafarが「MIT Physicist Max Tegmark Says Dario Amodei's Softer AI Risk Estimates Reflect What His Lawyers Are Telling Him Not To Say &amp; Not The True Picture」と題した記事を公開した。MITのマックス・テグマーク教授が、AnthropicのDario AmodeiによるAIリスクの楽観的な発言は法律顧問の助言によるものであり、本人の真の見解を反映していないと推測したことを報じている。Amodeiがかつて「10〜25%」と見積もっていた文明規模の壊滅リスクが、今や「10%未満」へと下方修正されているとすれば、変わったのは評価なのか、それとも発言の自由度なのか。テグマークの問いかけは、AI企業の公的コミュニケーションと法的リスク管理の構造的緊張を鋭く照らし出す。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss</guid>
-      <pubDate>Tue, 15 Dec 2026 23:10:58 +0000</pubDate>
+      <title>私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方</title>
+      <link>https://zenn.dev/counterworks/articles/boundboundbound</link>
+      <description>※この記事は「COUNTER WORKS Advent Calendar 2026」の16日目の記事です。 今回は私の番なんですが、正直、AI まわりの技術記事はもう山ほどあるし、何なら AI に直接聞いたほうが早いまであるので、技術ブログに何を残そうか色々迷いながら書いています。 最初は、Claude Code を何本も並べて動かすための自作ターミナルの話を書こうとしたんですが、こんなの無限に作っている人がいるのでやめました。 じゃあ自分にしか書けないことって何だろうと、いろいろ思い出していて、たどり着いたのがキッズプログラミング教室の話です。 少し前まで、副業というかバイトのような形... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/counterworks/articles/boundboundbound</guid>
+      <pubDate>Wed, 16 Dec 2026 02:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>【後編】大規模クラウド移行をAIに任せるハーネス設計とは</title>
+      <link>https://techfeed.io/entries/6b239b15423e16d951b6fb8e?from=rss</link>
+      <description>大規模なクラウド移行を、AIエージェントに任せる。指示はひと言で済んでも、丸投げではうまくいかない。AIは長い作業の途中で情報を失い、実態とずれたコメントに惑わされ、コードの呼び出し関係を見失うことがある。2026年12月4日のイベントで、Google CloudのGossyさんが、つまずきやすい点とその越え方を語った。ハーネス：AIモデルの外側に用意する、手順・根拠・検証などの枠組み移行ハーネスのデモと、実際の事例Gossy: 先ほど、実際に作成した移行ハーネスを動かすサンプルのデモをご覧いただきました。デモ動画の作成にもAIを使っていますが、ハーネスは実際に動作します。インフラの層だけでなく、アプリケーションコードへの修正パッチの生成まで行います。ただし、AIは非常に速いペースで進化しているため、今日の話はあくまで現時点のものとして聞いてください。1年前のベストプラクティスが、今ではアンチパターンになることもあると考えています。事例を紹介すると、私がお手伝いしたとある企業様が、このハーネスを使ってGoogle Cloudへ移行されたのですが、少人数、短期間で終えられたのが非常に印象 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b239b15423e16d951b6fb8e?from=rss</guid>
+      <pubDate>Thu, 17 Dec 2026 08:39:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

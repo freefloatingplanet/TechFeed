@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:52:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:39:20 +0000</lastBuildDate>
     <item>
-      <title>空間状況認識におけるギャップの発見</title>
-      <link>https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</link>
-      <description>今回のエピソードでは、SpaceNewsのマイク・グルスがLook Up SpaceのCEOであるミシェル・フリードリングと対談します。フリードリングは、宇宙監視データの需要、脅威と[…]の違いについて説明します。投稿「宇宙状況認識のギャップを見つける」はSpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
-      <guid isPermaLink="true">https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:01:26 +0000</pubDate>
+      <title>MVPCU：革新的な集中型電源調整ユニット</title>
+      <link>https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/</link>
+      <description>低コストで適応性の高いSmallGEO衛星から、大規模なBigGEO通信プラットフォーム、マルチ軌道コンステレーション、複雑な科学観測所まで、あらゆる衛星プラットフォームをサポートするように設計されたMVPCUは、[…]を確立します。投稿MVPCU：ゲームチェンジャーとなる集中型電力調整ユニットは、SpaceNewsに最初に掲載されました。 (source: SpaceNews)</description>
+      <guid isPermaLink="true">https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:02:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
