@@ -7,41 +7,48 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:39:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:15:15 +0000</lastBuildDate>
     <item>
-      <title>今年計算機に使った費用が100万円くらいになってしまった話</title>
-      <link>https://zenn.dev/fufufukakaka/articles/1a58f70c776555</link>
-      <description>この記事は Kaggle Advent Calendar 2026(その2) の 17 日目の記事です。 RunPod は GPU pod よりも CPU pod の方が高い GPUマシンは計画的に はるか昔に Kaggle に登録して、Talking Data で初メダル(銅)を取ったあと、仕事が〜などで言い訳して全然稼働しないまましばらく経っておりました。 なのですが、同じ会社にいる人たちがめっちゃコンペ強いぞ、ということでそれに触発されて 2025 年の atmaCup から復帰しました。 エージェント時代ということで、他のことをしながらでもコンペを継続できる時代が来たことに感動し... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/fufufukakaka/articles/1a58f70c776555</guid>
-      <pubDate>Wed, 16 Dec 2026 20:22:47 +0000</pubDate>
+      <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
+      <link>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</link>
+      <description>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministratorAccess の許可セットを割り当てられているとします。 ~/.aws/config は以下のように記載することでしょう。 そして、読み取り専用で調査を行いたい場合には hoge-prod-... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</guid>
+      <pubDate>Mon, 14 Dec 2026 00:30:05 +0000</pubDate>
     </item>
     <item>
-      <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
-      <link>https://zenn.dev/bocek/articles/037e2b8c79b53c</link>
-      <description>この記事は 株式会社Bocek Advent Calendar 2026 の17日目の記事です。 僕は平成13年、西暦でいうと2001年生まれです。最近はClaude・Codexに任せきりで、自分でコードを書くことすら減りました。そんな中でふと、僕が赤ちゃんだった頃のエンジニアはどうやってWebサービスを作っていたんだろう、と気になりました。 そこで、2001年ごろの技術だけでChatGPTを作ってみることにしました。しかも今回は当時のLinuxを仮想マシンに入れて、当時のApacheとPerlで動かし、当時のブラウザで表示しています。 同世代の人には当時の様子を知るきっかけに、当時を知... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/bocek/articles/037e2b8c79b53c</guid>
-      <pubDate>Wed, 16 Dec 2026 23:00:07 +0000</pubDate>
+      <title>WebSocketのマスキングが必要な理由</title>
+      <link>https://zenn.dev/chikina/articles/websocket-masking</link>
+      <description>WebSocketを勉強していて、クライアントからサーバーに送るデータはマスキングする必要があると知りました。 RFC 6455の5.1節を読んでみると、MUSTと書いてあってちょっと驚きました。 しかも、TLSを使っていてもマスキングは必須だそうです。 マスキングって何のためにするんでしょうか？ 5.1節から参照されている10.3節を読んでみると、途中のプロキシがWebSocketで送ったメッセージをHTTPリクエストだと勘違いするという話が出てきました。 その結果、サーバーからの返事を別のサイトのレスポンスとしてキャッシュしてしまうそうです。 WebSocketで通信しているのに、ど... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/chikina/articles/websocket-masking</guid>
+      <pubDate>Fri, 18 Dec 2026 02:08:03 +0000</pubDate>
     </item>
     <item>
-      <title>会議の終了5分前に光るランプをRaspberry Piで作った</title>
-      <link>https://zenn.dev/safie_inc/articles/ddf42729b63629</link>
-      <description>この記事はセーフィー テックブログ Advent Calendar 2026 17日目の記事です。 初めまして。26年度に新卒入社し、現在はデバイス開発部に所属している吉田です。 今年度の新卒研修のチーム開発で会議の終わりが近づくと赤く光るランプを作りました。この記事ではその構成と実装、ハードウェアまわりで試行錯誤したことを紹介します。 会議室が連続で予約されていると、前の会議が少し延びるだけで次の会議の開始が遅れますよね。 実際に社内でアンケートを取り、議論に集中して終了時刻を過ぎた経験があると答えた人は18人中9人でした。 一方で次の予約者が待っていると分かれば自分から切り上げると答... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/safie_inc/articles/ddf42729b63629</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:06 +0000</pubDate>
+      <title>今年使ったGo周りの技術スタック</title>
+      <link>https://zenn.dev/aqyuki/articles/2026-go-tech-stack</link>
+      <description>この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物として楽しんでください。 Go TypeScript Rust 多分去年もこんな感じだった気がしますが、一番よく書いたのはGo、次点でTypeScript、その次ぐらいにRustを書いていましたね。... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/aqyuki/articles/2026-go-tech-stack</guid>
+      <pubDate>Thu, 17 Dec 2026 01:01:59 +0000</pubDate>
     </item>
     <item>
-      <title>自分の認知特性にあったアウトプットを探求する</title>
-      <link>https://zenn.dev/moshjp/articles/b6963d76f3b190</link>
-      <description>技術部プロダクティビティチームの遠藤(@ut61z)です。 この記事は MOSH Advent Calendar 2026 17日目の記事です。 生成AIの進化に伴い、開発スピードは加速し、PRの量は爆発的に増加し、自社のプロダクトやシステムはどんどんアップデートされ、サイバー攻撃も激化し、AIエージェントの進化自体にも追従する必要があり、新しい規格やサービスがバンバン登場するのでキャッチアップを迫られと、あらゆるシーンで大量のアウトプットを高速で捌いていかなければ人間がボトルネックになる、という事態に多くの人が直面しているのではないでしょうか。 私は直面しています。 従来であれば、それ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/b6963d76f3b190</guid>
-      <pubDate>Thu, 17 Dec 2026 01:48:48 +0000</pubDate>
+      <title>ローカルLLMのコーディングエージェントを試してみた</title>
+      <link>https://zenn.dev/mediba/articles/bda41840a0f52f</link>
+      <description>この記事は、mediba Advent Calendar 2026 の18日目の記事です。 この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデルが出たので、ローカルLLMも試せるようメモリを多めにして購入しました。 この記事では、ローカルLLMを使ったコーディングエージェントがどこまで実用的に使えるのか、普段自分が使っているクラウドのエ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mediba/articles/bda41840a0f52f</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊</title>
-      <link>https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday</link>
-      <description>こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかったのだが、今年は春先から始まったプロジェクトを回すには心が慌ただしすぎて、セルフマネジメントなんてことを考える余裕はなかったのだ。 しかし時は流れ先日そのプロジェクトも終わった。忙しさも落ち着き、... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday</guid>
-      <pubDate>Wed, 16 Dec 2026 01:19:45 +0000</pubDate>
+      <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
+      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
+      <description>この記事は TimeTree Advent Calendar 2026 の 14 日目の記事です 🎅 🌲 TimeTree に入社してもうすぐ 1 年になるバックエンドエンジニアの Merino（yana-gi）です。TimeTree はニックネーム文化があり、社内では Merino という名前で呼ばれています。 今回は誰もいない週末に CI が LLM を呼び続け、月曜の朝には 15 万円が溶けていた話をします。 まだ頭が仕事モードになりきっていない、月曜の朝に同僚から Slack で自分宛てのメンションが来ました。 開発用の Google Cloud プロジェクトで、自分が開発してい... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話</title>
+      <link>https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</link>
+      <description>先日MCP連携できる食材・レシピ管理アプリ「フリッジー」をリリースしました 🎉 食材・レシピ管理アプリは世の中に溢れているものの、自分が気にしているような レシピ(+ 献立)と在庫での食材の共通パラメータ化 動作が軽い AI連携できる id・パスワード方式以外の認証をサポートしている 辺りを満たすアプリに巡り会えなかったため、自分で作ってみたと言った感じです！ さて、そんなこんなで各所にリリース報告などをしていたところ、営業職をやっている友達から電話がかかってきました。 友「お前こんなもの作れるんだなー、すげーじゃん！」 友「アクティブに行動している時点ですごいわ」 友「でも、お前のそれ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef</guid>
+      <pubDate>Fri, 18 Dec 2026 01:46:27 +0000</pubDate>
     </item>
     <item>
       <title>GitHub の新機能 PR artifacts を色々試してみた</title>
@@ -58,25 +65,18 @@
       <pubDate>Thu, 17 Dec 2026 05:18:08 +0000</pubDate>
     </item>
     <item>
-      <title>【前編】なんとなくAWS”をやめた。Google Cloud全面移行の手順と、マネージドで組む基幹システム</title>
-      <link>https://techfeed.io/entries/6b234a5901fd2761cd91a815?from=rss</link>
-      <description>創業から約10年使ってきたAWSを離れ、Google Cloudへ全面移行する。株式会社Hajimariは、この移行を人の手で進めた。どの順番で、何に気をつけて移したのか。移行後のシステムでは、何をマネージドサービスに任せたのか。2026年12月4日のイベントで、同社の奥琉之介さんが語った。10年間の「なんとなくAWS」奥: 2015年の創業から、ずっとAWSを使ってきました。当時は多分、クラウドといえばAWS一択だったと思います。その後も、他のクラウドと比較検討することは特にありませんでした。クラウドは、あくまでサービスをデプロイするためのツール。そういう認識で、技術の中でもプライオリティは低かったんです。いわば「なんとなくAWSを使っている」状態でした。転機は2024年の末ごろです。新しく着任したCTOの岡田が、クラウド基盤をゼロから選び直すと決めました。背景には、コスト、データ、開発の時間、権限という4つの課題がありました。![移行のきっかけになった4つの課題][image2]移行のきっかけになった4つの課題なかでも事業にとって最もきつかったのが、データの分散だった。プロダクトご (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b234a5901fd2761cd91a815?from=rss</guid>
-      <pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
+      <title>AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた</title>
+      <link>https://zenn.dev/satto_workspace/articles/fb42320d69f5d6</link>
+      <description>「あ、もうエンジニア要らない」 satto に来て、最初に思ったことです。開発が効率化されすぎていて、指示しただけで勝手に色々動いてくれる。（どんな環境かは こちらの記事 を見てほしいです） プログラミングは勉強しなくていい。エンジニアは終わり。新卒エンジニアは就活が厳しい。そう言われていますが、実際どうなのでしょうか？ 社会人歴 3 年目のジュニアエンジニア目線で、見えているリアルを語ってみます。 プログラミングは本当に勉強しなくてよくなったのか。私の答えはNOです。 私は新卒で ERP のベンダーに入り、SE と開発をしていました。2 年半勤めてから、今年の 9 月に satto へ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/satto_workspace/articles/fb42320d69f5d6</guid>
+      <pubDate>Thu, 17 Dec 2026 13:08:44 +0000</pubDate>
     </item>
     <item>
-      <title>私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方</title>
-      <link>https://zenn.dev/counterworks/articles/boundboundbound</link>
-      <description>※この記事は「COUNTER WORKS Advent Calendar 2026」の16日目の記事です。 今回は私の番なんですが、正直、AI まわりの技術記事はもう山ほどあるし、何なら AI に直接聞いたほうが早いまであるので、技術ブログに何を残そうか色々迷いながら書いています。 最初は、Claude Code を何本も並べて動かすための自作ターミナルの話を書こうとしたんですが、こんなの無限に作っている人がいるのでやめました。 じゃあ自分にしか書けないことって何だろうと、いろいろ思い出していて、たどり着いたのがキッズプログラミング教室の話です。 少し前まで、副業というかバイトのような形... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/counterworks/articles/boundboundbound</guid>
-      <pubDate>Wed, 16 Dec 2026 02:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>【後編】大規模クラウド移行をAIに任せるハーネス設計とは</title>
-      <link>https://techfeed.io/entries/6b239b15423e16d951b6fb8e?from=rss</link>
-      <description>大規模なクラウド移行を、AIエージェントに任せる。指示はひと言で済んでも、丸投げではうまくいかない。AIは長い作業の途中で情報を失い、実態とずれたコメントに惑わされ、コードの呼び出し関係を見失うことがある。2026年12月4日のイベントで、Google CloudのGossyさんが、つまずきやすい点とその越え方を語った。ハーネス：AIモデルの外側に用意する、手順・根拠・検証などの枠組み移行ハーネスのデモと、実際の事例Gossy: 先ほど、実際に作成した移行ハーネスを動かすサンプルのデモをご覧いただきました。デモ動画の作成にもAIを使っていますが、ハーネスは実際に動作します。インフラの層だけでなく、アプリケーションコードへの修正パッチの生成まで行います。ただし、AIは非常に速いペースで進化しているため、今日の話はあくまで現時点のものとして聞いてください。1年前のベストプラクティスが、今ではアンチパターンになることもあると考えています。事例を紹介すると、私がお手伝いしたとある企業様が、このハーネスを使ってGoogle Cloudへ移行されたのですが、少人数、短期間で終えられたのが非常に印象 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b239b15423e16d951b6fb8e?from=rss</guid>
-      <pubDate>Thu, 17 Dec 2026 08:39:20 +0000</pubDate>
+      <title>私の結婚披露宴と脅威分析とリスクマネジメント</title>
+      <link>https://zenn.dev/usuginu/articles/65cf9d5d3133e3</link>
+      <description>この記事は「脆弱エンジニアの日常 Advent Calendar 2026」18日目の記事である。 先日、結婚式を挙げた。披露宴の余興をアスースン・オンラインさんにお願いしたところ、こうなった。 個人情報の件は、まあ、あまり掘り下げないでおこう。YouTubeでの公開にあたってはずいぶん気を遣ってもらった。ありがたい。 さて、実はこの披露宴、もう一つ余興を用意していた。結婚式でよくある、新郎新婦にまつわるクイズだ。 各自手元のスマホで回答してもらって、その場で採点・集計できると便利そうだったので、クイズシステムを自作した。 先ほどの動画では自分の個人情報が笑いのネタになっていたが、クイズ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/usuginu/articles/65cf9d5d3133e3</guid>
+      <pubDate>Thu, 17 Dec 2026 13:47:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

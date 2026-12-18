@@ -7,27 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:39:22 +0000</lastBuildDate>
-    <item>
-      <title>中国CAS Space、「力箭1号（Kinetica 1）」2回目の洋上打ち上げに成功</title>
-      <link>https://sorae.info/ssn/20261216-kinetica-1-y16.html</link>
-      <description>中国の商業宇宙企業CAS Space（中科宇航）は日本時間2026年12月16日、山東省日照市付近の海上から「力箭1号（Kinetica 1）」ロケットを打ち上げ、「泰景6号」「中国移動03星」の2機の衛星を所定の軌道へ… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/ssn/20261216-kinetica-1-y16.html</guid>
-      <pubDate>Wed, 16 Dec 2026 07:46:19 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 12:15:20 +0000</lastBuildDate>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
       <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
       <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
       <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
       <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ロシアの「アンガラ1.2」、実用型で8回目の打ち上げ　軍事衛星を軌道投入</title>
-      <link>https://sorae.info/ssn/20261212-angara1-2.html</link>
-      <description>VKS（ロシア航空宇宙軍）は現地時間2026年12月11日、プレセツク宇宙基地からロシアの軽量型ロケット「Angara-1.2（アンガラ1.2）」の打ち上げを実施しました。ロシア国防省が打ち上げの成功を発表しています。 … (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/ssn/20261212-angara1-2.html</guid>
-      <pubDate>Sat, 12 Dec 2026 07:39:48 +0000</pubDate>
     </item>
     <item>
       <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
@@ -44,11 +30,25 @@
       <pubDate>Sun, 13 Dec 2026 09:43:29 +0000</pubDate>
     </item>
     <item>
-      <title>安全保障に向けた衛星活用が加速。ICEYEがインド・オランダ・韓国で立て続けに現地法人設立を発表【宇宙ビジネスニュース】</title>
-      <link>https://sorabatake.jp/47576/</link>
-      <description>フィンランドの衛星企業ICEYEが、インド・オランダ・韓国における現地法人の設立を発表しました。リリースは2026年8月24日から26日にかけて3日連続で公開されました。現地法人は、いずれも防衛・インテリジェンス（情報収集）部門を主な顧客に据えています。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47576/</guid>
-      <pubDate>Wed, 25 Nov 2026 23:02:06 +0000</pubDate>
+      <title>伴星は最初から褐色矮星だった？　激変星「V3101 Cyg」の成り立ちに迫った研究成果</title>
+      <link>https://sorae.info/astronomy/20261217-v3101-cyg.html</link>
+      <description>ウォーリック大学のSergio Ramírez氏を筆頭とする研究チームは、2019年に増光が観測された連星「V3101 Cyg」の伴星について、もともと恒星だったのかどうかを調べた研究成果を発表しました。研究チームの成果… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261217-v3101-cyg.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:42:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影　NHKと共同開発したカメラで</title>
+      <link>https://sorae.info/space/2021218-mmx-shv.html</link>
+      <description>JAXA（宇宙航空研究開発機構）とNHK（日本放送協会）は2026年12月16日付で、火星衛星探査機「MMX」のスーパーハイビジョンカメラ「SHV」で、打ち上げ後に初めて撮影した画像を公開しました。このうち4Kカメラの画… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/2021218-mmx-shv.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:17:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>10gの試料獲得に約4.5トン。火星衛星探査機MMXのミッションと、MMXを支える宇宙専業ではない企業の技術</title>
+      <link>https://sorabatake.jp/47856/</link>
+      <description>火星圏との往復と自律着陸という難題に、日本の技術を集めて挑むMMX。宇宙専業ではない企業も本業の技術で関わる、宇宙参入の一例を紹介します。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47856/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:05:41 +0000</pubDate>
     </item>
     <item>
       <title>【IAC2026現地レポート】世界最大級の宇宙国際会議から見えた、宇宙産業の最前線</title>
@@ -58,18 +58,18 @@
       <pubDate>Sun, 13 Dec 2026 23:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>「水を使わない洗濯機があれば……」宇宙での暮らしで求められる家電とは？宇宙兄弟の監修者に宇宙生活の現実と課題を聞く</title>
-      <link>https://sorabatake.jp/47448/</link>
-      <description>約19年にわたって、監修者として漫画『宇宙兄弟』と伴走し続けた山方健士さん。ちょっと先の宇宙開発の未来を私たちに届けてくれた山方さんに、宇宙での暮らしで求められる家電についてお話を伺いました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47448/</guid>
-      <pubDate>Thu, 19 Nov 2026 23:01:33 +0000</pubDate>
-    </item>
-    <item>
       <title>欧州の宇宙ベンチャー投資は過去最高の25億ユーロに。ESPIディレクターが語る日欧の共通課題と協業の機会</title>
       <link>https://sorabatake.jp/47724/</link>
       <description>FINOLABが主催する宇宙×金融カンファレンス「G-SFIA 2026」の基調講演にて、欧州宇宙政策研究所（ESPI）のディレクター、Hermann Ludwig Moeller氏が語った内容を紹介します。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47724/</guid>
       <pubDate>Mon, 07 Dec 2026 03:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>NASAが火星探査ミッション「スカイフォール」のヘリコプター用ローターの重要な風洞試験を実施</title>
+      <link>https://sorae.info/space/20261218-skyfall-rotor-test.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年12月16日付で、火星探査ミッション「SkyFall（スカイフォール）」の小型ヘリコプターに使うローターについて、風洞試験の第1段階が完了したと発表しました。SkyFallでは、… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261218-skyfall-rotor-test.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:15:43 +0000</pubDate>
     </item>
     <item>
       <title>「100年後に残る仕事を、自分にしかできない方法で」Tellus Globalの独立を支えた経営者と投資家の裏側</title>

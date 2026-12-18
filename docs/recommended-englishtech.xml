@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:39:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:15:23 +0000</lastBuildDate>
     <item>
-      <title>AD FS SAML SSO の設定方法: 証明書利用者信頼、クレームルール、メタデータ</title>
-      <link>https://workos.com/blog/adfs-saml-sso-setup</link>
-      <description>SAML SSO接続の背後にあるAD FSコンソールの動作を段階的に解説し、後々サインイン失敗の原因となるクレームとメタデータの詳細についても説明します。 (source: WorkOS Blog)</description>
-      <guid isPermaLink="true">https://workos.com/blog/adfs-saml-sso-setup</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <title>小型パイプは大きなビジネスになる可能性がある――もしAutofacがそれを自動化できれば。</title>
+      <link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
+      <description>ベンチャーキャピタルが産業用ハードウェア分野に進出する際、そのアプローチは概してトップダウン型となる。ロケットや原子炉といった注目度の高い製品が人々の想像力を掻き立て、起業家たちがそれらを実現するために必要な細部にまで踏み込むにつれて、新たな機会が生まれる。次の機会は？流体配管――通常は金属製で、流体を運ぶパイプ――である。[…] (source: TechCrunch)</description>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:30:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

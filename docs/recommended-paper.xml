@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:39:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:15:22 +0000</lastBuildDate>
     <item>
-      <title>オリオン座で嵐が迫る：JWSTが準恒星の変動、フレア、北斗七星、そして通過する系外衛星候補を明らかにする</title>
-      <link>https://arxiv.org/abs/2612.13877v1</link>
-      <description>オリオン星雲星団（ONC）の若い準恒星天体を対象とした、初の集団規模のJWST/NIRCam時間領域サーベイを発表します。これは、惑星質量天体、褐色矮星、低質量星を含む数百の天体を1.6μmと2.5μmで36時間モニタリングしたもので、典型的な点間精度は毎分約0.5%、変動に対する感度は千分率レベルです。これらの天体のうち約40個は質量が13M_{\rm Jup}$未満であり、惑星質量光度曲線の既発表数を2倍以上上回っています。このサーベイの天体は、年齢が約100万年、質量が1～100M$_{\rm Jup}$であり、大気、円盤、磁気活動、衛星系がまだ形成過程にある段階にあります。本稿では、観測戦略、光度曲線の抽出、光源の分類、質量推定フレームワーク、メンバーシップ指標について説明し、調査結果の概要を示す。光度曲線からは、回転/準周期的な変調、約25個の準恒星ディッパー、惑星質量領域への磁気活動の証拠となる約10個のフレア源など、広範囲にわたる変動が明らかになった。また、少数の若い（準）恒星および惑星質量の光度曲線において、トランジット現象の候補を特定した。その中には、太陽系の巨大惑星 (source: arXiv Query: search_query=all:observation AND (all:star OR all:stellar) AND (all:formation OR all:forming OR all:star-forming) AND (all:region OR all:regions OR all:cluster) AND ( (all:planetary AND all:mass) OR (all:brown AND all:dwarf) OR (all:free AND all:floating) )&amp;id_list=&amp;start=0&amp;max_results=20)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13877v1</guid>
-      <pubDate>Tue, 08 Dec 2026 19:09:14 +0000</pubDate>
+      <title>物理シミュレーションのためのハイブリッド解析微分可能性</title>
+      <link>https://arxiv.org/abs/2612.29429v1</link>
+      <description>GPU バッチ処理された微分可能シミュレータは通常、順方向ダイナミクスのソース間自動微分によって勾配を取得します。これは、テンソル フレームワークの演算として実装されています。このようにして安定した勾配を取得するには、アドホックな平滑化やダイナミクス、ソルバー、またはインテグレーターの変更が必要になる場合があり、その結果、順方向シミュレーションが変更されます。原理的には、MuJoCo のソフト コンタクトおよびソフト 制約定式化により、制約付き主問題は加速度に関する制約なし凸最適化に縮小され、その結果得られるダイナミクスは解析的に微分可能です。しかし実際には、テンソル フレームワーク JAX で MuJoCo を実装した MuJoCo XLA は、固定数のソルバー反復を展開することによって、逆方向モードで制約ソルバーを微分します。これは、ソルバーが到達した解ではなく、ソルバーがたどったパスを微分するため、メモリ コストは反復回数とともに増加し、経験的に安定して有用な勾配を取得するには、さらに修正が必要になります。我々は、MuJoCo シミュレーションの全ステップの勾配を計算するために、 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29429v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:58:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
