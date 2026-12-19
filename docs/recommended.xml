@@ -7,41 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:15:15 +0000</lastBuildDate>
-    <item>
-      <title>AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった</title>
-      <link>https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</link>
-      <description>この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministratorAccess の許可セットを割り当てられているとします。 ~/.aws/config は以下のように記載することでしょう。 そして、読み取り専用で調査を行いたい場合には hoge-prod-... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/genda_jp/articles/62d965b8a9fc1c</guid>
-      <pubDate>Mon, 14 Dec 2026 00:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>WebSocketのマスキングが必要な理由</title>
-      <link>https://zenn.dev/chikina/articles/websocket-masking</link>
-      <description>WebSocketを勉強していて、クライアントからサーバーに送るデータはマスキングする必要があると知りました。 RFC 6455の5.1節を読んでみると、MUSTと書いてあってちょっと驚きました。 しかも、TLSを使っていてもマスキングは必須だそうです。 マスキングって何のためにするんでしょうか？ 5.1節から参照されている10.3節を読んでみると、途中のプロキシがWebSocketで送ったメッセージをHTTPリクエストだと勘違いするという話が出てきました。 その結果、サーバーからの返事を別のサイトのレスポンスとしてキャッシュしてしまうそうです。 WebSocketで通信しているのに、ど... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/chikina/articles/websocket-masking</guid>
-      <pubDate>Fri, 18 Dec 2026 02:08:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>今年使ったGo周りの技術スタック</title>
-      <link>https://zenn.dev/aqyuki/articles/2026-go-tech-stack</link>
-      <description>この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物として楽しんでください。 Go TypeScript Rust 多分去年もこんな感じだった気がしますが、一番よく書いたのはGo、次点でTypeScript、その次ぐらいにRustを書いていましたね。... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/aqyuki/articles/2026-go-tech-stack</guid>
-      <pubDate>Thu, 17 Dec 2026 01:01:59 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 11:41:41 +0000</lastBuildDate>
     <item>
       <title>ローカルLLMのコーディングエージェントを試してみた</title>
       <link>https://zenn.dev/mediba/articles/bda41840a0f52f</link>
       <description>この記事は、mediba Advent Calendar 2026 の18日目の記事です。 この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデルが出たので、ローカルLLMも試せるようメモリを多めにして購入しました。 この記事では、ローカルLLMを使ったコーディングエージェントがどこまで実用的に使えるのか、普段自分が使っているクラウドのエ... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/mediba/articles/bda41840a0f52f</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
-      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
-      <description>この記事は TimeTree Advent Calendar 2026 の 14 日目の記事です 🎅 🌲 TimeTree に入社してもうすぐ 1 年になるバックエンドエンジニアの Merino（yana-gi）です。TimeTree はニックネーム文化があり、社内では Merino という名前で呼ばれています。 今回は誰もいない週末に CI が LLM を呼び続け、月曜の朝には 15 万円が溶けていた話をします。 まだ頭が仕事モードになりきっていない、月曜の朝に同僚から Slack で自分宛てのメンションが来ました。 開発用の Google Cloud プロジェクトで、自分が開発してい... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
       <title>「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話</title>
@@ -65,11 +37,32 @@
       <pubDate>Thu, 17 Dec 2026 05:18:08 +0000</pubDate>
     </item>
     <item>
-      <title>AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた</title>
-      <link>https://zenn.dev/satto_workspace/articles/fb42320d69f5d6</link>
-      <description>「あ、もうエンジニア要らない」 satto に来て、最初に思ったことです。開発が効率化されすぎていて、指示しただけで勝手に色々動いてくれる。（どんな環境かは こちらの記事 を見てほしいです） プログラミングは勉強しなくていい。エンジニアは終わり。新卒エンジニアは就活が厳しい。そう言われていますが、実際どうなのでしょうか？ 社会人歴 3 年目のジュニアエンジニア目線で、見えているリアルを語ってみます。 プログラミングは本当に勉強しなくてよくなったのか。私の答えはNOです。 私は新卒で ERP のベンダーに入り、SE と開発をしていました。2 年半勤めてから、今年の 9 月に satto へ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/satto_workspace/articles/fb42320d69f5d6</guid>
-      <pubDate>Thu, 17 Dec 2026 13:08:44 +0000</pubDate>
+      <title>入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか</title>
+      <link>https://zenn.dev/hacobu/articles/a072cd829f43cd</link>
+      <description>この記事は Hacobu Advent Calendar 2026 の 18 日目の記事です。 私は、Hacobu の請求突合サービス MOVO Billing の開発に関わっています。請求書と支払予定のデータを AI で照合し、ズレのある明細を抜き出すサービスです。 10 月に入社し、リリースされたばかりのこのプロダクトに関わることになりました。開発は AI 駆動で速く進んでいて、それ以来 AI 駆動開発の認知負荷を感じながら過ごしてきました。その中で続けている工夫を書いておきます。 認知負荷を感じていたとき、私の中にあったのは「わからない」という感覚でした。この記事を書くにあたって振... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/hacobu/articles/a072cd829f43cd</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAIエンジニアが語るLLM高速化の核心 — キャッシュとロードバランシングの綱引き、そしてモデルが自身のカーネルを最適化する未来</title>
+      <link>https://techfeed.io/entries/6b25bc6f423e16d951b7fbf7?from=rss</link>
+      <description>12月18日、Stack Overflowが「Harnessing the cache to make your favorite AI faster」と題したポッドキャスト記事を公開した。OpenAIの推論チームがキャッシュ活用によるAI高速化の仕組みと設計思想を語った音声コンテンツで、2部構成のエピソードを記事として紹介している。ホストのRyanが、OpenAIの推論チームに属するMatthew FerrariとPhil Taye、およびエージェントシステム領域の担当者であるJoe Gershenson（肩書きはポッドキャスト内での紹介に基づく）の3名に話を聞いた。テーマはプロンプトキャッシュの不変性の維持、多層KVキャッシュとロードバランシングのトレードオフ、そしてモデル自身によるカーネル最適化という、インフラ深掘りの内容だ。最も面白いポイント：「KVキャッシュ」と「ロードバランシング」の綱引きLLMの推論において、KV（Key-Value）キャッシュはパフォーマンス最適化の中核的な仕組みだ。Transformerのアテンション計算では、過去のトークンに対するKeyとValueの (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b25bc6f423e16d951b7fbf7?from=rss</guid>
+      <pubDate>Fri, 18 Dec 2026 23:06:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>イラストシステムをClaudeでツール化して、任せたこと、任せなかったこと</title>
+      <link>https://zenn.dev/port_inc/articles/322c17e0690a14</link>
+      <description>🎄この記事はポート株式会社 サービス開発部 Advent Calendar 2026の18日目の記事です🎄 就活会議デザイナーのkonです。 AIが出てきてから、デザイナーの仕事ってこの先どうなるんだろう、と日々考えています。 そんな中、Figmaの中で眠っていたキャラクターのイラストシステムを、AIを使ってブラウザで誰でも使えるツールにしました。コードは一行も書かず、Claudeとの会話だけで作っています。 作ってみると、コードはもちろん、UIの設計までAIに任せられました。正直、UIは自分で考えるより良い案が返ってきたこともあります。それでも、自分でやらないといけないことはちゃんとあ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/port_inc/articles/322c17e0690a14</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
+      <link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
+      <description>こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 まずベースにあるのは、生成された情報を自分の目で直接読まないという方針です... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</guid>
+      <pubDate>Fri, 18 Dec 2026 04:25:45 +0000</pubDate>
     </item>
     <item>
       <title>私の結婚披露宴と脅威分析とリスクマネジメント</title>
@@ -77,6 +70,29 @@
       <description>この記事は「脆弱エンジニアの日常 Advent Calendar 2026」18日目の記事である。 先日、結婚式を挙げた。披露宴の余興をアスースン・オンラインさんにお願いしたところ、こうなった。 個人情報の件は、まあ、あまり掘り下げないでおこう。YouTubeでの公開にあたってはずいぶん気を遣ってもらった。ありがたい。 さて、実はこの披露宴、もう一つ余興を用意していた。結婚式でよくある、新郎新婦にまつわるクイズだ。 各自手元のスマホで回答してもらって、その場で採点・集計できると便利そうだったので、クイズシステムを自作した。 先ほどの動画では自分の個人情報が笑いのネタになっていたが、クイズ... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/usuginu/articles/65cf9d5d3133e3</guid>
       <pubDate>Thu, 17 Dec 2026 13:47:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
+      <link>https://zenn.dev/karamage/books/bd6fad78f81c42</link>
+      <description>「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。
+
+本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。
+
+Leanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。
+
+エンジニア向けにLeanをひとことで言うなら
+
+「TypeScriptやRustの型チェックを、仕様の正しさまで確かめられるように強化した言語」
+
+です。
+
+この本で扱う題材は、現場で誰もが書く認可（権限チェック）ロジックです。「許可ルールと拒否ルールが競合したら、必ず拒否を優先する」という仕様を、ブラウザで1行目のコードを動かすところから始めて、ルールが何件あっても破られないことの証明、AIと組んだ証明レビュー、CIへの組み込みまで一気通貫で体験します。
+
+この本を読むと、次のことができるようになります。
+
+- Lean 4を動かし、仕様違反を型エラー (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/karamage/books/bd6fad78f81c42</guid>
+      <pubDate>Fri, 18 Dec 2026 08:40:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

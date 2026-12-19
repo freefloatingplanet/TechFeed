@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:15:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:41:43 +0000</lastBuildDate>
     <item>
-      <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
-      <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
-      <description>宇宙航空研究開発機構（以下「JAXA」）は、第1段のメインエンジンとしてLE-9エンジン Type1A（※1）を適用したH3ロケット22形態（※2）について、今後は三菱重工業株式会社（以 (source: JAXA 宇宙航空研究開発機構｜プレスリリース)</description>
-      <guid isPermaLink="true">https://www.jaxa.jp/press/2026/11/20261120-1_j.html</guid>
-      <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
+      <title>星を宿しつつある小さな暗黒星雲　ハッブル宇宙望遠鏡が観測した「北のコールサック」の一角</title>
+      <link>https://sorae.info/astronomy/20261219-northern-coalsack-hubble.html</link>
+      <description>こちらは、ハッブル宇宙望遠鏡が観測した「Northern Coalsack Nebula」の一角。はくちょう座にあるNorthern Coalsack Nebulaは、日本では「北のコールサック」や「北の石炭袋」とも呼ば… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261219-northern-coalsack-hubble.html</guid>
+      <pubDate>Sat, 19 Dec 2026 07:16:25 +0000</pubDate>
     </item>
     <item>
       <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
@@ -23,18 +23,18 @@
       <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
     </item>
     <item>
-      <title>2026年の「ふたご座流星群」が12月14日夜に極大　月明かりなしの絶好の条件で観察の好機</title>
-      <link>https://sorae.info/astronomy/20261213-geminids-2026.html</link>
-      <description>毎年12月中旬に活動のピークを迎える「ふたご座流星群」が、2026年は12月14日23時頃に極大を迎えると予想されています。今年は月明かりの影響がなく、多くの流れ星を観察できる絶好の条件に恵まれます。 14日夜〜15日明… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261213-geminids-2026.html</guid>
-      <pubDate>Sun, 13 Dec 2026 09:43:29 +0000</pubDate>
-    </item>
-    <item>
       <title>伴星は最初から褐色矮星だった？　激変星「V3101 Cyg」の成り立ちに迫った研究成果</title>
       <link>https://sorae.info/astronomy/20261217-v3101-cyg.html</link>
       <description>ウォーリック大学のSergio Ramírez氏を筆頭とする研究チームは、2019年に増光が観測された連星「V3101 Cyg」の伴星について、もともと恒星だったのかどうかを調べた研究成果を発表しました。研究チームの成果… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261217-v3101-cyg.html</guid>
       <pubDate>Thu, 17 Dec 2026 12:42:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年の「ふたご座流星群」が12月14日夜に極大　月明かりなしの絶好の条件で観察の好機</title>
+      <link>https://sorae.info/astronomy/20261213-geminids-2026.html</link>
+      <description>毎年12月中旬に活動のピークを迎える「ふたご座流星群」が、2026年は12月14日23時頃に極大を迎えると予想されています。今年は月明かりの影響がなく、多くの流れ星を観察できる絶好の条件に恵まれます。 14日夜〜15日明… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261213-geminids-2026.html</guid>
+      <pubDate>Sun, 13 Dec 2026 09:43:29 +0000</pubDate>
     </item>
     <item>
       <title>JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影　NHKと共同開発したカメラで</title>
