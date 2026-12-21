@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:49:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:39:01 +0000</lastBuildDate>
     <item>
-      <title>物理シミュレーションのためのハイブリッド解析微分可能性</title>
-      <link>https://arxiv.org/abs/2612.29429v1</link>
-      <description>GPU バッチ処理された微分可能シミュレータは通常、順方向ダイナミクスのソース間自動微分によって勾配を取得します。これは、テンソル フレームワークの演算として実装されています。このようにして安定した勾配を取得するには、アドホックな平滑化やダイナミクス、ソルバー、またはインテグレーターの変更が必要になる場合があり、その結果、順方向シミュレーションが変更されます。原理的には、MuJoCo のソフト コンタクトおよびソフト 制約定式化により、制約付き主問題は加速度に関する制約なし凸最適化に縮小され、その結果得られるダイナミクスは解析的に微分可能です。しかし実際には、テンソル フレームワーク JAX で MuJoCo を実装した MuJoCo XLA は、固定数のソルバー反復を展開することによって、逆方向モードで制約ソルバーを微分します。これは、ソルバーが到達した解ではなく、ソルバーがたどったパスを微分するため、メモリ コストは反復回数とともに増加し、経験的に安定して有用な勾配を取得するには、さらに修正が必要になります。我々は、MuJoCo シミュレーションの全ステップの勾配を計算するために、 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.29429v1</guid>
-      <pubDate>Thu, 17 Dec 2026 18:58:36 +0000</pubDate>
+      <title>FrameSig-MMD：タンパク質骨格のためのSE(3)シグネチャカーネル分布指標</title>
+      <link>https://arxiv.org/abs/2612.31333v1</link>
+      <description>タンパク質バックボーン生成モデルのための、より原理に基づいた分布指標の必要性に応えるため、我々はFrameSig-MMDを提案する。FrameSig-MMDは、バックボーンを連続する残基間の相対運動からなるSE(3)内のパスとみなし、リー群値パスのシグネチャカーネルの最大平均不一致(MMD)によって2つのバックボーンセットを比較する。この指標は、構成上、剛体運動に対して不変であり、学習済みネットワークを使用せず、不偏推定器を持ち、100本の鎖のセットに対して最も高速な代替手法よりも評価が約1桁速い。我々は、強度が増加する実際のバックボーンの制御された摂動に対してFrameSig-MMDをテストし、統計的検定が各摂動をどのくらいの頻度で検出するかを報告する。FrameSig-MMDは、局所的なバックボーン形状の欠陥、座標ノイズ、およびセットの構成の変化に対応するが、他の分布指標の中で、事前学習済みネットワークを持つProtein FIDだけが同様の対応をしている。本稿では、広く用いられている推論時修正、すなわち推論アニーリングとノイズスケールの低減を適用した場合と適用しない場合でサンプリ (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31333v1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:49:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

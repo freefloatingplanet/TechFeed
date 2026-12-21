@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:49:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:39:02 +0000</lastBuildDate>
     <item>
-      <title>プレゼンテーション：&lt;’lifetimes&gt; を&lt;’what&gt; に使う</title>
-      <link>https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>イーサン・ブライアリーは、ポロニウスとローンセットを用いたRustライフタイムをマスターするための起源ベースのモデルを紹介します。基本的なスコープラインを超えて、構造体と関数ポインタ間の参照、共変性、反変性、不変性のメカニズムを詳細に解説します。高位トレイト境界（for&lt;’a&gt;）とDeserializeOwnedが、安全で高性能なシステムと堅牢なAPI契約をどのように実現するかを学びましょう。イーサン・ブライアリー著 (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <title>ポッドキャスト：AIネイティブにおけるシステム設計：進化するアーキテクチャ、ドリフトの回避、反復</title>
+      <link>https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>今回のエピソードでは、マンディープ・シンがAI時代におけるシステム設計の役割の変化を探ります。対談では、ソフトウェア設計の反復的な性質について掘り下げ、最終的なアーキテクチャは存在せず、システムは規模、予算、ビジネスニーズに合わせて適応する必要があることを強調します。マンディープは、実績のあるオープンソースソフトウェアを活用してベンダーロックインを回避するための実践的な洞察を共有します。マンディープ・シン (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
