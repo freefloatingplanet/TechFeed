@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:38:11 +0000</lastBuildDate>
-    <item>
-      <title>スペースX、「ファルコン9」でAmazon Leoの衛星24機を打ち上げ　ブースターは30回目の飛行</title>
-      <link>https://sorae.info/ssn/20261221-falcon-9-lf-04.html</link>
-      <description>SpaceX（スペースX）は日本時間2026年12月19日に「Falcon 9（ファルコン9）」ロケットの打ち上げを実施しました。搭載されていたAmazon（アマゾン）の通信衛星24機は、高度約465kmの地球低軌道へ投… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/ssn/20261221-falcon-9-lf-04.html</guid>
-      <pubDate>Mon, 21 Dec 2026 11:23:59 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 13:42:42 +0000</lastBuildDate>
     <item>
       <title>活動銀河「3C 111」のジェットで起きたプラズマの塊どうしの衝突　電波が強まる様子を捉えた</title>
       <link>https://sorae.info/astronomy/20261220-3c-111.html</link>
@@ -23,18 +16,18 @@
       <pubDate>Sun, 20 Dec 2026 12:00:10 +0000</pubDate>
     </item>
     <item>
-      <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
-      <link>https://sorabatake.jp/47545/</link>
-      <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
-    </item>
-    <item>
       <title>伴星は最初から褐色矮星だった？　激変星「V3101 Cyg」の成り立ちに迫った研究成果</title>
       <link>https://sorae.info/astronomy/20261217-v3101-cyg.html</link>
       <description>ウォーリック大学のSergio Ramírez氏を筆頭とする研究チームは、2019年に増光が観測された連星「V3101 Cyg」の伴星について、もともと恒星だったのかどうかを調べた研究成果を発表しました。研究チームの成果… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261217-v3101-cyg.html</guid>
       <pubDate>Thu, 17 Dec 2026 12:42:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
+      <link>https://sorabatake.jp/47545/</link>
+      <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
     </item>
     <item>
       <title>JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影　NHKと共同開発したカメラで</title>
@@ -70,6 +63,13 @@
       <description>NASA（アメリカ航空宇宙局）は2026年12月16日付で、火星探査ミッション「SkyFall（スカイフォール）」の小型ヘリコプターに使うローターについて、風洞試験の第1段階が完了したと発表しました。SkyFallでは、… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/space/20261218-skyfall-rotor-test.html</guid>
       <pubDate>Fri, 18 Dec 2026 08:15:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>JAXAの月探査機「SLIM」は月のマントル由来とみられる岩石を月面で初めて観測していた</title>
+      <link>https://sorae.info/astronomy/20261222-slim-result1.html</link>
+      <description>JAXA（宇宙航空研究開発機構）などは2026年12月21日、小型月着陸実証機「SLIM」が観測した岩石に、月のマントル由来とみられる鉱物「かんらん石」の塊が含まれていたと発表しました。JAXAによると、月のマントル由来… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261222-slim-result1.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:15:40 +0000</pubDate>
     </item>
     <item>
       <title>「100年後に残る仕事を、自分にしかできない方法で」Tellus Globalの独立を支えた経営者と投資家の裏側</title>

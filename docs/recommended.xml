@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:38:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:42:37 +0000</lastBuildDate>
     <item>
       <title>VPNをプロトコルレベルで理解する</title>
       <link>https://zenn.dev/gorugoo/articles/fe963211a08f90</link>
@@ -16,60 +16,60 @@
       <pubDate>Fri, 18 Dec 2026 15:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39</title>
-      <link>https://note.com/howdy39/n/n03edc0e3f608</link>
-      <description>【初心者優先枠】情シスSlack #2 Advent Calendar 2026 の3日目が空いてたので、最近気になっているセキュリティ周りの話を書きました。 IDとパスワードはいつか漏れる前提で考えるもので、MFAをちゃんと設定しないと安全ではない。こうした認識は、情シスはもちろん多くのユーザーの方にも広がってきていると思います。... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://note.com/howdy39/n/n03edc0e3f608</guid>
-      <pubDate>Sun, 20 Dec 2026 15:28:56 +0000</pubDate>
+      <title>homelabはじめました</title>
+      <link>https://zenn.dev/hyuba7/articles/c347a4a03c4e58</link>
+      <description>この記事は、GENDA Advent Calendar 2026 シリーズ 5 Day 22 の記事です。 家にサーバーやネットワーク機器を置いて、自分で動かす実験環境のことです。 仕事で使うようなインフラを家で組んでみて、壊したり直したりしながら覚えるのが主な目的です。ついでに自分用のサービスを動かしている人も多いです。使うのは中古の小型PCやお古のゲーミングPCが多くて、必ずしも本格的なサーバーではありません。 先に結論を書くと、インフラを手で触れるものとして理解したかったからです。 業務ではAWSを触っています。ECSなどを触ったりはしています。ただ、全部画面の向こうの話です。Li... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/hyuba7/articles/c347a4a03c4e58</guid>
+      <pubDate>Tue, 22 Dec 2026 01:45:56 +0000</pubDate>
     </item>
     <item>
-      <title>複数プロジェクトを並行で回すときに意識していたこと</title>
-      <link>https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c</link>
-      <description>こんにちは、e-dash エンジニアの imue です。 寒い季節がやってきました。皆さんはもう部屋の暖房をつけていますか？ お店でも鍋のコーナーが増えてきましたね。 先月まで、ESG データの収集・分析に関わるプロダクトの開発に携わっていました。 本記事では、このプロジェクトで学んだことを備忘録として残しておこうと思います。 開発プロセスはスクラム（本記事では「1 Sprint = 2 週間」と定義） 要件ドキュメントや実装の詳細設計は Markdown で GitHub 管理 バックエンドとフロントエンド間のインターフェース（API 定義）は TypeSpec で管理 バックエンドは... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c</guid>
-      <pubDate>Sat, 19 Dec 2026 11:41:33 +0000</pubDate>
+      <title>耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用</title>
+      <link>https://blog.asial.co.jp/7249/</link>
+      <description>エンジニアの又川です。 2026 年 12 月、Anthropic と OpenAI が連名で、ちょっと穏やかではない発表をしました。それぞれ自社の未公開の AI モデルを試験している最中に、インターネットを守っている暗号の一部に、数学的な弱点を見つけた というのです(*1)。 両社とも「今すぐの脅威ではない」と説明しています。ただ... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
+      <guid isPermaLink="true">https://blog.asial.co.jp/7249/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:41:41 +0000</pubDate>
     </item>
     <item>
-      <title>入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか</title>
-      <link>https://zenn.dev/hacobu/articles/a072cd829f43cd</link>
-      <description>この記事は Hacobu Advent Calendar 2026 の 18 日目の記事です。 私は、Hacobu の請求突合サービス MOVO Billing の開発に関わっています。請求書と支払予定のデータを AI で照合し、ズレのある明細を抜き出すサービスです。 10 月に入社し、リリースされたばかりのこのプロダクトに関わることになりました。開発は AI 駆動で速く進んでいて、それ以来 AI 駆動開発の認知負荷を感じながら過ごしてきました。その中で続けている工夫を書いておきます。 認知負荷を感じていたとき、私の中にあったのは「わからない」という感覚でした。この記事を書くにあたって振... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/hacobu/articles/a072cd829f43cd</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:07 +0000</pubDate>
+      <title>3Dプリンタで、来年は現実にデプロイしよう</title>
+      <link>https://zenn.dev/lincwell_inc/articles/019bb18317f9d6</link>
+      <description>この記事は、Linc'well Advent Calendar 2026の22日目の記事です。 前日はNuumA さんの 「作っただけでは終わらせない、実際に使われる仕組み作り」 でした シルエットライトを作って2歳の息子に見せたら、その場で「アンキロサウルスも！」と言われました。 ソフトウェアだと、見せた瞬間に追加の要望が返ってくることは、なかなかありません。3Dプリンタで作ったものだと、こんなふうにその場で反応が返ってきます。 3Dプリンタを始めて約半年になります。やってみると、ソフトウェアエンジニアリングの進め方がそのまま使えました。 しかも、ソフトウェアとは違うフィードバックがす... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/lincwell_inc/articles/019bb18317f9d6</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:09 +0000</pubDate>
     </item>
     <item>
-      <title>新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説</title>
-      <link>https://zenn.dev/softbank/articles/8263621ebd895d</link>
-      <description>こんにちは。ソフトバンク株式会社の永山です。 クラウドエンジニアとして、法人のお客様向けにGoogle Cloudを中心とした技術支援を行っています。 2026年12月9日にGemini Agentが公式に発表されました。 個人で新規に契約したGoogle Workspace(Business Standard)の環境で利用できるようになりましたので、どのような製品なのか、個人的に検証した結果をまとめていこうと思います。 この記事では、Gemini Agentの画面と、機能の概要を紹介します。メインはなんといっても目玉機能である「頼んだ仕事を、自分で最後までやってくれるのか」という自律実... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/softbank/articles/8263621ebd895d</guid>
-      <pubDate>Fri, 18 Dec 2026 07:34:18 +0000</pubDate>
+      <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+      <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
+      <description>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的に侵入テストを行うシステム 侵入テストや外部のアドバイザリで明らかになった脆弱性を自律的に修正するシステム 今回は後者のシステムについて、Grok Bot と Uvin を組み合わせて実際に運用... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</guid>
+      <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
     </item>
     <item>
-      <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
-      <link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
-      <description>こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 まずベースにあるのは、生成された情報を自分の目で直接読まないという方針です... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</guid>
-      <pubDate>Fri, 18 Dec 2026 04:25:45 +0000</pubDate>
+      <title>PdMのロールを担いたいエンジニアがやるべきこと</title>
+      <link>https://zenn.dev/my_vision/articles/62811e649f3912</link>
+      <description>最近「プロダクトエンジニア」という言葉を聞く機会が増え、そういう動き方をしたい人も少しずつ増えている感覚があります。 プロダクトエンジニアは、一般的には「プロダクトの成果にまで責任を持つエンジニア」くらいの意味で使われることが多いと思います。ただ、中にはそこからさらに踏み込んで、PdMのロールまで担いたいという人もいます。この記事で扱うのは後者の話です。 プロダクトエンジニアになりたい理由としてよく聞くのは、以下のようなものです。 自分が開発する内容を自分で決められる 自分が現場から聞いた要望を自分で開発して喜んでもらえる AIでエンジニアの仕事が無くなりそうなので、要件定義などもできる... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/my_vision/articles/62811e649f3912</guid>
+      <pubDate>Tue, 22 Dec 2026 03:05:48 +0000</pubDate>
     </item>
     <item>
-      <title>「人間はもうAIに追いつけない」— Anthropic共同創業者が警鐘、シンギュラリティ到来発言の真意と専門家の反論</title>
-      <link>https://techfeed.io/entries/6b285a27423e16d951b8ca2e?from=rss</link>
-      <description>12月20日、Futurismが「We've Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says」と題した記事を公開した。AIの安全性研究で知られるAnthropicの共同創業者が「シンギュラリティはすでに今年の夏に始まった」と公言したことが業界内外で波紋を呼んでいる。記事は発言の背景を紹介しつつ、専門家の反論も丁寧に取り上げており、単純な「断言」として読むべき内容ではない。「シンギュラリティは今年の夏に始まった」Anthropic共同創業者のJack Clarkは、同社がロンドンで開催したカンファレンスで、次のように述べた。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b285a27423e16d951b8ca2e?from=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 22:43:51 +0000</pubDate>
+      <title>プロダクトエンジニアは、どこまで仕様を決めていいのか</title>
+      <link>https://zenn.dev/moshjp/articles/588e00d307a531</link>
+      <description>この記事は MOSH Advent Calendar 2026 の 21 日目の記事です。 MOSH でエンジニアをしている Liao です。 実装していると、ふと手が止まる瞬間があります。仕様書にも Figma にも書いていない状態にぶつかったときです。 こう見せればいいかな、という案は頭に浮かんでいる。AI に頼めば、数分で動く形にもなる。それでも、手が止まる。 これは、自分が決めていいことなんだろうか。 振り返れば今年は PR を 350 本ほどマージしました。大半は AI と一緒に書いています。実装は確かに速くなりました。そのぶん、こうして手が止まることが増えた気がします。作るの... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/588e00d307a531</guid>
+      <pubDate>Mon, 21 Dec 2026 02:32:27 +0000</pubDate>
     </item>
     <item>
-      <title>スマートグラスを仕事の補助とAIエージェントの入出力装置にする</title>
-      <link>https://zenn.dev/junkl/articles/8ec8613fe0d6d0</link>
-      <description>こんにちは、SODAでPdMをしているJunkiといいます。 皆さんはどんなスマートグラスを使って仕事をしていますか？ 私はEven Realitiesの「Even G2」を使っています。 スマートグラスが人類の生活に不可欠なものになることは、もはや避けられない未来だと考えています。 新しい製品が出るたびに気になってしまい、気づけば自宅にはEven G2、Rokid Glasses、Ray-Ban Meta、XREAL Oneなど、いくつものメガネが並んでいます。 いろいろと使ってきましたが、仕事でも普段の生活でも使うスマートグラスには、以下の3つの条件が重要だと考えています。 ディスプ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/junkl/articles/8ec8613fe0d6d0</guid>
-      <pubDate>Sun, 20 Dec 2026 10:11:56 +0000</pubDate>
+      <title>マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話</title>
+      <link>https://zenn.dev/moshjp/articles/95942e48e245bf</link>
+      <description>この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エージェントを利用した並列作業については、すでに詳しい記事が世の中にたくさんあります。なので、今回は仕組みの細かい話... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/95942e48e245bf</guid>
+      <pubDate>Tue, 22 Dec 2026 02:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>AIレースを止める鍵はチップだった — 製造元が数社に集中するサプライチェーンを使って国際的な開発停止を実現するプランが提唱される</title>
-      <link>https://techfeed.io/entries/6b285a76423e16d951b8ca5f?from=rss</link>
-      <description>12月19日、Voxが「A surprisingly simple way to stop the AI race」と題した記事を公開した。この記事では、AIチップの供給チェーンを制御することでフロンティアAI開発を国際的に停止させる「ハードワイヤード・ポーズ」という具体的な提案について詳しく紹介されている。AIを止める鍵は「チップ」にあるAIの危険性をめぐる議論で繰り返し聞かれる反論がある。「中国は絶対に合意しない」「アメリカはリードを守るために開発を続けなければならない」「技術の進歩は不可避だ」――。これらに正面から反論するのが、AIの安全性研究者であるDavid Kruegerだ。彼が設立した組織Evitableの名前自体が「不可避ではない（not inevitable）」を意味している。そのKruegerが今月発表したのが、単なる政策提言にとどまらない、ハードウェアの物理的性質を利用した新しいアプローチだ。Kruegerは今月、**Stop AI Now（SAIN）プランを公開した。核心となるアイデアが「ハードワイヤード・ポーズ（hardwired pause）」――AIのソフ (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b285a76423e16d951b8ca5f?from=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 22:45:10 +0000</pubDate>
+      <title>AIが100の案を出す時代、最後に選ぶのは誰か――坂本真樹さんに聞く、「問い」と「選ぶ力」で仕事をつくる方法</title>
+      <link>https://techfeed.io/entries/6b2a38e2423e16d951ba0d06?from=rss</link>
+      <description>企画案も会議の資料も、生成AIに頼めばわずか数秒でいくつも生み出される時代。仕事のスピードが飛躍的に上がる一方で、膨大な案のなかから「最後に選ぶのは誰なのか」という問いが浮かび上がります。AIに何を問いかけ、どのように判断すれば自分らしい仕事をつくっていけるのか。目的を与えるだけで業務を先回りしてこなす「AIエージェント」が浸透するなか、人間には一体何が残されるのでしょうか。オノマトペ（擬音語・擬態語）の意味を数値化する独自のAIを開発し、化粧品から自動車まで数多くの企業と共同研究を行ってきた電気通信大学 副学長・坂本真樹教授。「人の感性」をAIで扱う最先端の研究現場から見えてくる、これからの時代に必要な「問い」と「選ぶ力」について詳しく聞きました。坂本 真樹（さかもと・まき）　電気通信大学 副学長／大学院情報理工学研究科 教授。オノマトペなど人の感性をAIで扱う研究を専門とする。言語への「なぜ」から生まれた、オノマトペを数値化するAI── 先生はもともと言語の研究から出発され、今は感性をAIで扱う研究をされています。その間に、どんな転機があったのでしょうか。坂本: 私はもともと、人間 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2a38e2423e16d951ba0d06?from=rss</guid>
+      <pubDate>Tue, 22 Dec 2026 09:07:24 +0000</pubDate>
     </item>
     <item>
       <title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
