@@ -7,28 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:42:42 +0000</lastBuildDate>
-    <item>
-      <title>活動銀河「3C 111」のジェットで起きたプラズマの塊どうしの衝突　電波が強まる様子を捉えた</title>
-      <link>https://sorae.info/astronomy/20261220-3c-111.html</link>
-      <description>電気通信大学大学院の河村謙蔵氏を筆頭とする研究チームは、銀河「3C 111」の巨大なブラックホールから噴き出すジェットで、プラズマの塊どうしの衝突を捉えたとする研究成果を発表しました。研究チームの成果をまとめた論文は学術… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261220-3c-111.html</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>伴星は最初から褐色矮星だった？　激変星「V3101 Cyg」の成り立ちに迫った研究成果</title>
-      <link>https://sorae.info/astronomy/20261217-v3101-cyg.html</link>
-      <description>ウォーリック大学のSergio Ramírez氏を筆頭とする研究チームは、2019年に増光が観測された連星「V3101 Cyg」の伴星について、もともと恒星だったのかどうかを調べた研究成果を発表しました。研究チームの成果… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261217-v3101-cyg.html</guid>
-      <pubDate>Thu, 17 Dec 2026 12:42:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
-      <link>https://sorabatake.jp/47545/</link>
-      <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 13:22:32 +0000</lastBuildDate>
     <item>
       <title>JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影　NHKと共同開発したカメラで</title>
       <link>https://sorae.info/space/2021218-mmx-shv.html</link>
@@ -51,11 +30,32 @@
       <pubDate>Sun, 13 Dec 2026 23:00:07 +0000</pubDate>
     </item>
     <item>
+      <title>DUNLOPの「宇宙用ゴム」、ISS船外で耐久性試験へ　Space BDが技術・運用面で支援</title>
+      <link>https://sorae.info/biz/20261223-dunlop-space-rubber-misse.html</link>
+      <description>Space BDは2026年12月22日、DUNLOP（ダンロップ、社名：住友ゴム工業）が開発した宇宙用ゴムの試料を、ISS（国際宇宙ステーション）の船外で宇宙環境にさらす試験について、技術・運用面で支援していると発表し… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/biz/20261223-dunlop-space-rubber-misse.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:35:38 +0000</pubDate>
+    </item>
+    <item>
       <title>欧州の宇宙ベンチャー投資は過去最高の25億ユーロに。ESPIディレクターが語る日欧の共通課題と協業の機会</title>
       <link>https://sorabatake.jp/47724/</link>
       <description>FINOLABが主催する宇宙×金融カンファレンス「G-SFIA 2026」の基調講演にて、欧州宇宙政策研究所（ESPI）のディレクター、Hermann Ludwig Moeller氏が語った内容を紹介します。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47724/</guid>
       <pubDate>Mon, 07 Dec 2026 03:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>キオクシア、熱で劣化を回復させる「自己再生SSD」の研究開発を開始　市販品を低軌道で活用へ</title>
+      <link>https://sorae.info/space/20261223-kioxia-self-healing-ssd.html</link>
+      <description>キオクシアは2026年12月21日、JAXA（宇宙航空研究開発機構）が運営する宇宙戦略基金事業で採択された「宇宙線および温度変化対策・熱を利用した自己再生SSDの研究開発」について、補助金の交付が決まり、研究開発を始めた… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261223-kioxia-self-healing-ssd.html</guid>
+      <pubDate>Wed, 23 Dec 2026 06:59:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>JAXAの月探査機「SLIM」は月のマントル由来とみられる岩石を月面で初めて観測していた</title>
+      <link>https://sorae.info/astronomy/20261222-slim-result1.html</link>
+      <description>JAXA（宇宙航空研究開発機構）などは2026年12月21日、小型月着陸実証機「SLIM」が観測した岩石に、月のマントル由来とみられる鉱物「かんらん石」の塊が含まれていたと発表しました。JAXAによると、月のマントル由来… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261222-slim-result1.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:15:40 +0000</pubDate>
     </item>
     <item>
       <title>NASAが火星探査ミッション「スカイフォール」のヘリコプター用ローターの重要な風洞試験を実施</title>
@@ -65,11 +65,11 @@
       <pubDate>Fri, 18 Dec 2026 08:15:43 +0000</pubDate>
     </item>
     <item>
-      <title>JAXAの月探査機「SLIM」は月のマントル由来とみられる岩石を月面で初めて観測していた</title>
-      <link>https://sorae.info/astronomy/20261222-slim-result1.html</link>
-      <description>JAXA（宇宙航空研究開発機構）などは2026年12月21日、小型月着陸実証機「SLIM」が観測した岩石に、月のマントル由来とみられる鉱物「かんらん石」の塊が含まれていたと発表しました。JAXAによると、月のマントル由来… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261222-slim-result1.html</guid>
-      <pubDate>Tue, 22 Dec 2026 09:15:40 +0000</pubDate>
+      <title>月探査機「SLIM」が見つけた5種類の岩石　月のマントルで起きた“入れ替わり”の証拠か</title>
+      <link>https://sorae.info/astronomy/20261223-slim-result2.html</link>
+      <description>立命館大学の佐伯和人教授を筆頭とする研究チームは、JAXA（宇宙航空研究開発機構）の小型月着陸実証機「SLIM」の着陸地点付近で、月の地殻やマントルに由来するとみられる5種類以上の岩石を確認したと発表しました。研究チーム… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261223-slim-result2.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:58:34 +0000</pubDate>
     </item>
     <item>
       <title>「100年後に残る仕事を、自分にしかできない方法で」Tellus Globalの独立を支えた経営者と投資家の裏側</title>

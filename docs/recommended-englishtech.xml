@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:42:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:22:36 +0000</lastBuildDate>
     <item>
-      <title>ポッドキャスト：AIネイティブにおけるシステム設計：進化するアーキテクチャ、ドリフトの回避、反復</title>
-      <link>https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>今回のエピソードでは、マンディープ・シンがAI時代におけるシステム設計の役割の変化を探ります。対談では、ソフトウェア設計の反復的な性質について掘り下げ、最終的なアーキテクチャは存在せず、システムは規模、予算、ビジネスニーズに合わせて適応する必要があることを強調します。マンディープは、実績のあるオープンソースソフトウェアを活用してベンダーロックインを回避するための実践的な洞察を共有します。マンディープ・シン (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+      <title>プレゼンテーション：混沌から明快へ：実際に効果のある最新のSBOM実践法</title>
+      <link>https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>Viktor Petersson氏は、EUサイバーレジリエンス法の期限に先立ち、ソフトウェア部品表（SBOM）を実用化するための戦略を共有しています。彼は、CIパイプラインにおける高品質なSBOMの作成、拡張、強化、およびCosign認証、モノリシックコンテナの落とし穴の回避、マルチコンポーネントライフサイクルの管理、およびTransparency Exchange APIを使用した配布のスケーリングについて解説しています。Viktor Petersson著 (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

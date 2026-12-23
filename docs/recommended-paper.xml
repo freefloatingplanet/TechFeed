@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:22:35 +0000</lastBuildDate>
     <item>
-      <title>母集団事前分布が上限値である場合：小規模コホートデータにおけるEEG-fNIRS連続感情回帰における個々の感情差の回復可能性について</title>
-      <link>https://arxiv.org/abs/2612.35404v1</link>
-      <description>我々は、固定された刺激動画セットを新しい被験者とペアにする評価プロトコルの下で、同期した EEG と fNIRS から連続的な価値-覚醒回帰を研究します。この共有刺激設定により、集団刺激事前分布 (トレーニング コホートの動画ごと、1 秒あたりの平均反応) が許容可能で、我々がほぼ最適と判断する予測因子となります。我々は、1 秒あたりのラベルを刺激共有成分、被験者固有成分、および被験者内ノイズに単純に分解し、経験的に検証します。分散分解により、価値/覚醒ラベルの分散の 71%/46% が共有刺激 (被験者間相関 0.84/0.67) に起因し、系統的な個人部分はわずか 7-9% であることが示されました。次に、神経信号がその個人部分を復元できるかどうかを検討します。表現力の高まる仮説の段階として、秒ごとの残差、被験者ごとのオフセット、被験者ごとのアフィン較正、および深層マルチモーダルグラフ時系列モデルとして枠組み化されたが、いずれの仮説も、被験者1人除外（LOSO）評価の下ではそれを回復できず、覚醒神経予測は反予測的である。オラクル上限に対して、回復された割合は実質的にゼロである。コホ (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.35404v1</guid>
-      <pubDate>Mon, 21 Dec 2026 18:20:15 +0000</pubDate>
+      <title>PipeKV：プログレッシブKV更新によるフローマッチングロボットポリシーのための低遅延推論</title>
+      <link>https://arxiv.org/abs/2612.37657v1</link>
+      <description>リアルタイムのロボット操作には迅速な動作更新が必要ですが、視覚言語動作（VLA）ポリシーと世界動作モデル（WAM）の推論遅延が閉ループ応答性を制限します。この制限に対処するため、条件付きバックボーンと動作エキスパートからなる分離アーキテクチャに基づいて構築されたロボットポリシー用のプログレッシブKV更新フレームワークであるPipeKVを提案します。条件情報はレイヤーごとのキー値（KV）キャッシュを介して伝達されます。PipeKVは、履歴KVキャッシュを活用して、現在の観測が完全にエンコードされる前に動作エキスパートを起動し、現在の観測からのKVキャッシュを段階的に組み込むことで、観測エンコードとマルチステップ動作生成をオーバーラップさせます。現在の観測KVキャッシュのみを使用したトレーニングと、履歴KVキャッシュと現在の観測KVキャッシュの混合を使用した推論との間の条件分布のずれを軽減するために、さらに時間的にペアになった観測を構築し、ステージ依存の混合KV条件を生成します。 PipeKVは、$π_{0.5}$を使用したLIBEROで96.45%、Fast-WAMを使用したRoboTw (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37657v1</guid>
+      <pubDate>Tue, 22 Dec 2026 18:25:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
