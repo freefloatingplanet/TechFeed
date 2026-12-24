@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:22:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:30:19 +0000</lastBuildDate>
     <item>
-      <title>PipeKV：プログレッシブKV更新によるフローマッチングロボットポリシーのための低遅延推論</title>
-      <link>https://arxiv.org/abs/2612.37657v1</link>
-      <description>リアルタイムのロボット操作には迅速な動作更新が必要ですが、視覚言語動作（VLA）ポリシーと世界動作モデル（WAM）の推論遅延が閉ループ応答性を制限します。この制限に対処するため、条件付きバックボーンと動作エキスパートからなる分離アーキテクチャに基づいて構築されたロボットポリシー用のプログレッシブKV更新フレームワークであるPipeKVを提案します。条件情報はレイヤーごとのキー値（KV）キャッシュを介して伝達されます。PipeKVは、履歴KVキャッシュを活用して、現在の観測が完全にエンコードされる前に動作エキスパートを起動し、現在の観測からのKVキャッシュを段階的に組み込むことで、観測エンコードとマルチステップ動作生成をオーバーラップさせます。現在の観測KVキャッシュのみを使用したトレーニングと、履歴KVキャッシュと現在の観測KVキャッシュの混合を使用した推論との間の条件分布のずれを軽減するために、さらに時間的にペアになった観測を構築し、ステージ依存の混合KV条件を生成します。 PipeKVは、$π_{0.5}$を使用したLIBEROで96.45%、Fast-WAMを使用したRoboTw (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.37657v1</guid>
-      <pubDate>Tue, 22 Dec 2026 18:25:03 +0000</pubDate>
+      <title>Intuit-WAM：記憶に欠けているものだけを予測する、直感優先の世界行動モデル</title>
+      <link>https://arxiv.org/abs/2612.39582v1</link>
+      <description>世界行動モデル（WAM）は、ロボットの行動とともにシーンがどのように進化するかを予測しますが、この予測によってすべての決定がコストのかかるものになります。コストは均一ですが、予測の必要性は均一ではありません。WAMは、何度も処理した状況でも、新しい状況でも、同じ量の計算を行います。既存のアクセラレーションは、WAM内部の計算を短縮するか、予測をスキップするスイッチを学習しますが、高速パスはWAMの一部として残り、スイッチには環境の展開が必要になることがよくあります。そこで、私たちは、凍結されたWAMの前に直観メモリを配置するIntuit-WAMを提案します。直観メモリは、1回の順方向パスでアクションチャンクを提案し、その提案に関する3つの量（タスクの許容度、無知度、曖昧さ）を報告する小さなパラメトリックアンサンブルです。感覚的認識ゲートは、WAMの計算を行う前にこれらの量を比較し、3つのレジームのうちの1つを選択します。直観方式では、WAMを呼び出さずに提案を実行します。融合方式では、提案からWAMの改良処理を1回実行し、2つのコンポーネントをコンポーネントごとに融合します。予測方式で (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39582v1</guid>
+      <pubDate>Wed, 23 Dec 2026 17:34:50 +0000</pubDate>
     </item>
   </channel>
 </rss>

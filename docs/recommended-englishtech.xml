@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:22:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:30:21 +0000</lastBuildDate>
     <item>
-      <title>プレゼンテーション：混沌から明快へ：実際に効果のある最新のSBOM実践法</title>
-      <link>https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>Viktor Petersson氏は、EUサイバーレジリエンス法の期限に先立ち、ソフトウェア部品表（SBOM）を実用化するための戦略を共有しています。彼は、CIパイプラインにおける高品質なSBOMの作成、拡張、強化、およびCosign認証、モノリシックコンテナの落とし穴の回避、マルチコンポーネントライフサイクルの管理、およびTransparency Exchange APIを使用した配布のスケーリングについて解説しています。Viktor Petersson著 (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+      <title>AIシステムのテスト：異なる環境における同じ手法</title>
+      <link>https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>テストとは、不確実性を低減するための情報を探すことです。AIは新たなリスク（幻覚、バイアス、非決定性）をもたらしますが、リスクベースのテストの本質は変わりません。チームは、単一実行による合否判定から統計的閾値へと移行し、大規模な評価を通じてドリフト監視を追加し、モデルだけでなくシステム全体をテストすることができます。ベン・リンダース著 (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Thu, 24 Dec 2026 11:42:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

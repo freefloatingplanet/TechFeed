@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:22:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:30:16 +0000</lastBuildDate>
     <item>
-      <title>JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影　NHKと共同開発したカメラで</title>
-      <link>https://sorae.info/space/2021218-mmx-shv.html</link>
-      <description>JAXA（宇宙航空研究開発機構）とNHK（日本放送協会）は2026年12月16日付で、火星衛星探査機「MMX」のスーパーハイビジョンカメラ「SHV」で、打ち上げ後に初めて撮影した画像を公開しました。このうち4Kカメラの画… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/2021218-mmx-shv.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:17:13 +0000</pubDate>
+      <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
+      <link>https://sorabatake.jp/47545/</link>
+      <description>農林水産省で大臣官房政策課技術政策室長を務める阿部 尚人（あべ なおひと）さんに、日本の一次産業が抱える社会課題や、日本の食と農林水産業を支えるうえで期待する新技術について、幅広くお話を伺いました。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47545/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
     </item>
     <item>
       <title>10gの試料獲得に約4.5トン。火星衛星探査機MMXのミッションと、MMXを支える宇宙専業ではない企業の技術</title>
@@ -21,6 +21,13 @@
       <description>火星圏との往復と自律着陸という難題に、日本の技術を集めて挑むMMX。宇宙専業ではない企業も本業の技術で関わる、宇宙参入の一例を紹介します。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47856/</guid>
       <pubDate>Thu, 17 Dec 2026 23:05:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>火星探査車「キュリオシティ」が火星での最長稼働記録を更新　5年ぶりのセルフィーも公開</title>
+      <link>https://sorae.info/space/20261224-curiosity-longest-mission.html</link>
+      <description>NASA（アメリカ航空宇宙局）は2026年12月23日付で、火星探査車「キュリオシティ（Curiosity）」が火星表面での最長稼働記録を更新したと発表しました。 2012年8月の着陸から約14年4か月を経て、キュリオシ… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/space/20261224-curiosity-longest-mission.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:27:31 +0000</pubDate>
     </item>
     <item>
       <title>【IAC2026現地レポート】世界最大級の宇宙国際会議から見えた、宇宙産業の最前線</title>
@@ -56,13 +63,6 @@
       <description>JAXA（宇宙航空研究開発機構）などは2026年12月21日、小型月着陸実証機「SLIM」が観測した岩石に、月のマントル由来とみられる鉱物「かんらん石」の塊が含まれていたと発表しました。JAXAによると、月のマントル由来… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261222-slim-result1.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>NASAが火星探査ミッション「スカイフォール」のヘリコプター用ローターの重要な風洞試験を実施</title>
-      <link>https://sorae.info/space/20261218-skyfall-rotor-test.html</link>
-      <description>NASA（アメリカ航空宇宙局）は2026年12月16日付で、火星探査ミッション「SkyFall（スカイフォール）」の小型ヘリコプターに使うローターについて、風洞試験の第1段階が完了したと発表しました。SkyFallでは、… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/space/20261218-skyfall-rotor-test.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:15:43 +0000</pubDate>
     </item>
     <item>
       <title>月探査機「SLIM」が見つけた5種類の岩石　月のマントルで起きた“入れ替わり”の証拠か</title>

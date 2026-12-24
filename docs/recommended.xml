@@ -7,37 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:22:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:30:12 +0000</lastBuildDate>
     <item>
-      <title>AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった</title>
-      <link>https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <description>エンジニアを30年近くやっています。この1〜2年、仕事の進め方が以前とまったく別物になりました。この記事では、AIの使い方ではなく、使ってみて見えてきた課題と、その向き合い方について書きます。
-
-使い始めは「検索の置き換え」だった
-私のプロジェクトでの役割上、AIでコードを... (source: Qiita - 人気の記事)</description>
-      <guid isPermaLink="true">https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <pubDate>Sun, 20 Dec 2026 22:12:04 +0000</pubDate>
+      <title>ペネトレーションテストを本番環境へ</title>
+      <link>https://zenn.dev/cscloud_blog/articles/43f40b58b96245</link>
+      <description>この記事は、「CSCアドベントカレンダー2026」の24日目の記事です。 どうもセキュリティエンジニアの西川です。クリスマスイブですね。 私は普段 WAF ログ分析やインシデントレスポンスを主務としておりまして、その過程で AI の攻撃の進化を見てきました。 本記事では、その経験から「ペネトレーションテストを本番環境でも実施すべきではないか」という提言をします。 今まで脆弱性診断やペネトレーションテストは検証環境や開発環境で行うべきだとされてきました。それはそうです、データを破壊してしまうかもしれませんし、実際にお客様のユーザーの情報を見てしまう可能性もあります。 またアラートが本物の攻... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/cscloud_blog/articles/43f40b58b96245</guid>
+      <pubDate>Wed, 23 Dec 2026 23:30:05 +0000</pubDate>
     </item>
     <item>
-      <title>インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ</title>
-      <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
-      <description>こんにちは、ネットワールドの海野です。 サーバーや仮想化、AWS を中心に担当してきたインフラエンジニアの視点で、Cloudflare がどのような技術で構成されているかを整理しました。 なお、前提として私自身はネットワークの専門家ではありません。 この記事では、Cloudflare の公式ドキュメントの説明なのか、手元の環... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://blogs.networld.co.jp/entry/2026/12/22/162514</guid>
-      <pubDate>Wed, 23 Dec 2026 00:37:55 +0000</pubDate>
+      <title>チームビルディングとしての雑談のすすめ</title>
+      <link>https://zenn.dev/gonsee/articles/28b252377563f5</link>
+      <description>これは TimeTree Advent Calendar 2026 の24日目の記事です。 最新恋愛リアリティーショーの紹介、エルデンリングの進捗、フリマで中身のわからないスーファミカセットを買った話、チャリで浜名湖一周、知らないアイドルの生誕祭に行った話、内窓施工の利点… これらはすべて弊社iOSチームの定例会議で最近出た話題です。 TimeTreeではカレンダー共有サービス「TimeTree」を開発・運用していますが、各メンバーはいくつもあるプロジェクトのどこかに所属して施策を進めています。プロジェクトとは別軸でiOSエンジニア、Androidエンジニア、バックエンドエンジニアといっ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/gonsee/articles/28b252377563f5</guid>
+      <pubDate>Thu, 24 Dec 2026 03:21:08 +0000</pubDate>
     </item>
     <item>
-      <title>2026年のLLM系論文私的5選</title>
-      <link>https://zenn.dev/mkj/articles/d3a23f94d49e63</link>
-      <description>松尾研究所シニアデータサイエンティストの太田です。 2026年も気づいたら終盤。本記事では今年読んで記憶に残った論文をご紹介して一年を振り返りたいと思います。 なお、私が普段LLMの事後学習に関連するプロジェクトに携わっていることから、LLM系の論文をメインでお届けしたいと思います。また今回の選択基準は、個人的に印象に残ったものであり、多くは自身の研究開発に影響を与えたものです。そのため、世間で影響度の高かった論文とはずれているかもしれない点にご留意ください。 私は社内でAgentic RAGにおける研究開発に携わっています。Agentic RAGに取り組むモチベーションとしては、社内の... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/mkj/articles/d3a23f94d49e63</guid>
-      <pubDate>Mon, 21 Dec 2026 12:30:05 +0000</pubDate>
+      <title>メタフレームワークと Hono</title>
+      <link>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</link>
+      <description>この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレームワークの構成要素としての Hono」という潮流が 2026 年に入って目立つようになってきたことに、筆者は関心をもっています。 この記事では、筆者が開発に携わっている Astro と Void... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</guid>
+      <pubDate>Wed, 23 Dec 2026 08:54:25 +0000</pubDate>
     </item>
     <item>
-      <title>技術ブログを「書いてみようかな」と思うために、私が意識していること</title>
-      <link>https://zenn.dev/mossan06/articles/mossann-blog-motivate</link>
-      <description>この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、普段から意識していることがあります。この記事では、その考え方をいくつか紹介します。 私は自分が書いたブログを、自分の業務を助ける手順書として活用しています。 日々の業務の中には、調べてやってみた... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/mossan06/articles/mossann-blog-motivate</guid>
-      <pubDate>Tue, 22 Dec 2026 04:00:05 +0000</pubDate>
+      <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
+      <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
+      <description>どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書いたものです。 調査などにはAIを使用しています。 忙しい方向けに3行で vitest のバージョンを5に上げる pool を vmThreads または vmForks に設定する 可能であれ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
       <title>その処理 wasm で書く？ JS で書く？</title>
@@ -47,6 +44,13 @@
       <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
     </item>
     <item>
+      <title>ClaudeがWebサービスへの自動ログインに対応 — AIにパスワードを預けることのリスクとは</title>
+      <link>https://techfeed.io/entries/6b2c538bf2b4affbc2f64ab5?from=rss</link>
+      <description>12月23日、Stan Schroederが「Claude can now save your passwords and sign in automatically」と題した記事を公開した。AnthropicのAIアシスタントClaudeがパスワードを保存し、Webサービスへの自動ログインを行う新機能について詳しく紹介している。ClaudeがAIエージェントとしてログインを肩代わりAnthropicのAIアシスタントClaudeが、パスワードを記憶してWebサービスに自動サインインする機能を追加した。現在はベータ版として、米国のPro・Max・Ultraプランユーザーに段階的に展開中だ。グローバル展開の時期は未定とされている。Claudeを日常的に使っているユーザーであれば、外部のWebサービスをClaudeに操作させる機会は多い。その際のログイン作業を自動化するのが今回の機能の狙いだ。1PasswordやBitwardenといった既存の専用パスワードマネージャーがブラウザ拡張機能として動作するのに対し、ClaudeのアプローチはAIエージェントがログインを含むWeb操作全体を引き受 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2c538bf2b4affbc2f64ab5?from=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 23:04:43 +0000</pubDate>
+    </item>
+    <item>
       <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
       <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
       <description>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的に侵入テストを行うシステム 侵入テストや外部のアドバイザリで明らかになった脆弱性を自律的に修正するシステム 今回は後者のシステムについて、Grok Bot と Uvin を組み合わせて実際に運用... (source: Zennのトレンド)</description>
@@ -54,18 +58,18 @@
       <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントにAPIキーを渡し続けるのは、クレジットカードを返してもらわないのと同じ — Ciscoが提唱する「アクションレベルの認可」とは何か</title>
-      <link>https://techfeed.io/entries/6b2b01ecf2b4affbc2f58783?from=rss</link>
-      <description>12月22日、Ciscoが「AI Agents Don't Clock Out: Rethinking Credentials for Every Action」と題した記事を公開した。AIエージェントが常時稼働する時代において、従来の「使い回せるクレデンシャル」がなぜ危険なのか、そしてアクションレベルの認可（エージェントが要求する個々のアクションをその都度ポリシーで評価・承認する設計）でどう解決するかを詳しく解説している。NIK C2という実在のマルウェアを引きながら「スタンディングクレデンシャルの危険性」を具体的に示しており、AIエージェントをセキュリティ管理下に置けている組織が**わずか24%**という現実も突きつける。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b2b01ecf2b4affbc2f58783?from=rss</guid>
-      <pubDate>Tue, 22 Dec 2026 23:04:12 +0000</pubDate>
+      <title>MetaとGoogleのAIスマートグラスを1週間つけ比べた — 「フライトを自動チェックイン」vs「タイマーを設定しますね、と返すだけ」、利便性とプライバシーの分岐点</title>
+      <link>https://techfeed.io/entries/6b2c5317f2b4affbc2f649f3?from=rss</link>
+      <description>12月23日、Wiredが「I Put Both Meta's and Google's AI Agents on My Face」と題した記事を公開した。MetaとGoogleのAIエージェントを搭載したスマートグラスを1週間交互に装着して比較したレポートだ。両者の差が最も端的に現れたのがフライトのチェックインという日常的なタスクで、MetaのMuseが自動でチェックインを完了させる一方、GeminiはWebサイトへのアクセスを拒否し「タイマーで通知します」と返した——この一場面に、AIエージェントの設計思想の違いが凝縮されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2c5317f2b4affbc2f649f3?from=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 23:02:47 +0000</pubDate>
     </item>
     <item>
-      <title>PdMのロールを担いたいエンジニアがやるべきこと</title>
-      <link>https://zenn.dev/my_vision/articles/62811e649f3912</link>
-      <description>最近「プロダクトエンジニア」という言葉を聞く機会が増え、そういう動き方をしたい人も少しずつ増えている感覚があります。 プロダクトエンジニアは、一般的には「プロダクトの成果にまで責任を持つエンジニア」くらいの意味で使われることが多いと思います。ただ、中にはそこからさらに踏み込んで、PdMのロールまで担いたいという人もいます。この記事で扱うのは後者の話です。 プロダクトエンジニアになりたい理由としてよく聞くのは、以下のようなものです。 自分が開発する内容を自分で決められる 自分が現場から聞いた要望を自分で開発して喜んでもらえる AIでエンジニアの仕事が無くなりそうなので、要件定義などもできる... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/my_vision/articles/62811e649f3912</guid>
-      <pubDate>Tue, 22 Dec 2026 03:05:48 +0000</pubDate>
+      <title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
+      <link>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</link>
+      <description>将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公式ルールとして扱われています。 本規則は、公益社団法人日本将棋連盟が主催する棋士・女流棋士の公式棋戦における対局（以下「公式棋戦」）およびアマチュア大会（以下「大会」）において指針となるべき規則... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:07 +0000</pubDate>
     </item>
     <item>
       <title>マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話</title>
@@ -73,13 +77,6 @@
       <description>この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エージェントを利用した並列作業については、すでに詳しい記事が世の中にたくさんあります。なので、今回は仕組みの細かい話... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/moshjp/articles/95942e48e245bf</guid>
       <pubDate>Tue, 22 Dec 2026 02:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた</title>
-      <link>https://zenn.dev/sdb_blog/articles/ai-politeness-persona</link>
-      <description>こんにちは！SDBの矢崎です！ Social Databank Advent Calendar 2026 22日目です！ 皆さん、仕事でもプライベートでもAIを頻繁に使ってらっしゃると思いますが、頼み方ってどれくらい意識してますか？私は性格上、たとえAIでもどうしても人として扱ってしまうので、ほぼ必ず丁寧語で会話してます。でも、社内の他の人のAIへの頼み方を見てみると、かなり人によってまちまち、という感じでした。 その時ふと、「AIには失礼な口調で頼むと正答率が上がる」という論文があったことを思い出しました。また、「あなたは〇〇の専門家です」と役割を与えるのが定番の小技として紹介されてい... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/sdb_blog/articles/ai-politeness-persona</guid>
-      <pubDate>Tue, 22 Dec 2026 09:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
