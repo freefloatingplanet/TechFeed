@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:30:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:20:37 +0000</lastBuildDate>
     <item>
-      <title>Intuit-WAM：記憶に欠けているものだけを予測する、直感優先の世界行動モデル</title>
-      <link>https://arxiv.org/abs/2612.39582v1</link>
-      <description>世界行動モデル（WAM）は、ロボットの行動とともにシーンがどのように進化するかを予測しますが、この予測によってすべての決定がコストのかかるものになります。コストは均一ですが、予測の必要性は均一ではありません。WAMは、何度も処理した状況でも、新しい状況でも、同じ量の計算を行います。既存のアクセラレーションは、WAM内部の計算を短縮するか、予測をスキップするスイッチを学習しますが、高速パスはWAMの一部として残り、スイッチには環境の展開が必要になることがよくあります。そこで、私たちは、凍結されたWAMの前に直観メモリを配置するIntuit-WAMを提案します。直観メモリは、1回の順方向パスでアクションチャンクを提案し、その提案に関する3つの量（タスクの許容度、無知度、曖昧さ）を報告する小さなパラメトリックアンサンブルです。感覚的認識ゲートは、WAMの計算を行う前にこれらの量を比較し、3つのレジームのうちの1つを選択します。直観方式では、WAMを呼び出さずに提案を実行します。融合方式では、提案からWAMの改良処理を1回実行し、2つのコンポーネントをコンポーネントごとに融合します。予測方式で (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39582v1</guid>
-      <pubDate>Wed, 23 Dec 2026 17:34:50 +0000</pubDate>
+      <title>ベルト駆動式アクティブサーフェスを備えた2本指収穫エンドエフェクタによる、手内での方向転換と果実の連続搬送：設計解析と実験室での概念実証</title>
+      <link>https://arxiv.org/abs/2612.41306v1</link>
+      <description>ほとんどの果物収穫用エンドエフェクタは、果物を静止した接触面で保持するため、アームは果物が分離されるたびに解放点に戻る必要があります。本研究では、能動的に駆動される指面が果物を把持し、手の中で向きを変え、分離後にエンドエフェクタから果物を運び出すベルト式の2本指エンドエフェクタを提案します。設計解析により、51～95 mmの果物に対応する指の開口部のサイズを決定し、公表されているリンゴの組織力の限界と最小の果物をねじり落とすのに必要な摩擦との間の接触距離を制限し、ベルトの動きと果物の移送および回転との関係を明らかにしました。3軸リニアアームに取り付けられたエンドエフェクタは、3回の実験室試験で評価されました。6種類のリンゴとトマト42個に対する把持試験では、すべての果物が分離および移送中、安定した把持角度で保持され、その角度は直径とともに直線的に減少し、予測された最初の接触角度以上を維持しました。ベルトの反対方向の動きにより、保持された果実の初期方向ずれ 10° ～ 30° が実効滑り係数 0.91 で補正され、平均絶対最終ずれは 1.9° となった。一方、手首の回転により、エンドエフ (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41306v1</guid>
+      <pubDate>Thu, 24 Dec 2026 17:36:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

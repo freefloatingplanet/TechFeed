@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:20:34 +0000</lastBuildDate>
     <item>
       <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
       <link>https://sorabatake.jp/47545/</link>
@@ -44,13 +44,6 @@
       <pubDate>Wed, 23 Dec 2026 08:35:38 +0000</pubDate>
     </item>
     <item>
-      <title>欧州の宇宙ベンチャー投資は過去最高の25億ユーロに。ESPIディレクターが語る日欧の共通課題と協業の機会</title>
-      <link>https://sorabatake.jp/47724/</link>
-      <description>FINOLABが主催する宇宙×金融カンファレンス「G-SFIA 2026」の基調講演にて、欧州宇宙政策研究所（ESPI）のディレクター、Hermann Ludwig Moeller氏が語った内容を紹介します。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47724/</guid>
-      <pubDate>Mon, 07 Dec 2026 03:00:01 +0000</pubDate>
-    </item>
-    <item>
       <title>キオクシア、熱で劣化を回復させる「自己再生SSD」の研究開発を開始　市販品を低軌道で活用へ</title>
       <link>https://sorae.info/space/20261223-kioxia-self-healing-ssd.html</link>
       <description>キオクシアは2026年12月21日、JAXA（宇宙航空研究開発機構）が運営する宇宙戦略基金事業で採択された「宇宙線および温度変化対策・熱を利用した自己再生SSDの研究開発」について、補助金の交付が決まり、研究開発を始めた… (source: sorae 宇宙へのポータルサイト)</description>
@@ -77,6 +70,13 @@
       <description>衛星データプラットフォーム「Tellus」を展開するTellus Globalは、さくらインターネット傘下の株式会社Tellusから経営陣によるMBOに伴って事業を承継し、総額9億円超の資金調達を完了したと発表。本MBOのキーマンである2人のキャリアと思いを伺いました。 (source: 宙畑)</description>
       <guid isPermaLink="true">https://sorabatake.jp/47588/</guid>
       <pubDate>Thu, 10 Dec 2026 23:00:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>準惑星「ハウメア」の内部は氷のマントルと岩石の核に分かれている　衛星の動きから判明</title>
+      <link>https://sorae.info/astronomy/20261225-haumea.html</link>
+      <description>セントラルフロリダ大学のBenjamin Proudfoot氏を筆頭とする研究チームは、準惑星「ハウメア」の内部がマントルと核（コア）に分化していることを衛星の動きから確認したとする研究成果を発表しました。研究チームの成… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20261225-haumea.html</guid>
+      <pubDate>Fri, 25 Dec 2026 07:52:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

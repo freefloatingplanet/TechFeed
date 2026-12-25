@@ -7,35 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:30:12 +0000</lastBuildDate>
-    <item>
-      <title>ペネトレーションテストを本番環境へ</title>
-      <link>https://zenn.dev/cscloud_blog/articles/43f40b58b96245</link>
-      <description>この記事は、「CSCアドベントカレンダー2026」の24日目の記事です。 どうもセキュリティエンジニアの西川です。クリスマスイブですね。 私は普段 WAF ログ分析やインシデントレスポンスを主務としておりまして、その過程で AI の攻撃の進化を見てきました。 本記事では、その経験から「ペネトレーションテストを本番環境でも実施すべきではないか」という提言をします。 今まで脆弱性診断やペネトレーションテストは検証環境や開発環境で行うべきだとされてきました。それはそうです、データを破壊してしまうかもしれませんし、実際にお客様のユーザーの情報を見てしまう可能性もあります。 またアラートが本物の攻... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/cscloud_blog/articles/43f40b58b96245</guid>
-      <pubDate>Wed, 23 Dec 2026 23:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>チームビルディングとしての雑談のすすめ</title>
-      <link>https://zenn.dev/gonsee/articles/28b252377563f5</link>
-      <description>これは TimeTree Advent Calendar 2026 の24日目の記事です。 最新恋愛リアリティーショーの紹介、エルデンリングの進捗、フリマで中身のわからないスーファミカセットを買った話、チャリで浜名湖一周、知らないアイドルの生誕祭に行った話、内窓施工の利点… これらはすべて弊社iOSチームの定例会議で最近出た話題です。 TimeTreeではカレンダー共有サービス「TimeTree」を開発・運用していますが、各メンバーはいくつもあるプロジェクトのどこかに所属して施策を進めています。プロジェクトとは別軸でiOSエンジニア、Androidエンジニア、バックエンドエンジニアといっ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/gonsee/articles/28b252377563f5</guid>
-      <pubDate>Thu, 24 Dec 2026 03:21:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>メタフレームワークと Hono</title>
-      <link>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</link>
-      <description>この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレームワークの構成要素としての Hono」という潮流が 2026 年に入って目立つようになってきたことに、筆者は関心をもっています。 この記事では、筆者が開発に携わっている Astro と Void... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</guid>
-      <pubDate>Wed, 23 Dec 2026 08:54:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
-      <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
-      <description>どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書いたものです。 調査などにはAIを使用しています。 忙しい方向けに3行で vitest のバージョンを5に上げる pool を vmThreads または vmForks に設定する 可能であれ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
-      <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 13:20:31 +0000</lastBuildDate>
     <item>
       <title>その処理 wasm で書く？ JS で書く？</title>
       <link>https://zenn.dev/progate/articles/when-to-use-wasm</link>
@@ -44,11 +16,11 @@
       <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
     </item>
     <item>
-      <title>ClaudeがWebサービスへの自動ログインに対応 — AIにパスワードを預けることのリスクとは</title>
-      <link>https://techfeed.io/entries/6b2c538bf2b4affbc2f64ab5?from=rss</link>
-      <description>12月23日、Stan Schroederが「Claude can now save your passwords and sign in automatically」と題した記事を公開した。AnthropicのAIアシスタントClaudeがパスワードを保存し、Webサービスへの自動ログインを行う新機能について詳しく紹介している。ClaudeがAIエージェントとしてログインを肩代わりAnthropicのAIアシスタントClaudeが、パスワードを記憶してWebサービスに自動サインインする機能を追加した。現在はベータ版として、米国のPro・Max・Ultraプランユーザーに段階的に展開中だ。グローバル展開の時期は未定とされている。Claudeを日常的に使っているユーザーであれば、外部のWebサービスをClaudeに操作させる機会は多い。その際のログイン作業を自動化するのが今回の機能の狙いだ。1PasswordやBitwardenといった既存の専用パスワードマネージャーがブラウザ拡張機能として動作するのに対し、ClaudeのアプローチはAIエージェントがログインを含むWeb操作全体を引き受 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b2c538bf2b4affbc2f64ab5?from=rss</guid>
-      <pubDate>Wed, 23 Dec 2026 23:04:43 +0000</pubDate>
+      <title>トランプ政権のAIタスクフォース、「新規規制は作らない」——既存法の活用で各省庁に対応を指示</title>
+      <link>https://techfeed.io/entries/6b2da4a4511c2372e170d9d0?from=rss</link>
+      <description>12月24日、FedScoopが「Trump's AI task force tells agencies to address risks with existing laws」と題した記事を公開した。トランプ政権が設置したAIタスクフォースが「新たな規制は一切作らない」という方針を明文化し、各省庁に既存法の範囲内でAIリスクへ対処するよう指示したというものだ。AIを巡る規制論議が活発化する中、政府機関に「規制の自制」を制度的に求めるこのメモは、バイデン前政権のアプローチとの明確な決別を示している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2da4a4511c2372e170d9d0?from=rss</guid>
+      <pubDate>Thu, 24 Dec 2026 23:03:00 +0000</pubDate>
     </item>
     <item>
       <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
@@ -58,18 +30,39 @@
       <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
     </item>
     <item>
-      <title>MetaとGoogleのAIスマートグラスを1週間つけ比べた — 「フライトを自動チェックイン」vs「タイマーを設定しますね、と返すだけ」、利便性とプライバシーの分岐点</title>
-      <link>https://techfeed.io/entries/6b2c5317f2b4affbc2f649f3?from=rss</link>
-      <description>12月23日、Wiredが「I Put Both Meta's and Google's AI Agents on My Face」と題した記事を公開した。MetaとGoogleのAIエージェントを搭載したスマートグラスを1週間交互に装着して比較したレポートだ。両者の差が最も端的に現れたのがフライトのチェックインという日常的なタスクで、MetaのMuseが自動でチェックインを完了させる一方、GeminiはWebサイトへのアクセスを拒否し「タイマーで通知します」と返した——この一場面に、AIエージェントの設計思想の違いが凝縮されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b2c5317f2b4affbc2f649f3?from=rss</guid>
-      <pubDate>Wed, 23 Dec 2026 23:02:47 +0000</pubDate>
+      <title>コーディングエージェントとライブラリの進化</title>
+      <link>https://zenn.dev/sisiodos/articles/25b075a80f269f</link>
+      <description>コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理解し、必要に応じてライブラリを拡張するよりも、直接実装した方が効率的な場合があるのだ。 これは個々の開発タスクにお... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/sisiodos/articles/25b075a80f269f</guid>
+      <pubDate>Thu, 24 Dec 2026 01:21:11 +0000</pubDate>
     </item>
     <item>
-      <title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
-      <link>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</link>
-      <description>将棋は、情報科学において二人零和有限確定完全情報ゲームに分類されます。2人の対局者が偶然や隠し情報のない状態で交互に手を指し、有限の手数で決着がつき、双方の得点の和は常に0になる（零和）ゲームです。 しかし、実際の将棋のルールを厳密に見ていくと、この前提が成り立たず勝敗が一意に決まらない局面、さらには「双方負け」になる局面が存在することをご存知でしょうか？ 将棋では一般に日本将棋連盟の対局規則が公式ルールとして扱われています。 本規則は、公益社団法人日本将棋連盟が主催する棋士・女流棋士の公式棋戦における対局（以下「公式棋戦」）およびアマチュア大会（以下「大会」）において指針となるべき規則... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</guid>
-      <pubDate>Wed, 23 Dec 2026 09:00:07 +0000</pubDate>
+      <title>英国の判事がAIの迎合性（sycophancy）に対処するプロンプト指示を法廷に導入 — 「捏造するな、迎合するな」が司法文書の新ルールに</title>
+      <link>https://techfeed.io/entries/6b2da392511c2372e170d897?from=rss</link>
+      <description>12月24日、Ars Technicaが「"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts」と題した記事を公開した。この記事では、AIが生成した訴状の氾濫に頭を抱えた英国の判事が、適切なプロンプト設計を訴訟当事者に提案するという異例の事態について詳しく紹介されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2da392511c2372e170d897?from=rss</guid>
+      <pubDate>Thu, 24 Dec 2026 22:58:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか</title>
+      <link>https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</link>
+      <description>この記事は Deep Groove Product &amp; Tech アドベントカレンダー 2026 の25日目、最終日の記事です。 AI がコードを書くようになったいま、エンジニアはどんなキャリアを描けばよいのか。計算機の歴史を手がかりに考えます。 「コンピュータ」は、もともと機械の名前ではなく、計算をする人を指す言葉でした。 1940年代、NASA の前身の研究所には、航空研究の膨大なデータを手作業で計算する女性たちの部署がありました。その部署を率いたのが、数学者のドロシー・ヴォーンです。映画『ドリーム』（原題 Hidden Figures）で知った方もいるかもしれません。計算の腕は確か... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</guid>
+      <pubDate>Fri, 25 Dec 2026 05:23:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
+      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
+      <description>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
+      <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>育児を手助けする AI エージェントを作成してみた</title>
+      <link>https://zenn.dev/yutakon/articles/2cf328e57dd785</link>
+      <description>昨年の「MEKIKI X AI ハッカソンもぐもぐ勉強会 Advent Calendar 2025」に続き、今年もアドベントカレンダー「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」を実施します。この記事は24日目の記事です！ まずは、メリークリスマス さて、 「赤ちゃんが寝たので、少しゲームをしてもいいだろうか？」 育児や家事の合間に、自分の時間を取りたいと思うことがあります。ただ、その判断には、赤ちゃんの様子だけでなく、残っている家事や家族の予定も関係します。 育児記録を確認し、カレンダーを開き、やり残した家事を思い出す。情報はそ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/yutakon/articles/2cf328e57dd785</guid>
+      <pubDate>Thu, 24 Dec 2026 07:08:37 +0000</pubDate>
     </item>
     <item>
       <title>マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話</title>
@@ -77,6 +70,13 @@
       <description>この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エージェントを利用した並列作業については、すでに詳しい記事が世の中にたくさんあります。なので、今回は仕組みの細かい話... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/moshjp/articles/95942e48e245bf</guid>
       <pubDate>Tue, 22 Dec 2026 02:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
+      <link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link>
+      <description>English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに広げる話は別記事に回していました。 今回は、その続きの一部です。いま、お客さま向けの既存のECサービスを、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/aircloset/articles/4456f7ea0a979e</guid>
+      <pubDate>Thu, 24 Dec 2026 23:38:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
