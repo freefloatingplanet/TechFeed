@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:20:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:40:16 +0000</lastBuildDate>
     <item>
       <title>「食料品が普通の値段で購入できなくなる前に」農林水産省に聞く、スマート農業推進の必要性と衛星データ活用のこれから</title>
       <link>https://sorabatake.jp/47545/</link>
@@ -16,18 +16,18 @@
       <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
     </item>
     <item>
-      <title>10gの試料獲得に約4.5トン。火星衛星探査機MMXのミッションと、MMXを支える宇宙専業ではない企業の技術</title>
-      <link>https://sorabatake.jp/47856/</link>
-      <description>火星圏との往復と自律着陸という難題に、日本の技術を集めて挑むMMX。宇宙専業ではない企業も本業の技術で関わる、宇宙参入の一例を紹介します。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47856/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:05:41 +0000</pubDate>
-    </item>
-    <item>
       <title>火星探査車「キュリオシティ」が火星での最長稼働記録を更新　5年ぶりのセルフィーも公開</title>
       <link>https://sorae.info/space/20261224-curiosity-longest-mission.html</link>
       <description>NASA（アメリカ航空宇宙局）は2026年12月23日付で、火星探査車「キュリオシティ（Curiosity）」が火星表面での最長稼働記録を更新したと発表しました。 2012年8月の着陸から約14年4か月を経て、キュリオシ… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/space/20261224-curiosity-longest-mission.html</guid>
       <pubDate>Thu, 24 Dec 2026 09:27:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>10gの試料獲得に約4.5トン。火星衛星探査機MMXのミッションと、MMXを支える宇宙専業ではない企業の技術</title>
+      <link>https://sorabatake.jp/47856/</link>
+      <description>火星圏との往復と自律着陸という難題に、日本の技術を集めて挑むMMX。宇宙専業ではない企業も本業の技術で関わる、宇宙参入の一例を紹介します。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47856/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:05:41 +0000</pubDate>
     </item>
     <item>
       <title>【IAC2026現地レポート】世界最大級の宇宙国際会議から見えた、宇宙産業の最前線</title>

@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:20:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:40:12 +0000</lastBuildDate>
+    <item>
+      <title>2026年末、AI コーディング環境の現在地</title>
+      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
+      <description>2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Rex は本当に細かなところまで UI/UX が磨き込まれています。使っていて楽しい！スマホアプリもあってリモートのセ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/route06/articles/ada3490bde22a4</guid>
+      <pubDate>Thu, 24 Dec 2026 02:23:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIエージェントの「記憶」は本当に機能しているか — 公開ベンチマークを信じる前に自前で計測すべき理由</title>
+      <link>https://techfeed.io/entries/6b2ef19c511c2372e1717c6a?from=rss</link>
+      <description>12月25日、Redisが「How to test and benchmark AI memory performance」と題した記事を公開した。公開ベンチマークスコアを参照してメモリサービスを選定したとき、実環境で同じ性能が出るとは限らない。Redisの検証では、同一条件で再評価した結果、公開スコアと一致したシステムはわずか1つだった。この記事では、その落とし穴を踏まえて「自分のエージェントで、自分の会話データを使って計測する」方法を詳しく解説している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2ef19c511c2372e1717c6a?from=rss</guid>
+      <pubDate>Fri, 25 Dec 2026 22:43:40 +0000</pubDate>
+    </item>
     <item>
       <title>その処理 wasm で書く？ JS で書く？</title>
       <link>https://zenn.dev/progate/articles/when-to-use-wasm</link>
@@ -16,18 +30,18 @@
       <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
     </item>
     <item>
-      <title>トランプ政権のAIタスクフォース、「新規規制は作らない」——既存法の活用で各省庁に対応を指示</title>
-      <link>https://techfeed.io/entries/6b2da4a4511c2372e170d9d0?from=rss</link>
-      <description>12月24日、FedScoopが「Trump's AI task force tells agencies to address risks with existing laws」と題した記事を公開した。トランプ政権が設置したAIタスクフォースが「新たな規制は一切作らない」という方針を明文化し、各省庁に既存法の範囲内でAIリスクへ対処するよう指示したというものだ。AIを巡る規制論議が活発化する中、政府機関に「規制の自制」を制度的に求めるこのメモは、バイデン前政権のアプローチとの明確な決別を示している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b2da4a4511c2372e170d9d0?from=rss</guid>
-      <pubDate>Thu, 24 Dec 2026 23:03:00 +0000</pubDate>
+      <title>デザイナーとエンジニアは筋トレをしなさい</title>
+      <link>https://zenn.dev/appleworld/articles/53a1b755ef810c</link>
+      <description>デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと 最初の1週間のメニュー おすすめのサプリ この記事は、筋トレ歴4年の僕個人の感想です。医療やトレーニングの専門家で... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/appleworld/articles/53a1b755ef810c</guid>
+      <pubDate>Fri, 25 Dec 2026 11:32:04 +0000</pubDate>
     </item>
     <item>
-      <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-      <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
-      <description>Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的に侵入テストを行うシステム 侵入テストや外部のアドバイザリで明らかになった脆弱性を自律的に修正するシステム 今回は後者のシステムについて、Grok Bot と Uvin を組み合わせて実際に運用... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</guid>
-      <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
+      <title>MetaがAI広告の「製造から配信まで」を垂直統合 — デモ動画がAIの脅威として拡散するDead Internetの構造</title>
+      <link>https://techfeed.io/entries/6b2ef06d511c2372e1717c38?from=rss</link>
+      <description>12月24日、Jason Koeblerが「Meta Has Created a Circular Dead Internet of AI Advertising Hell」と題した記事を公開した。MetaのAI動画生成ツールが広告インフラに組み込まれ、AI生成コンテンツが「Dead Internet」を循環し続ける構造について詳しく紹介している。Dead Internetとは、「ネット上のコンテンツの大半がボットや自動生成によって占められ、本物の人間の声が消えていく」という概念だ。今回の事例はその概念を更新するような出来事として取り上げられている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2ef06d511c2372e1717c38?from=rss</guid>
+      <pubDate>Fri, 25 Dec 2026 22:38:37 +0000</pubDate>
     </item>
     <item>
       <title>コーディングエージェントとライブラリの進化</title>
@@ -37,11 +51,11 @@
       <pubDate>Thu, 24 Dec 2026 01:21:11 +0000</pubDate>
     </item>
     <item>
-      <title>英国の判事がAIの迎合性（sycophancy）に対処するプロンプト指示を法廷に導入 — 「捏造するな、迎合するな」が司法文書の新ルールに</title>
-      <link>https://techfeed.io/entries/6b2da392511c2372e170d897?from=rss</link>
-      <description>12月24日、Ars Technicaが「"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts」と題した記事を公開した。この記事では、AIが生成した訴状の氾濫に頭を抱えた英国の判事が、適切なプロンプト設計を訴訟当事者に提案するという異例の事態について詳しく紹介されている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b2da392511c2372e170d897?from=rss</guid>
-      <pubDate>Thu, 24 Dec 2026 22:58:26 +0000</pubDate>
+      <title>「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した</title>
+      <link>https://zenn.dev/tellernovel_inc/articles/native-to-react-native</link>
+      <description>こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ SwiftとKotlinで9年間作ってきたテラーノベルのアプリを、React Native（Expo）で書き直しました。 2026年12月にiOS版をリリースしました。Android版も開発とQAは終わっていますが、年末に入るため、年明けに公開する予定です。 この記事では、なぜ書き直したのか、どのように進めたのか、どんな効果があったのかを紹介します。 テラーノベルは小説投稿プラットフォームです。 当初は「TELLER」という名前で、チャット形式で物語を読む「チャットノベル」... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/tellernovel_inc/articles/native-to-react-native</guid>
+      <pubDate>Fri, 25 Dec 2026 04:05:26 +0000</pubDate>
     </item>
     <item>
       <title>AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか</title>
@@ -51,32 +65,18 @@
       <pubDate>Fri, 25 Dec 2026 05:23:37 +0000</pubDate>
     </item>
     <item>
-      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
-      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
-      <description>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
-      <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
+      <title>AIテストで「合格/不合格」は通用しない — 幻覚・非決定性・バイアスに既存のテスト手法をどう適用するか</title>
+      <link>https://techfeed.io/entries/6b2ef1bd511c2372e1717c73?from=rss</link>
+      <description>12月24日、Ben Lindersが「Testing AI Systems: Same Techniques on a Different Landscape」と題した記事を公開した。この記事では、AIシステムに固有のリスク（幻覚・非決定性・バイアス）に対して、従来のリスクベーステストをどう適用するかについて詳しく紹介されている。LLMをはじめとするAIシステムの本番投入が加速する中、テスト手法の刷新は業界全体の急務となっている。従来のソフトウェアテストは「期待値と実出力の1対1照合」を前提としてきたが、AIシステムはその前提を根底から崩す。同じプロンプトへの応答が毎回異なり、事実誤認（幻覚）が確率的に混入し、学習データに由来するバイアスが出力に滲む——こうした特性は、単純なpass/fail判定とは相性が悪い。CI/CDパイプラインへのAIテスト統合も模索されているが、非決定性をどう扱うかという根本問題が解決されなければ、自動化の恩恵も限定的にとどまる。Agile Testing DaysでのDominique Mühlbauerの講演「Back to the Basics」は、こ (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2ef1bd511c2372e1717c73?from=rss</guid>
+      <pubDate>Fri, 25 Dec 2026 22:44:13 +0000</pubDate>
     </item>
     <item>
-      <title>育児を手助けする AI エージェントを作成してみた</title>
-      <link>https://zenn.dev/yutakon/articles/2cf328e57dd785</link>
-      <description>昨年の「MEKIKI X AI ハッカソンもぐもぐ勉強会 Advent Calendar 2025」に続き、今年もアドベントカレンダー「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」を実施します。この記事は24日目の記事です！ まずは、メリークリスマス さて、 「赤ちゃんが寝たので、少しゲームをしてもいいだろうか？」 育児や家事の合間に、自分の時間を取りたいと思うことがあります。ただ、その判断には、赤ちゃんの様子だけでなく、残っている家事や家族の予定も関係します。 育児記録を確認し、カレンダーを開き、やり残した家事を思い出す。情報はそ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/yutakon/articles/2cf328e57dd785</guid>
-      <pubDate>Thu, 24 Dec 2026 07:08:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話</title>
-      <link>https://zenn.dev/moshjp/articles/95942e48e245bf</link>
-      <description>この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エージェントを利用した並列作業については、すでに詳しい記事が世の中にたくさんあります。なので、今回は仕組みの細かい話... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/moshjp/articles/95942e48e245bf</guid>
-      <pubDate>Tue, 22 Dec 2026 02:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由</title>
-      <link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link>
-      <description>English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに広げる話は別記事に回していました。 今回は、その続きの一部です。いま、お客さま向けの既存のECサービスを、... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/aircloset/articles/4456f7ea0a979e</guid>
-      <pubDate>Thu, 24 Dec 2026 23:38:58 +0000</pubDate>
+      <title>MetaのAIスマートグラス、オランダで販売禁止に — 「気づかれずに撮影できる設計」がGDPR違反と認定</title>
+      <link>https://techfeed.io/entries/6b2ef1b1511c2372e1717c70?from=rss</link>
+      <description>12月25日、The Decoderが「Dutch court orders Meta to stop selling its AI smart glasses immediately」と題した記事を公開した。オランダの裁判所がMetaのAIスマートグラス「Ray-Ban Meta」について、盗撮ツールとして悪用された実態を認定したうえで、国内での販売即時停止を命じた。見た目が通常のサングラスと区別しにくい設計と、録画中であることを示すLEDインジケーターの視認性の低さが問題視されており、AI搭載ウェアラブルデバイスへの欧州規制が物理的な製品設計にまで踏み込んだ初の事例として注目される。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2ef1b1511c2372e1717c70?from=rss</guid>
+      <pubDate>Fri, 25 Dec 2026 22:44:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
