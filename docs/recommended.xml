@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:52:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:55:08 +0000</lastBuildDate>
+    <item>
+      <title>2026年末、AI コーディング環境の現在地</title>
+      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
+      <description>2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Rex は本当に細かなところまで UI/UX が磨き込まれています。使っていて楽しい！スマホアプリもあってリモートのセ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/route06/articles/ada3490bde22a4</guid>
+      <pubDate>Thu, 24 Dec 2026 02:23:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>ping はもう setuid されていないし、raw socket も使ってない</title>
+      <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
+      <description>ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いてしまった。 え、じゃあなんで動いてんの？ と言うわけで、実際に手を動かして確認してみた。 なお、確認には WSL2... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</guid>
+      <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
+    </item>
     <item>
       <title>マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域</title>
       <link>https://zenn.dev/google_cloud_jp/articles/82a7572741c218</link>
@@ -16,11 +30,18 @@
       <pubDate>Fri, 25 Dec 2026 09:26:38 +0000</pubDate>
     </item>
     <item>
-      <title>僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周</title>
-      <link>https://note.com/shu_yamaguchi/n/n8af5bcd56855</link>
-      <description>年の瀬ですね。 あらためて今年を振り返ってみると、2026年は、本当に「AIについて何か話をして欲しい」と頼まれる機会の多い一年でした。 僕は特にAIの専門家というわけでもないのですが、なぜなのかな？ということを考えるに、濁流のような勢いになっている「AIの社会実装で未来は大きく変わる」という声に対して、カ... (source: はてなブックマーク - 人気エントリー - テクノロジー)</description>
-      <guid isPermaLink="true">https://note.com/shu_yamaguchi/n/n8af5bcd56855</guid>
-      <pubDate>Sun, 27 Dec 2026 05:32:27 +0000</pubDate>
+      <title>SNSの隅に小さな広場を作った話</title>
+      <link>https://zenn.dev/betoneto/articles/1b889f15b82c84</link>
+      <description>はじめまして。Nostrクライアント nokakoi を作っている、betonetoです。 nokakoiは、タイムラインが指の下でずれないことや、コンパクトで軽快に読めることを大事にして作ってきたWebクライアントです。そこに最近、「うろうろ」という小さな広場を追加しました。投稿するとキャラクター（うろびと）が吹き出しを出し、リアクションすると相手に近寄り、ジャンプしたり、踊ったり、雪の日には雪玉を投げたりします。アイテムを拾って着替えたり、コインを集めたり、βテスト広場では相撲で対戦したりもできます。 きっかけは、SNSの「いる感じ」をもっと感覚的にできないか、というところでした。タ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/betoneto/articles/1b889f15b82c84</guid>
+      <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>デザイナーとエンジニアは筋トレをしなさい</title>
+      <link>https://zenn.dev/appleworld/articles/53a1b755ef810c</link>
+      <description>デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと 最初の1週間のメニュー おすすめのサプリ この記事は、筋トレ歴4年の僕個人の感想です。医療やトレーニングの専門家で... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/appleworld/articles/53a1b755ef810c</guid>
+      <pubDate>Fri, 25 Dec 2026 11:32:04 +0000</pubDate>
     </item>
     <item>
       <title>ダークファクトリーを作るためのメンタルモデルと実装例</title>
@@ -30,13 +51,6 @@
       <pubDate>Fri, 25 Dec 2026 16:10:17 +0000</pubDate>
     </item>
     <item>
-      <title>投資界隈の「逆神」を数理モデルで考えてみた</title>
-      <link>https://zenn.dev/ageonsen/articles/d1a97a62989d29</link>
-      <description>この記事を書いたきっかけは、UKIさんの以下の投稿です。 YouTubeだけでなく、Xでもいわゆる「逆神」と呼ばれる投資系インフルエンサーが散見されます。あまりにも見事に逆を行く投資家もいるので、何かしら個人の投資スキル以外の要因も影響しているのではないかと考えました。 特に気になったのが、彼らのフォロワー数です。逆神として認識されているにもかかわらず、多くのフォロワーを抱えているというのは、なかなか面白い現象だと思います。 そこで、フォロワー数とフォロワーが認識する投資家の予測能力には、何らかの相互作用があるのではないかと考え、進化ゲーム理論を用いて簡単な数理モデルを立て、その性質を調... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ageonsen/articles/d1a97a62989d29</guid>
-      <pubDate>Sun, 27 Dec 2026 02:55:35 +0000</pubDate>
-    </item>
-    <item>
       <title>AI 時代のソフトウェアエンジニアの生き方と学び方</title>
       <link>https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</link>
       <description>※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できるようになり、もうコードを読んでないという人も多いと思います。AI なしで仕事をしていた頃に戻りたいという人はもうあまりいないでしょう。 しかしこれは、これ... (source: Zennのトレンド)</description>
@@ -44,25 +58,18 @@
       <pubDate>Fri, 25 Dec 2026 03:26:07 +0000</pubDate>
     </item>
     <item>
-      <title>「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した</title>
-      <link>https://zenn.dev/tellernovel_inc/articles/native-to-react-native</link>
-      <description>こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ SwiftとKotlinで9年間作ってきたテラーノベルのアプリを、React Native（Expo）で書き直しました。 2026年12月にiOS版をリリースしました。Android版も開発とQAは終わっていますが、年末に入るため、年明けに公開する予定です。 この記事では、なぜ書き直したのか、どのように進めたのか、どんな効果があったのかを紹介します。 テラーノベルは小説投稿プラットフォームです。 当初は「TELLER」という名前で、チャット形式で物語を読む「チャットノベル」... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/tellernovel_inc/articles/native-to-react-native</guid>
-      <pubDate>Fri, 25 Dec 2026 04:05:26 +0000</pubDate>
+      <title>誰でもアプリが作れる時代の、「引き算力の磨き方 — 辻・本郷 ITコンサルティング CIOに聞く、AI時代の攻めと守り</title>
+      <link>https://techfeed.io/entries/6b2e0c25511c2372e1712c56?from=rss</link>
+      <description>これまで人に頼まなければ作れなかったものが、AIを使えば、手元で、誰でも作れるようになった。社内アプリも、資料も、驚くほど簡単に、大量に生まれていく。だが、その裏側で、セキュリティリスクはかつてない勢いで高まっている。辻・本郷 ITコンサルティングの今西善昭氏は、こうした時代にこそ問われるのは「引き算力」だと語る。日本最大級の税理士法人グループで、AIとセキュリティの推進を担う今西氏。攻めすぎず、守りすぎない。AI時代の攻めと守りのあり方と、そのための「引き算力」の磨き方を聞いた。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b2e0c25511c2372e1712c56?from=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 02:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>米国の健康保険の84%がAI審査を導入済み — 医師でなくAIが判断することを禁じる「Doctors Not AI Act」が超党派で浮上</title>
-      <link>https://techfeed.io/entries/6b304201511c2372e171d939?from=rss</link>
-      <description>12月27日、Futurismが「Congress Considering Law to Illegalize AI Making Health Insurance Denials」と題した記事を公開した。米議会では現在、AIによる健康保険の給付拒否を禁止する超党派法案「Doctors Not AI Act」が審議されている。共和・民主両党が手を組んだ超党派での立法動議という点が、今回の法案の最大の特徴だ。医療保険審査へのAI導入を巡る対立は党派を超えた問題として認識されており、その背景には業界の急速な自動化と患者への影響に対する広範な懸念がある。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b304201511c2372e171d939?from=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 22:38:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか</title>
-      <link>https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</link>
-      <description>この記事は Deep Groove Product &amp; Tech アドベントカレンダー 2026 の25日目、最終日の記事です。 AI がコードを書くようになったいま、エンジニアはどんなキャリアを描けばよいのか。計算機の歴史を手がかりに考えます。 「コンピュータ」は、もともと機械の名前ではなく、計算をする人を指す言葉でした。 1940年代、NASA の前身の研究所には、航空研究の膨大なデータを手作業で計算する女性たちの部署がありました。その部署を率いたのが、数学者のドロシー・ヴォーンです。映画『ドリーム』（原題 Hidden Figures）で知った方もいるかもしれません。計算の腕は確か... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</guid>
-      <pubDate>Fri, 25 Dec 2026 05:23:37 +0000</pubDate>
+      <title>ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました</title>
+      <link>https://zenn.dev/bun913/articles/8445f7db219f2f</link>
+      <description>こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか面白そうなので ISTQB の試験を15〜20種類ほど取ってみようと考えています（この試験で9種類目になります）。... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/bun913/articles/8445f7db219f2f</guid>
+      <pubDate>Sat, 26 Dec 2026 08:05:24 +0000</pubDate>
     </item>
     <item>
       <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
@@ -70,13 +77,6 @@
       <description>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
       <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -</title>
-      <link>https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3</link>
-      <description>この記事はHacobell Developers Advent Calendar 2026の25日目、最終日の記事です。 ハコベルでシステム開発部長/VPoEを務めている丸山です。 今年のカレンダーには、AIで仕事のやり方が変わった話が並びました。通して読むと、共通する流れが見えます。AIが書く量と速さは大きく伸びた一方で、人が読んで判断し、決めるところが新しいボトルネックになり、各チームはそこを作り直しています。 では、AIが作る時代に、エンジニアには何を期待し、何を目指すのでしょうか。最終日のこの記事では、この問いに対するハコベルの開発組織としての考えを書きます。我々はこの秋にグレー... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3</guid>
-      <pubDate>Fri, 25 Dec 2026 00:01:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
