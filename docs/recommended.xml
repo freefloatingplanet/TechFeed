@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:55:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:44:55 +0000</lastBuildDate>
     <item>
-      <title>2026年末、AI コーディング環境の現在地</title>
-      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
-      <description>2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Rex は本当に細かなところまで UI/UX が磨き込まれています。使っていて楽しい！スマホアプリもあってリモートのセ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/route06/articles/ada3490bde22a4</guid>
-      <pubDate>Thu, 24 Dec 2026 02:23:26 +0000</pubDate>
+      <title>FFT のアルゴリズムを数学的に改善した話</title>
+      <link>https://zenn.dev/genf740/articles/ef51af57052140</link>
+      <description>2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer &amp; Feig (1993) の から に改善しました。 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/genf740/articles/ef51af57052140</guid>
+      <pubDate>Mon, 28 Dec 2026 16:48:04 +0000</pubDate>
     </item>
     <item>
       <title>ping はもう setuid されていないし、raw socket も使ってない</title>
@@ -23,18 +23,11 @@
       <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
     </item>
     <item>
-      <title>マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/82a7572741c218</link>
-      <description>みなさん、こんにちは！Google Cloud の高田です。 この記事は Google Cloud Japan Advent Calendar 2026 の 25 日目（最終日）の記事です。メリークリスマス！ということで、24 日の夜に、いそいそとブログを書いております。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 今年のアドベントカレンダーは、1 日目の「2027年、AI をどう捉えるか」から始まりました。モデル自体が前提の基盤になっていく中で、これからはその周りの仕組みや仕事の進め方が問われる、というお話です。 最終日の今日は、2026 ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/google_cloud_jp/articles/82a7572741c218</guid>
-      <pubDate>Fri, 25 Dec 2026 09:26:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>SNSの隅に小さな広場を作った話</title>
-      <link>https://zenn.dev/betoneto/articles/1b889f15b82c84</link>
-      <description>はじめまして。Nostrクライアント nokakoi を作っている、betonetoです。 nokakoiは、タイムラインが指の下でずれないことや、コンパクトで軽快に読めることを大事にして作ってきたWebクライアントです。そこに最近、「うろうろ」という小さな広場を追加しました。投稿するとキャラクター（うろびと）が吹き出しを出し、リアクションすると相手に近寄り、ジャンプしたり、踊ったり、雪の日には雪玉を投げたりします。アイテムを拾って着替えたり、コインを集めたり、βテスト広場では相撲で対戦したりもできます。 きっかけは、SNSの「いる感じ」をもっと感覚的にできないか、というところでした。タ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/betoneto/articles/1b889f15b82c84</guid>
-      <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
+      <title>AIで「作ること」は簡単になった、「成功させること」は変わらず難しい — インディー開発者が2026年を通じて気づいた本質</title>
+      <link>https://techfeed.io/entries/6b32e651511c2372e172bdb1?from=rss</link>
+      <description>12月28日、Antoine van der Leeが「Building apps with AI: My biggest lessons of 2026」と題した記事を公開した。AIエージェントが普及した2026年、「誰でも何でも作れる」時代に実際にプロダクトを動かし続けてきたインディー開発者だからこそ語れる、成功と失敗の両面から得た教訓が詰まった内容だ。コードを書くコストがほぼゼロに近づいた今、何が本当の差別化要因になるのか——その問いへの答えは、開発者なら一度は立ち止まって考えさせられるものがある。なお、著者のAntoine van der Lee氏は、iOSエンジニア向け技術ブログSwiftLeeの運営者であり、Xcode Simulator向け開発支援ツールRocketSimの作者としてiOS開発者コミュニティで広く知られる人物だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b32e651511c2372e172bdb1?from=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 22:44:33 +0000</pubDate>
     </item>
     <item>
       <title>デザイナーとエンジニアは筋トレをしなさい</title>
@@ -44,11 +37,18 @@
       <pubDate>Fri, 25 Dec 2026 11:32:04 +0000</pubDate>
     </item>
     <item>
-      <title>ダークファクトリーを作るためのメンタルモデルと実装例</title>
-      <link>https://zenn.dev/ito/articles/a1631a5b666a67</link>
-      <description>今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さなくなるための決定論的な仕組みと検証ループの話を私はしたかったんだ、と言いたいらしい。 poteto氏の話は一理あるが、それでも全自動でいい感じのプロダクトが完成する夢の話をしたいよね、という... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ito/articles/a1631a5b666a67</guid>
-      <pubDate>Fri, 25 Dec 2026 16:10:17 +0000</pubDate>
+      <title>Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた</title>
+      <link>https://zenn.dev/kentishi/articles/66c22357266144</link>
+      <description>こんにちは、いしけんです。 この記事の内容は個人の見解であり、現在および過去の所属企業の見解を代表するものではありません。 以前、Rust で Web API を開発していたときのことです。監視ツールは後から選びたかったので、各サービスを OpenTelemetry（以下、OTel）で計装し、送信先を OTel Collector で切り替えていました。 当時、Datadog も候補に入っていたので Rust 向けの SDK を探してみたのですが、dd-trace-rs の lib.rs に設定とエラーの型があるくらいでした。 それが、久しぶりにリポジトリを覗いてみたら、Datadog ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kentishi/articles/66c22357266144</guid>
+      <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>パスキーだから安全だとは思うなよ</title>
+      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
+      <description>この記事は、2026/12/27時点で調査した情報に基づき作成しています。実は半年ほど前にも一度調べたのですが、その時と状況が変わっている部分もありました。 この記事を読むのが数カ月後、数年後であれば、内容を鵜呑みにせずに自分で調べることをお勧めします。 パスキーだから安全と言える世界線になっているかもしれません。頼むからなっていてくれ。 パスキーもだいぶ浸透してきたので、パスキーでの認証を経験したことがある方は多いと思いますが、どういったものか明確には分かっていない人もまだ多いと思います。 そこで、私がゼロから実装したパスキーの登録と認証ができるサイトを置いておくので、まずは試してみて... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
       <title>AI 時代のソフトウェアエンジニアの生き方と学び方</title>
@@ -58,25 +58,25 @@
       <pubDate>Fri, 25 Dec 2026 03:26:07 +0000</pubDate>
     </item>
     <item>
-      <title>誰でもアプリが作れる時代の、「引き算力の磨き方 — 辻・本郷 ITコンサルティング CIOに聞く、AI時代の攻めと守り</title>
-      <link>https://techfeed.io/entries/6b2e0c25511c2372e1712c56?from=rss</link>
-      <description>これまで人に頼まなければ作れなかったものが、AIを使えば、手元で、誰でも作れるようになった。社内アプリも、資料も、驚くほど簡単に、大量に生まれていく。だが、その裏側で、セキュリティリスクはかつてない勢いで高まっている。辻・本郷 ITコンサルティングの今西善昭氏は、こうした時代にこそ問われるのは「引き算力」だと語る。日本最大級の税理士法人グループで、AIとセキュリティの推進を担う今西氏。攻めすぎず、守りすぎない。AI時代の攻めと守りのあり方と、そのための「引き算力」の磨き方を聞いた。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b2e0c25511c2372e1712c56?from=rss</guid>
-      <pubDate>Mon, 28 Dec 2026 02:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました</title>
-      <link>https://zenn.dev/bun913/articles/8445f7db219f2f</link>
-      <description>こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか面白そうなので ISTQB の試験を15〜20種類ほど取ってみようと考えています（この試験で9種類目になります）。... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/bun913/articles/8445f7db219f2f</guid>
-      <pubDate>Sat, 26 Dec 2026 08:05:24 +0000</pubDate>
-    </item>
-    <item>
       <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
       <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
       <description>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
       <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する</title>
+      <link>https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</link>
+      <description>私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異なる。 ことの発端と時系列は、以下のとおりである。 アイスとメモリの対応は、次の「前提」で説明する。 この出来事には、問題が2つある。食べてよいかを確認しなかったことと、食べたことを黙っていたこ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</guid>
+      <pubDate>Mon, 28 Dec 2026 23:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLMを使って自分専用の推薦システムを作る</title>
+      <link>https://zenn.dev/catatsuy/articles/ae2dcf867e7404</link>
+      <description>自分がやっているPodcast「八百万のOSS」で、rss-curatorという自作OSSについて話しました。実装や運用についてはこちらで詳しく解説しています。 rss-curatorは、技術ブログのRSSを購読し、新着記事をLLMで評価して、自分が読む価値があると判定された記事だけをSlackに通知する仕組みです。 元々自分は海外の技術ブログをRSSで購読していたのですが、英語の記事を読んだ後で、特に自分が読む必要のない記事だったことに気づくケースが結構ありました。記事を読む前に、自分が興味を持ちそうな技術的な知見が含まれているかどうかを判定してほしいと思っていました。 この記事では、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/catatsuy/articles/ae2dcf867e7404</guid>
+      <pubDate>Mon, 28 Dec 2026 05:57:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
