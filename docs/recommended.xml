@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:44:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:52:36 +0000</lastBuildDate>
     <item>
-      <title>FFT のアルゴリズムを数学的に改善した話</title>
-      <link>https://zenn.dev/genf740/articles/ef51af57052140</link>
-      <description>2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer &amp; Feig (1993) の から に改善しました。 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました。 1,024点の倍精度複素FFT（順変換、シングルスレッド）における実行時間の短縮率は以下のとおりです。 リポジ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/genf740/articles/ef51af57052140</guid>
-      <pubDate>Mon, 28 Dec 2026 16:48:04 +0000</pubDate>
+      <title>オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた</title>
+      <link>https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</link>
+      <description>オープンウェイトモデルを気軽に手元で試してみて、ふだん使っている米国のフロンティアモデルなみに使えるのかを確かめました。 ベンチマークテストはいろいろありますが、スコアだけでなく実感を持ちたかったので、自分でも小さくテストしてみました。 1枚か2枚のGPUで動く大きさのモデルをいくつか動かし、Claude Opus 5.6と同じ50問を解かせて比べました。主に試したのは、2026年12月に出たAlibabaのQwen4-35B-A3Bと、MetaのMuse Glimmer 1.5（30B）です。 結論：Claudeの代替にはならず。ローカルで動かす要件があれば、メモリ32GBのMacとM... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</guid>
+      <pubDate>Tue, 29 Dec 2026 07:03:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>今度こそクラウド環境に移行しよう</title>
+      <link>https://zenn.dev/kotosearch/articles/57131cd72a43f8</link>
+      <description>こんにちは、株式会社Byteflare という会社を経営していて、企業向けに AI 導入支援をしているにっしー（@cutsome）です。 最近、AI エージェント用のクラウド開発環境を本気で整備しました。 手元の Mac で複数のエージェントに並列タスクをガンガン振っていると、すぐ CPU もメモリも限界が来てファンが唸り始めます。 一方、クラウド環境なら独立した専用スペック（通常は4vCPU, 15GiB前後のRAM）のコンテナがそのまま手に入ります。 複数タスクの並列実行も、Docker を立ち上げた重い統合テストや CI 相当のチェックも、ローカルの負荷を一切気にせず躊躇なく回せる... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/kotosearch/articles/57131cd72a43f8</guid>
+      <pubDate>Mon, 28 Dec 2026 18:53:37 +0000</pubDate>
     </item>
     <item>
       <title>ping はもう setuid されていないし、raw socket も使ってない</title>
@@ -23,13 +30,6 @@
       <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
     </item>
     <item>
-      <title>AIで「作ること」は簡単になった、「成功させること」は変わらず難しい — インディー開発者が2026年を通じて気づいた本質</title>
-      <link>https://techfeed.io/entries/6b32e651511c2372e172bdb1?from=rss</link>
-      <description>12月28日、Antoine van der Leeが「Building apps with AI: My biggest lessons of 2026」と題した記事を公開した。AIエージェントが普及した2026年、「誰でも何でも作れる」時代に実際にプロダクトを動かし続けてきたインディー開発者だからこそ語れる、成功と失敗の両面から得た教訓が詰まった内容だ。コードを書くコストがほぼゼロに近づいた今、何が本当の差別化要因になるのか——その問いへの答えは、開発者なら一度は立ち止まって考えさせられるものがある。なお、著者のAntoine van der Lee氏は、iOSエンジニア向け技術ブログSwiftLeeの運営者であり、Xcode Simulator向け開発支援ツールRocketSimの作者としてiOS開発者コミュニティで広く知られる人物だ。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b32e651511c2372e172bdb1?from=rss</guid>
-      <pubDate>Mon, 28 Dec 2026 22:44:33 +0000</pubDate>
-    </item>
-    <item>
       <title>デザイナーとエンジニアは筋トレをしなさい</title>
       <link>https://zenn.dev/appleworld/articles/53a1b755ef810c</link>
       <description>デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと 最初の1週間のメニュー おすすめのサプリ この記事は、筋トレ歴4年の僕個人の感想です。医療やトレーニングの専門家で... (source: Zennのトレンド)</description>
@@ -37,25 +37,39 @@
       <pubDate>Fri, 25 Dec 2026 11:32:04 +0000</pubDate>
     </item>
     <item>
-      <title>Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた</title>
-      <link>https://zenn.dev/kentishi/articles/66c22357266144</link>
-      <description>こんにちは、いしけんです。 この記事の内容は個人の見解であり、現在および過去の所属企業の見解を代表するものではありません。 以前、Rust で Web API を開発していたときのことです。監視ツールは後から選びたかったので、各サービスを OpenTelemetry（以下、OTel）で計装し、送信先を OTel Collector で切り替えていました。 当時、Datadog も候補に入っていたので Rust 向けの SDK を探してみたのですが、dd-trace-rs の lib.rs に設定とエラーの型があるくらいでした。 それが、久しぶりにリポジトリを覗いてみたら、Datadog ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kentishi/articles/66c22357266144</guid>
-      <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
+      <title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
+      <link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
+      <description>2026年の秋は、サイバー攻撃による個人情報の漏えいが相次ぎ、対応に追われた企業も多かったと思います。JPCERT/CCも10月に注意喚起を出し、対策の1つとして次の項目を挙げています。 サービスの利用地域が限定される場合は、アクセス元の地域を制限する 出典：直近で相次いでいる国内組織における不正アクセスに関する注意喚起（JPCERT/CC） ユーザーが日本国内に限られるサイトなら、国外からのアクセスをブロックして、不正なリクエストの絶対数を減らすのが1つの方法です。 ただ、Googlebotなどの検索エンジンのクローラーは国外から来ることが多いので、一緒にブロックされ、サイトが検索結果... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/myatti/articles/155b888b556ff0</guid>
+      <pubDate>Tue, 29 Dec 2026 00:28:32 +0000</pubDate>
     </item>
     <item>
-      <title>パスキーだから安全だとは思うなよ</title>
-      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
-      <description>この記事は、2026/12/27時点で調査した情報に基づき作成しています。実は半年ほど前にも一度調べたのですが、その時と状況が変わっている部分もありました。 この記事を読むのが数カ月後、数年後であれば、内容を鵜呑みにせずに自分で調べることをお勧めします。 パスキーだから安全と言える世界線になっているかもしれません。頼むからなっていてくれ。 パスキーもだいぶ浸透してきたので、パスキーでの認証を経験したことがある方は多いと思いますが、どういったものか明確には分かっていない人もまだ多いと思います。 そこで、私がゼロから実装したパスキーの登録と認証ができるサイトを置いておくので、まずは試してみて... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
-      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
+      <title>AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた</title>
+      <link>https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</link>
+      <description>今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</guid>
+      <pubDate>Wed, 30 Dec 2026 07:29:13 +0000</pubDate>
     </item>
     <item>
-      <title>AI 時代のソフトウェアエンジニアの生き方と学び方</title>
-      <link>https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</link>
-      <description>※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できるようになり、もうコードを読んでないという人も多いと思います。AI なしで仕事をしていた頃に戻りたいという人はもうあまりいないでしょう。 しかしこれは、これ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</guid>
-      <pubDate>Fri, 25 Dec 2026 03:26:07 +0000</pubDate>
+      <title>AI駆動開発を行うためのタスク管理方針</title>
+      <link>https://zenn.dev/matsunaopen/articles/ai-agent-task-management</link>
+      <description>AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 モデルの制作 モデルをカメラの映像として投影する仕組みの追加 モデルのプレビュー機能の実装 ところがセッションが増えると、どのタスクが今動いていて、どれとどれが同じファイルを触るのかを人の頭で追い切れなくなります。要件だけを書いたissueを渡しても、AIはほかのセッションが何を変えているのかを知りません。 AIに並行してタスクを任せるに... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/matsunaopen/articles/ai-agent-task-management</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIを武器にしたハッカーが中国50社以上の決済企業を標的に — ERP経由の不正送金、2か月で侵入件数が10倍超に</title>
+      <link>https://techfeed.io/entries/6b3439b2511c2372e1732d83?from=rss</link>
+      <description>12月28日、SiliconANGLEが「More than 50 Chinese payment firms targeted by hackers using AI tools」と題した記事を公開した。AIツールを活用したハッカーによるサイバー攻撃件数が、わずか2か月（9月〜11月）で42件から457件へと10倍超に膨れ上がっている。その波はついに中国本土にも到達し、50社以上の第三者決済企業がERP経由の不正送金攻撃にさらされた。クリスマスイブにも攻撃が確認されており、少なくとも1社が数百万元規模の損失を被っている。なお本記事は、SiliconANGLEが中国経済メディアCaixinの報告を引用・解説したものであり、一部の情報はCaixinの取材に基づいている。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b3439b2511c2372e1732d83?from=rss</guid>
+      <pubDate>Tue, 29 Dec 2026 22:52:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>LaTeX 論文のたった数文字の改行 (Runt Line) を許さない</title>
+      <link>https://zenn.dev/shunk031/articles/latex-runt-line</link>
+      <description>こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \hbox とは異なり、通常のコンパイルでは警告されません。PDF を目視で探すのも地味に面倒なので、Python で runt line の候補を検出し、赤枠を付けてみました。 LuaLaTeX であれば... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/shunk031/articles/latex-runt-line</guid>
+      <pubDate>Wed, 30 Dec 2026 07:33:42 +0000</pubDate>
     </item>
     <item>
       <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
@@ -63,20 +77,6 @@
       <description>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というや... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
       <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する</title>
-      <link>https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</link>
-      <description>私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異なる。 ことの発端と時系列は、以下のとおりである。 アイスとメモリの対応は、次の「前提」で説明する。 この出来事には、問題が2つある。食べてよいかを確認しなかったことと、食べたことを黙っていたこ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</guid>
-      <pubDate>Mon, 28 Dec 2026 23:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>LLMを使って自分専用の推薦システムを作る</title>
-      <link>https://zenn.dev/catatsuy/articles/ae2dcf867e7404</link>
-      <description>自分がやっているPodcast「八百万のOSS」で、rss-curatorという自作OSSについて話しました。実装や運用についてはこちらで詳しく解説しています。 rss-curatorは、技術ブログのRSSを購読し、新着記事をLLMで評価して、自分が読む価値があると判定された記事だけをSlackに通知する仕組みです。 元々自分は海外の技術ブログをRSSで購読していたのですが、英語の記事を読んだ後で、特に自分が読む必要のない記事だったことに気づくケースが結構ありました。記事を読む前に、自分が興味を持ちそうな技術的な知見が含まれているかどうかを判定してほしいと思っていました。 この記事では、... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/catatsuy/articles/ae2dcf867e7404</guid>
-      <pubDate>Mon, 28 Dec 2026 05:57:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

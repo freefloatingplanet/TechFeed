@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:45:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:52:41 +0000</lastBuildDate>
     <item>
-      <title>JSolver: 単一エネルギーCT投影からのスペクトル推定と複数物質分解の同時実行</title>
-      <link>https://arxiv.org/abs/2505.08123v3</link>
-      <description>マルチマテリアル分解（MMD）は、人体内の組織組成を定量的に再構築することを可能にし、幅広い臨床応用をサポートします。しかし、従来のMMDは通常、スペクトルCTスキャナと事前に測定されたX線エネルギースペクトルを必要とするため、臨床応用が著しく制限されます。このため、従来の（すなわち、シングルエネルギー、SE）CTシステムを使用してMMDを実行するさまざまな方法が開発され、一般にSEMMDと呼ばれています。有望な進歩が見られるものの、ほとんどのSEMMD方法は2段階の画像分解パイプラインに従います。まず、FBPなどのアルゴリズムを使用して単色CT画像を再構築し、次にこれらの画像に対して分解を実行します。しかし、最初の再構築ステップでは、人体組織のエネルギー依存性減衰が無視されるため、後続の分解に深刻な非線形ビーム硬化アーチファクトとノイズが混入します。本論文では、X線スペクトルを推定し、SECT投影から直接物質体積率を再構築する1段階投影ドメインSEMMDフレームワークであるJSolverを紹介します。このフレームワークは、物理法則に基づいたスペクトル事前分布と、物質分率マップの暗黙的 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.08123v3</guid>
-      <pubDate>Mon, 12 May 2025 23:32:21 +0000</pubDate>
+      <title>性別と民族性に関する臨床診断コードテキストの共同敵対的および対照的バイアス除去</title>
+      <link>https://arxiv.org/abs/2612.47026v1</link>
+      <description>電子カルテで学習された機械学習モデルは、データに存在する人口統計学的格差を継承し、増幅する可能性があり、そのようなモデルが臨床上の意思決定に用いられる場合に懸念が生じます。本稿では、患者の診断コードで学習されたテキスト分類器から人口統計学的情報を除去し、入院期間を予測する手法を提案します。この手法は、予測精度を維持することを目的としています。本アプローチでは、2つの相補的なメカニズムを単一の目的に組み合わせます。1つは、補助ネットワークがエンコーダ表現から保護された属性を復元しようとする敵対的表現学習、もう1つは、エンコーダが患者を人口統計学的グループごとにクラスタリングしないようにする公平性を考慮した教師あり対照損失です。重要な点として、各保護された属性に独立した敵対的重みを割り当て、難易度と発生頻度が異なる性別と民族のバイアスを異なる強度で軽減できるようにしています。人口統計学的バイアスを注入した2,500人の患者からなる制御された合成ベンチマークにおいて、この手法は、性別の均等化オッズギャップを0.43から0.07に、民族（ヒスパニック系対非ヒスパニック系）の均等化オッズギャップ (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47026v1</guid>
+      <pubDate>Tue, 29 Dec 2026 17:44:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
