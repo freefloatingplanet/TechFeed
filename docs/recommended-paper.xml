@@ -7,13 +7,6 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:52:41 +0000</lastBuildDate>
-    <item>
-      <title>性別と民族性に関する臨床診断コードテキストの共同敵対的および対照的バイアス除去</title>
-      <link>https://arxiv.org/abs/2612.47026v1</link>
-      <description>電子カルテで学習された機械学習モデルは、データに存在する人口統計学的格差を継承し、増幅する可能性があり、そのようなモデルが臨床上の意思決定に用いられる場合に懸念が生じます。本稿では、患者の診断コードで学習されたテキスト分類器から人口統計学的情報を除去し、入院期間を予測する手法を提案します。この手法は、予測精度を維持することを目的としています。本アプローチでは、2つの相補的なメカニズムを単一の目的に組み合わせます。1つは、補助ネットワークがエンコーダ表現から保護された属性を復元しようとする敵対的表現学習、もう1つは、エンコーダが患者を人口統計学的グループごとにクラスタリングしないようにする公平性を考慮した教師あり対照損失です。重要な点として、各保護された属性に独立した敵対的重みを割り当て、難易度と発生頻度が異なる性別と民族のバイアスを異なる強度で軽減できるようにしています。人口統計学的バイアスを注入した2,500人の患者からなる制御された合成ベンチマークにおいて、この手法は、性別の均等化オッズギャップを0.43から0.07に、民族（ヒスパニック系対非ヒスパニック系）の均等化オッズギャップ (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47026v1</guid>
-      <pubDate>Tue, 29 Dec 2026 17:44:33 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 14:05:41 +0000</lastBuildDate>
   </channel>
 </rss>
