@@ -7,13 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:05:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:43:28 +0000</lastBuildDate>
     <item>
-      <title>Nuxt 4.7では、実験的なNitro v3サポート、AIエージェント向けWebMCP、および大幅なパフォーマンス向上を実現しています。</title>
-      <link>https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <description>Nuxt 4.7では、nitroパッケージをインストールすることで有効になる実験的なNitro v3サポート、ブラウザ内AIエージェント用の実験的なWebMCPツール、およびランタイム構成用の標準スキーマ検証が追加されました。ルーティングルールのマッチングが変更され、SSR速度が向上し、サーバー出力サイズが削減され、_payload.jsonの漏洩を含む3つのセキュリティ問題が修正されています。Vue ^3.5.46が必須になりました。執筆者：Daniel Curtis (source: InfoQ)</description>
-      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
-      <pubDate>Thu, 31 Dec 2026 07:06:00 +0000</pubDate>
+      <title>GoogleとHarborがATIF v2.0で連携し、ハーネスを介したAIエージェントの軌跡を記録へ</title>
+      <link>https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <description>GoogleとHarborプロジェクトは、AIエージェントの実行を記録するためのオープンフォーマットであるATIFのバージョン2.0をリリースしました。このバージョンでは、追記専用のイベントストリーミング、正規化されたツール呼び出し、およびリンクされたサブエージェント履歴が追加されています。OpenTelemetryのマッピングはまだ完了しておらず、ネイティブ変換に対応しているエージェントは3つのみです。Harborは2027年4月1日からデフォルトでバージョン2.0を使用する予定です。執筆：Hien Luu (source: InfoQ)</description>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

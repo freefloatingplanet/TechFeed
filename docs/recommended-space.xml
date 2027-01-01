@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:05:41 +0000</lastBuildDate>
-    <item>
-      <title>「宇宙×不動産」が拓く未来と、宇宙という“住まい”のリアル　元JAXA宇宙飛行士・古川聡氏インタビュー</title>
-      <link>https://sorae.info/report/20261230-satoshi-furukawa-interview.html</link>
-      <description>ISS（国際宇宙ステーション）で2度の長期滞在を経験し、日本人歴代2位となる通算366日8時間34分の宇宙滞在記録を持つ元JAXA（宇宙航空研究開発機構）宇宙飛行士の古川聡氏。2026年3月末でJAXAを退職した後は、杏… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/report/20261230-satoshi-furukawa-interview.html</guid>
-      <pubDate>Wed, 30 Dec 2026 08:52:35 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 14:43:24 +0000</lastBuildDate>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
       <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
@@ -51,6 +44,13 @@
       <pubDate>Mon, 28 Dec 2026 08:43:15 +0000</pubDate>
     </item>
     <item>
+      <title>2027年1月の星空情報：4日は「しぶんぎ座流星群」が極大</title>
+      <link>https://sorae.info/astronomy/202701-starry-sky.html</link>
+      <description>1月、寒さが最も厳しい時季となりました。星さえ凍てつくような夜風が吹く日々が続きますが、色鮮やかな1等星や、美しい天体を楽しむことができます。 南の空を見上げると、7つの星からなるリボンや砂時計のような星の並びが目に入り… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/202701-starry-sky.html</guid>
+      <pubDate>Fri, 01 Jan 2027 02:08:26 +0000</pubDate>
+    </item>
+    <item>
       <title>アポロ8号の乗組員が中国の核実験を偶然撮影していた？　宇宙から撮影された核実験の写真の世界初の発見</title>
       <link>https://sorae.info/science/20261230-as08-16-2650.html</link>
       <description>1968年12月27日、大きな出来事が2つありました。1つ目は、NASA（アメリカ航空宇宙局）の有人宇宙飛行ミッション「アポロ8号」の地球への帰還。2つ目は、中国の大気内核実験「21-75作戦（CHIC-8）」の実施であ… (source: sorae 宇宙へのポータルサイト)</description>
@@ -72,11 +72,11 @@
       <pubDate>Thu, 10 Dec 2026 23:00:39 +0000</pubDate>
     </item>
     <item>
-      <title>準惑星「ハウメア」の内部は氷のマントルと岩石の核に分かれている　衛星の動きから判明</title>
-      <link>https://sorae.info/astronomy/20261225-haumea.html</link>
-      <description>セントラルフロリダ大学のBenjamin Proudfoot氏を筆頭とする研究チームは、準惑星「ハウメア」の内部がマントルと核（コア）に分化していることを衛星の動きから確認したとする研究成果を発表しました。研究チームの成… (source: sorae 宇宙へのポータルサイト)</description>
-      <guid isPermaLink="true">https://sorae.info/astronomy/20261225-haumea.html</guid>
-      <pubDate>Fri, 25 Dec 2026 07:52:04 +0000</pubDate>
+      <title>最古の「月の写真」は火災で失われた？　撮影の始まりと、現存する最古の一枚</title>
+      <link>https://sorae.info/astronomy/20270102-daguerre-moon.html</link>
+      <description>188年前の1839年1月2日（パリ現地日付）、フランスの発明家ルイ・ダゲール（Louis Daguerre）が、月を初めて写真に収めたとされています。APS（米国物理学会）の解説によると、その写真は同年3月、ダゲールの… (source: sorae 宇宙へのポータルサイト)</description>
+      <guid isPermaLink="true">https://sorae.info/astronomy/20270102-daguerre-moon.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:25:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

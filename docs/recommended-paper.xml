@@ -7,6 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:05:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:43:26 +0000</lastBuildDate>
+    <item>
+      <title>石油工学における多孔質媒体の流れのためのAIベース、ハイブリッド、および古典的偏微分方程式ソルバー：検証済みケーススタディを含む批判的体系的レビュー</title>
+      <link>https://arxiv.org/abs/2612.51069v1</link>
+      <description>多孔質媒体の流れの偏微分方程式に対する機械学習ソルバーは、石油工学および隣接する地下エネルギー分野に広がりつつあり、古典的なシミュレーションと比較して高速化が報告されていることが、どの手法が採用されるかの判断材料となっている。これらの主張が妥当かどうかは、ソルバーの評価方法によって異なる。本レビューでは、AI ベースのソルバーがこれらの分野でいつ役立つのか、またそれをどのように判断できるのかを問う。PRISMA 2020 に従い、2019 年以降に発表された 394 件の研究のランダムサンプルをレビューした。56.3% は古典的なソルバーとの比較を行っておらず、参照解を検証しているのはわずか 8.1% であり、高速化の主張のうちトレーニングを考慮しているものは 10 件に 1 件未満で、効率的な古典的なベースラインと同等の精度または実行時間での比較を組み合わせているものは皆無であった。次に、検証済みの参照を持つ 5 つの放物線、双曲線、および結合ケースで 10 種類の手法を 507 回実行して、これらの主張を検証した。標準的な物理情報ネットワークはすべての精度目標を達成できず、ここで構 (source: arXiv Query: search_query=cat:cs.LG OR cat:cs.AI OR cat:astro-ph.IM OR cat:physics.space-ph OR cat:cs.NE OR cat:cs.MA OR cat:cs.RO OR cat:eess.SY&amp;id_list=&amp;start=0&amp;max_results=100)</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.51069v1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:34 +0000</pubDate>
+    </item>
   </channel>
 </rss>

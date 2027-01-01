@@ -7,27 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:05:38 +0000</lastBuildDate>
-    <item>
-      <title>2026年 AIハーネスの学びをまとめてみた</title>
-      <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
-      <description>2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook に移すサインです。 同じ失敗を防ぎたいときは、skill に書くより先に、hook で止められないかを考えます。 skill に書いても、AI が読まなかったり、読んだうえで守らなかったりするか... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>専任QAチーム不在でもアプリをリリース — ZomatoやBlinkitを運営するEternalがAIエージェントでテスト工数を70%削減</title>
-      <link>https://techfeed.io/entries/6b3588d2511c2372e173af41?from=rss</link>
-      <description>12月30日、Analytics India Magazineが「Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks」と題した記事を公開した。ZomatoやBlinkitを傘下に持つインドのテック持株会社Eternalが、専任のQAチームを置かないまま大規模アプリのリリースを回し続けているという事実は、多くの開発組織にとって驚きを持って受け止められるだろう。さらに同社は、その運用を支える自社製AIテストプラットフォーム「Aspida」によってリリース前のエンジニア工数を70%削減したと報告している。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b3588d2511c2372e173af41?from=rss</guid>
-      <pubDate>Wed, 30 Dec 2026 22:42:26 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 14:43:20 +0000</lastBuildDate>
     <item>
       <title>2027年に来るとされるAgent SwarmでOSSを作ってみた話</title>
       <link>https://zenn.dev/holy_fox/articles/agent-swarm-message-board</link>
       <description>こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントなどを効率的に使っている一方でデメリットなども感じることが多くなってきました。例を挙げると無関係な実装やレビューの結果が同じメインセッションへ戻ってきて、文脈が混ざることなどの問題です。 この問題を... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/holy_fox/articles/agent-swarm-message-board</guid>
       <pubDate>Thu, 31 Dec 2026 02:57:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）</title>
+      <link>https://zenn.dev/ncdc/articles/6906bb70e7e41e</link>
+      <description>これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はDB周りに焦点を当てて、振り返りや気づき、学びを書き溜めておくことにする。 開発プロセスやAPI設計に関しては、以下で書いた。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームで開発するにあたって、設計や実装の基準を揃えるために、各種ガイドラインを作ることとなった。 その中で私が作ったものの1つが、PostgreSQLを前提にしたDB設計ガイドラインだ。 基本設計書を機能ごとに各メンバーが分担して作っ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/ncdc/articles/6906bb70e7e41e</guid>
+      <pubDate>Wed, 30 Dec 2026 08:27:30 +0000</pubDate>
     </item>
     <item>
       <title>FFT のアルゴリズムを数学的に改善した話</title>
@@ -44,11 +37,11 @@
       <pubDate>Wed, 30 Dec 2026 00:53:30 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）</title>
-      <link>https://zenn.dev/y8dectir/articles/c14aa08333c8fe</link>
-      <description>手法探索エージェントの全体像と連載目次 · 第2回／全4回 第1回では、実際にエージェントが生成した研究の初稿を紹介しました。その中に、こんな一文がありました。 GOLD-1#4とGOLD-16#4の知見を使い、これらを取引のない日も含む共通期間で比較します。 この2つの知見を参照するように、あらかじめSkillに書いておいたわけではありません。このときの実行記録を見ると、2つの知見は別々の経路で初稿に届いていました。 過去の研究から何を記憶し、必要なタイミングでどう取り出すのか。この記事では、その記憶基盤の設計と実装を紹介します。 手法探索では、仮説を広げて検証し、見込みのあるものに絞... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/y8dectir/articles/c14aa08333c8fe</guid>
-      <pubDate>Thu, 31 Dec 2026 10:02:05 +0000</pubDate>
+      <title>LGのAI車載OS「Onspire」が示す未来 — CarPlayが「スマホを映すだけ」に見えてくる理由</title>
+      <link>https://techfeed.io/entries/6b36dc71992fa89b72fa2c20?from=rss</link>
+      <description>12月31日、Digital Trendsが「LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror」と題した記事を公開した。LGがCES 2027で発表した車載AIプラットフォーム「Onspire」の核心は、「マスターエージェント」と呼ばれるソフトウェアが車内外の状況をリアルタイムで監視し、ドライバーの代わりに次のアクションを判断・実行する点にある。CarPlayがiPhoneのアプリをダッシュボードに映し出す「スマホ拡張装置」に近い設計であるのに対し、Onspireは車両そのものに知性を持たせようとする試みだ。その差は、単なる機能比較を超えた設計思想の違いにある。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b36dc71992fa89b72fa2c20?from=rss</guid>
+      <pubDate>Thu, 31 Dec 2026 22:51:29 +0000</pubDate>
     </item>
     <item>
       <title>神の存在証明に学ぶLeanの活用と限界について</title>
@@ -58,6 +51,13 @@
       <pubDate>Thu, 31 Dec 2026 01:02:40 +0000</pubDate>
     </item>
     <item>
+      <title>AI駆動開発をリードする6人と振り返る、激動の2026年</title>
+      <link>https://zenn.dev/isamisushi/articles/597133d71880c6</link>
+      <description>自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「Fantastic 5 +1」で、AI駆動開発をリードする6人と話しました。 最初に告知したのは、こちらの5人です。 この投稿に「つよ」と返信してくれたの... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/isamisushi/articles/597133d71880c6</guid>
+      <pubDate>Wed, 30 Dec 2026 04:34:18 +0000</pubDate>
+    </item>
+    <item>
       <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
       <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
       <description>2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯のプランにも加入し、2つを併用していた。 が、まずはCodexのプランをやめた。秋頃に出たOpus5.5が賢すぎて、... (source: Zennのトレンド)</description>
@@ -65,18 +65,18 @@
       <pubDate>Tue, 29 Dec 2026 05:06:29 +0000</pubDate>
     </item>
     <item>
-      <title>pg_parallel_bulkloadをどう速くしたか：AIと進めた計測と改善</title>
-      <link>https://zenn.dev/xtakei/articles/pg-parallel-bulkload-2</link>
-      <description>前編では、各ワーカーが圧縮フレームを直接読む、完成したローダーの仕組みを説明した。 ここからは開発の最初に戻る。どう並列化するかをAIに相談して案を出してもらい、実測をもとに設計を変えていった。 AIが出してきた案は以下のとおり。 PostgreSQL側で空のパーティションと索引を作り、書き込み先のファイルパスと列の型を外部のRustローダーに渡す。 入力の一部をサンプルに取り、マージを分担するキー範囲の境界を索引ごとに決める。 入力をファイルまたはチャンク単位で処理スレッドに割り当てる。各スレッドはCSVを解析して型を変換し、表のページに行を書いて行の位置（TID）を確定する。索引ごと... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/xtakei/articles/pg-parallel-bulkload-2</guid>
-      <pubDate>Thu, 31 Dec 2026 08:27:05 +0000</pubDate>
+      <title>今年の生成AIのテーマは「局所と大域」である</title>
+      <link>https://zenn.dev/tesla/articles/574a35a0f75b0e</link>
+      <description>2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局所と大域を往復しながら、自己やプロダクトの世界モデルそのものを更新していく年になる。 ※ この記事での「世界モデル」は人間の世界認識を含めた広義の意味で使っています 2025年の「環境構築」は、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/tesla/articles/574a35a0f75b0e</guid>
+      <pubDate>Fri, 01 Jan 2027 01:38:39 +0000</pubDate>
     </item>
     <item>
-      <title>LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた</title>
-      <link>https://zenn.dev/peishim/articles/57db4a419282d9</link>
-      <description>FastAPIで作ったアプリを、STGや開発環境では LOG_LEVEL=DEBUG で動かしていました。ところがCloudWatchのログを見てみると、生のパスワードがそのまま残っていることに気づきました。 パスワードを出していたのは自分で書いたコードではなく、boto3が内部で使っているbotocoreというライブラリです。以下のような、よくあるログの設定で起こります。 アプリのログを詳しく見たいだけなのに、この書き方だとライブラリのログまで DEBUG になってしまいます。本番を INFO にしていても、STGや開発環境では気づかないうちにパスワードなどがログに保存されているかもし... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/peishim/articles/57db4a419282d9</guid>
-      <pubDate>Thu, 31 Dec 2026 03:55:01 +0000</pubDate>
+      <title>サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title>
+      <link>https://zenn.dev/task4233/articles/approval-record-tamper-resistance</link>
+      <description>こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつあるためです。一例として、Anthropic は 2025 年 11 月に、約 30 の組織を狙った攻撃の 80〜90% を AI が実行し、少数では侵入に成功したと報告しています。侵害を防ぐ対策は... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/task4233/articles/approval-record-tamper-resistance</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
