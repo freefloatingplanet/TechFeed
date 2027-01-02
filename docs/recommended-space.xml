@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:43:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:16:12 +0000</lastBuildDate>
     <item>
       <title>[プレスリリース・記者会見等] H3ロケットの民間による打上げへの段階的移行</title>
       <link>https://www.jaxa.jp/press/2026/11/20261120-1_j.html</link>
@@ -16,18 +16,18 @@
       <pubDate>Fri, 20 Nov 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>10gの試料獲得に約4.5トン。火星衛星探査機MMXのミッションと、MMXを支える宇宙専業ではない企業の技術</title>
-      <link>https://sorabatake.jp/47856/</link>
-      <description>火星圏との往復と自律着陸という難題に、日本の技術を集めて挑むMMX。宇宙専業ではない企業も本業の技術で関わる、宇宙参入の一例を紹介します。 (source: 宙畑)</description>
-      <guid isPermaLink="true">https://sorabatake.jp/47856/</guid>
-      <pubDate>Thu, 17 Dec 2026 23:05:41 +0000</pubDate>
-    </item>
-    <item>
       <title>寿命を終えた星の欠片は次の星へと　ESOの望遠鏡が捉えた輝線星雲「えび星雲」の一角</title>
       <link>https://sorae.info/astronomy/20261229-gum-56.html</link>
       <description>こちらは、ESO（ヨーロッパ南天天文台）のラ・シヤ天文台にあるMPG/ESO 2.2m望遠鏡で観測した輝線星雲「えび星雲（Prawn Nebula）」の一角。さそり座の方向、地球から約6000光年先にあります。 赤や紫に… (source: sorae 宇宙へのポータルサイト)</description>
       <guid isPermaLink="true">https://sorae.info/astronomy/20261229-gum-56.html</guid>
       <pubDate>Tue, 29 Dec 2026 12:22:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>10gの試料獲得に約4.5トン。火星衛星探査機MMXのミッションと、MMXを支える宇宙専業ではない企業の技術</title>
+      <link>https://sorabatake.jp/47856/</link>
+      <description>火星圏との往復と自律着陸という難題に、日本の技術を集めて挑むMMX。宇宙専業ではない企業も本業の技術で関わる、宇宙参入の一例を紹介します。 (source: 宙畑)</description>
+      <guid isPermaLink="true">https://sorabatake.jp/47856/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:05:41 +0000</pubDate>
     </item>
     <item>
       <title>【IAC2026現地レポート】世界最大級の宇宙国際会議から見えた、宇宙産業の最前線</title>

@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:43:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:16:09 +0000</lastBuildDate>
     <item>
       <title>2027年に来るとされるAgent SwarmでOSSを作ってみた話</title>
       <link>https://zenn.dev/holy_fox/articles/agent-swarm-message-board</link>
       <description>こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントなどを効率的に使っている一方でデメリットなども感じることが多くなってきました。例を挙げると無関係な実装やレビューの結果が同じメインセッションへ戻ってきて、文脈が混ざることなどの問題です。 この問題を... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/holy_fox/articles/agent-swarm-message-board</guid>
       <pubDate>Thu, 31 Dec 2026 02:57:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027 年は Applied AI と Anything Factory の元年になる</title>
+      <link>https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</link>
+      <description>記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agent に任せています。 私は EKS の上に Software Factory を作って使っています。 この仕組みは、Slack、Outlook、Issue、Sentry、CloudWatch な... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 16:42:30 +0000</pubDate>
     </item>
     <item>
       <title>とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）</title>
@@ -23,25 +30,39 @@
       <pubDate>Wed, 30 Dec 2026 08:27:30 +0000</pubDate>
     </item>
     <item>
-      <title>FFT のアルゴリズムを数学的に改善した話</title>
-      <link>https://zenn.dev/genf740/articles/ef51af57052140</link>
-      <description>以下の記事はアイデアの中核の部分しか説明できていないので深く理解したい人は、 こちらを参照ください。まだ急拵えで論理や書き方に飛躍はあるかもしれませんがご了承ください。 Lean の形式化 も行なっています FFTW のパッチはこちらです。 fftw のコードレットに組み込んでいる最中なので、この記事書かれている計測値とは若干異なりますが、GCP で回したベンチマークでは高速化されていました。 随時 update していきます 2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer &amp; Feig (1993) の から に改善しました。 計算オーダーを改善したわけ... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/genf740/articles/ef51af57052140</guid>
-      <pubDate>Mon, 28 Dec 2026 16:48:04 +0000</pubDate>
+      <title>2027年のAndroidのTLS変更で、自分のアプリは何をいつまでに確認すべきか</title>
+      <link>https://zenn.dev/syarihu/articles/63cfb2f68c764f</link>
+      <description>こんにちは。Androidエンジニアの@syarihuです。 2026年12月29日に、Android Developers BlogでSecuring Android's network connections for the quantum eraという記事が公開されました。AndroidのTLS通信を、量子コンピュータによる解読に備えて変えていくという内容です。 気になるのは「で、自分のアプリは何かしないといけないの？」というところですよね。元記事ではいくつかの変更が紹介されていますが、今回は直近でアプリ開発者への影響が大きい2つの変更を取り上げます。時期も、影響を受ける条件も違い... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/syarihu/articles/63cfb2f68c764f</guid>
+      <pubDate>Sat, 02 Jan 2027 02:54:21 +0000</pubDate>
     </item>
     <item>
-      <title>振る舞いを保証するテストツールの比較</title>
-      <link>https://zenn.dev/muit_techblog/articles/82dab5bd68875c</link>
-      <description>こんにちは。業務共通開発部の田中です。 みなさんは、Javaのテストにどのようなツールを使っていますか？ 私は前職で、テストコードを書く際にSpockを使っていました。 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 実際に使ってみて、私はSpockには次のような良さがあると感じています。 前提条件と期待する結果を、テストコードの中で区別して書ける テストパターンを、表のように整理できる テストの前提や期待する結果、テストパターンをコードから把握しやすい点が、Spockの魅力だと感じています。 ただ、Spock以外に同じ目... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/muit_techblog/articles/82dab5bd68875c</guid>
-      <pubDate>Wed, 30 Dec 2026 00:53:30 +0000</pubDate>
+      <title>データアナリストの仕事と生成AI時代の立ち回り方</title>
+      <link>https://zenn.dev/hawkymisc/articles/data-analyst-genai-era</link>
+      <description>望むと望まざるとに関わらず『データアナリスト』という職はなくなっていくのだろうな……という認識で過ごしているので、そのあたりの話をまとめました。 そもそも『データアナリスト』は何をする人か？といえば、ビジネスの問いにデータで答えを出す人です。 （諸説ある気がしますが、今回はこういう定義でいかせてくださいお願いします） データ分析では、まずビジネス上の問いを定義し、データで解ける問題設定へと落とし込みます。 この問題設定は、「この仮説が真であるならば、ある指標はこうなっているはずである。さらに層別に見ていくと、このような結果になっているはずである」という形をとります。 問題が設定されたら、... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/hawkymisc/articles/data-analyst-genai-era</guid>
+      <pubDate>Fri, 01 Jan 2027 15:18:13 +0000</pubDate>
     </item>
     <item>
-      <title>LGのAI車載OS「Onspire」が示す未来 — CarPlayが「スマホを映すだけ」に見えてくる理由</title>
-      <link>https://techfeed.io/entries/6b36dc71992fa89b72fa2c20?from=rss</link>
-      <description>12月31日、Digital Trendsが「LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror」と題した記事を公開した。LGがCES 2027で発表した車載AIプラットフォーム「Onspire」の核心は、「マスターエージェント」と呼ばれるソフトウェアが車内外の状況をリアルタイムで監視し、ドライバーの代わりに次のアクションを判断・実行する点にある。CarPlayがiPhoneのアプリをダッシュボードに映し出す「スマホ拡張装置」に近い設計であるのに対し、Onspireは車両そのものに知性を持たせようとする試みだ。その差は、単なる機能比較を超えた設計思想の違いにある。 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
-      <guid isPermaLink="true">https://techfeed.io/entries/6b36dc71992fa89b72fa2c20?from=rss</guid>
-      <pubDate>Thu, 31 Dec 2026 22:51:29 +0000</pubDate>
+      <title>NSAが暗号移行を緊急勧告 — AIによる脆弱性発見の報告を受け、楕円曲線暗号を含む4アルゴリズムが対象に</title>
+      <link>https://techfeed.io/entries/6b382a8a992fa89b72faa0e2?from=rss</link>
+      <description>12月31日、Olivia Gazisが「NSA urges companies to shift to upgraded encryption for national security systems, warning of AI attacks」と題した記事を公開した。米国家安全保障局（NSA）が、AIによる暗号解読リスクを理由に国家安全保障システムを担う企業へ暗号化方式の早急な移行を勧告した件を報じたものだ。TLSやSSHで広く使われる楕円曲線暗号（ECC）も移行対象に含まれており、エンジニアにとって無視できない内容となっている。AIが暗号の「弱点」を発見——NSAが緊急勧告米国家安全保障局（NSA）、国家情報長官室（ODNI）をはじめとする連邦機関が共同声明を発表し、機密性の高い国家安全保障システムを管理する民間企業に対し、4つの暗号アルゴリズムからの移行を「緊急かつ優先的に」実施するよう求めた。背景にあるのは、フロンティアAI（最先端AI）による予想外の発見だとされる。トランプ政権の高官は、AIラボが暗号通信の解読や正規ユーザーの成りすましを容易にする新たな数学的モデルを発 (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b382a8a992fa89b72faa0e2?from=rss</guid>
+      <pubDate>Fri, 01 Jan 2027 22:36:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
+      <link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
+      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度な専門性を持った上で、フルスタックに上流工程を担当できるエンジニアになっていくことが、AI時代に生き残りやすいエンジニアの具体像ということになるのかなというのが私の見立てです。 フリーランスエンジニアの案件数は1年ほど前の1/2以下、案件倍率は1/3程度まで激減しており、競争率がかなり高くなっ... (source: Zennのトレンド)</description>
+      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</guid>
+      <pubDate>Fri, 01 Jan 2027 00:14:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>MicrosoftのAI責任者が語る2027年予測 — 自律AIが自分でサーバーを買い、誰にもシャットダウンできなくなる</title>
+      <link>https://techfeed.io/entries/6b382b6f992fa89b72faa14a?from=rss</link>
+      <description>12月31日、Timothy Beck Werthが「Microsoft AI chief's 2027 predictions read like science fiction」と題した記事を公開した。MicrosoftのAI部門CEOであるMustafa Suleymanが「2027年にはAIが自ら収益を上げ、自身の計算リソースを調達・維持することでシャットダウンが困難になる」と予測した内容が注目を集めている。この記事では、彼がX上で発表した15の予測について詳しく紹介されている。SuleymanはDeepMindの共同創業者であり（DeepMindは後にGoogleに買収されGoogle DeepMindとなった）、現在はMicrosoftのAI部門トップを務める英国人起業家だ。彼が2026年12月29日にX上で公開したエッセイ「15 Predictions for AI in 2027」は、他のシリコンバレー首脳陣の発言と比較して、やや人文主義的な立場から書かれている点が特徴的だ。他のAI首脳と一線を画すSuleyman昨今、AI業界トップたちの発言が過激さを増している。Me (source: TechFeedおすすめ記事ランキング - すべてカテゴリー)</description>
+      <guid isPermaLink="true">https://techfeed.io/entries/6b382b6f992fa89b72faa14a?from=rss</guid>
+      <pubDate>Fri, 01 Jan 2027 22:40:47 +0000</pubDate>
     </item>
     <item>
       <title>神の存在証明に学ぶLeanの活用と限界について</title>
@@ -51,32 +72,11 @@
       <pubDate>Thu, 31 Dec 2026 01:02:40 +0000</pubDate>
     </item>
     <item>
-      <title>AI駆動開発をリードする6人と振り返る、激動の2026年</title>
-      <link>https://zenn.dev/isamisushi/articles/597133d71880c6</link>
-      <description>自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「Fantastic 5 +1」で、AI駆動開発をリードする6人と話しました。 最初に告知したのは、こちらの5人です。 この投稿に「つよ」と返信してくれたの... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/isamisushi/articles/597133d71880c6</guid>
-      <pubDate>Wed, 30 Dec 2026 04:34:18 +0000</pubDate>
-    </item>
-    <item>
       <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
       <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
       <description>2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯のプランにも加入し、2つを併用していた。 が、まずはCodexのプランをやめた。秋頃に出たOpus5.5が賢すぎて、... (source: Zennのトレンド)</description>
       <guid isPermaLink="true">https://zenn.dev/tenkei/articles/f38419c42e18ab</guid>
       <pubDate>Tue, 29 Dec 2026 05:06:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>今年の生成AIのテーマは「局所と大域」である</title>
-      <link>https://zenn.dev/tesla/articles/574a35a0f75b0e</link>
-      <description>2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局所と大域を往復しながら、自己やプロダクトの世界モデルそのものを更新していく年になる。 ※ この記事での「世界モデル」は人間の世界認識を含めた広義の意味で使っています 2025年の「環境構築」は、... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/tesla/articles/574a35a0f75b0e</guid>
-      <pubDate>Fri, 01 Jan 2027 01:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title>
-      <link>https://zenn.dev/task4233/articles/approval-record-tamper-resistance</link>
-      <description>こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつあるためです。一例として、Anthropic は 2025 年 11 月に、約 30 の組織を狙った攻撃の 80〜90% を AI が実行し、少数では侵入に成功したと報告しています。侵害を防ぐ対策は... (source: Zennのトレンド)</description>
-      <guid isPermaLink="true">https://zenn.dev/task4233/articles/approval-record-tamper-resistance</guid>
-      <pubDate>Thu, 31 Dec 2026 22:05:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
